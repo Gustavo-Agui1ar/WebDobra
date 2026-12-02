@@ -19,26 +19,32 @@
 
 .norte {
 	fill: var(--color-light-green);
+	--borda-3d: green;
 }
 
 .nordeste {
 	fill: var(--color-light-yellow);
+	--borda-3d: yellow;
 }
 
 .centro-oeste {
 	fill: var(--color-light-purple);
+	--borda-3d: purple;
 }
 
 .sudeste {
 	fill: var(--color-light-pink);
+	--borda-3d: pink;
 }
 
 .sul {
 	fill: var(--color-light-blue);
+	--borda-3d: blue;
 }
 
 .df {
 	fill: var(--color-light-blue);
+	--borda-3d: blue;
 }
 
 path {
@@ -47,11 +53,18 @@ path {
 	/* Borda das regiões */
 	stroke: gray;
 	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	filter: drop-shadow(0 0px 0 var(--borda-3d));
+	transition:
+		transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+		filter 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+
 }
 
-/* Deixa a região mais escura ao posicionar o mouse*/
+/* Eleva a região ao posicionar o mouse*/
 path:hover {
-	filter: brightness(0.7);
+	filter: drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 2px 0 var(--borda-3d)) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.55));
+	transform: translateY(-14px);
 }
 
 .tooltip {
