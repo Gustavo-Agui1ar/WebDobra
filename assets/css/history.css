@@ -5,6 +5,21 @@
     text-align: justify;
     color:#8b4513
 }
+.history-list{
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+    color:#8b4513
+}
+.history-section {
+    margin-bottom: 10px;
+    background-color: #fdfaf7;
+}
+.subtitles {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 24px;
+}
 .capitulate{
     float: left;
     font-size: 75px;
@@ -15,7 +30,8 @@
     color: #8b4513;
 }
 .history-container 
-{
+{   
+    margin-top: 20px;
     margin-left: 80px;
     margin-right: 80px;
 }
