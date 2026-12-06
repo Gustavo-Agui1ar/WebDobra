@@ -24,148 +24,74 @@
   <header> <!-- Renderizado dinamicamente por js--> </header>
 
   <main>
-    <div class="map-container">
-      <svg class="svg-map" xmlns:mapsvg="http://mapsvg.com" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    <div id="map-container">
+      <svg id="map-brasil" xmlns:mapsvg="http://mapsvg.com" xmlns:dc="http://purl.org/dc/elements/1.1/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg"
         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 797">
 
-        <path title="Acre" id="AC" class="norte" data-nome="Acre" data-regiao="N"
-          d="M154 313L116 337L81 336L77 310L47 315L27 303L17 258L85 272L151 311Z" />
-
-        <path title="Alagoas" id="AL" class="nordeste" data-nome="Alagoas" data-regiao="NE"
-          d="M759 293L735 324L705 306L703 304L701 304L700 302L708 293L725 303Z" />
-
-        <path title="Amazonas" id="AM" class="norte" data-nome="Amazonas" data-regiao="N"
+        <path title="Roraima" id="RR" class="norte"
+          d="M211 72L189 33L228 42L278 12L291 38L287 80L304 91L300 111L280 112L275 131L258 127L253 148L245 144L233 132L229 78Z" />
+        <path title="Amazonas" id="AM" class="norte"
           d="M17 258L34 219L90 201L100 137L88 107L103 102L92 83L139 72L146 93L165 101L211 72L229 78L233 132L245 144L253 148L258 127L275 131L280 112L300 111L314 140L344 160L356 157L311 249L317 263L312 291L252 291L215 275L202 294L151 311L85 272Z" />
-
-        <path title="Amapá" id="AP" class="norte" data-nome="Amapá" data-regiao="N"
+        <path title="Amapá" id="AP" class="norte"
           d="M473 103L433 141L408 92L383 82L380 68L418 73L445 29L460 73L475 83Z" />
+        <path title="Pará" id="PA" class="norte"
+          d="M380 68L383 82L408 92L433 141L473 103L505 128L550 138L530 194L498 223L509 228L507 238L489 254L488 283L469 312L344 303L317 263L311 249L356 157L344 160L314 140L300 111L304 91L356 78L359 67Z" />
+        <path title="Acre" id="AC" class="norte"
+          d="M154 313L116 337L81 336L77 310L47 315L27 303L17 258L85 272L151 311Z" />
+        <path title="Rondônia" id="RO" class="norte"
+          d="M252 291L252 335L283 341L285 364L268 388L197 364L181 349L179 312L154 313L151 311L202 294L215 275Z" />
+        <path title="Tocantins" id="TO" class="norte"
+          d="M469 312L488 283L489 254L507 238L509 228L498 223L522 226L517 260L542 276L530 297L552 320L555 320L556 318L539 340L549 347L548 373L518 384L496 371L485 380L468 371L471 363L464 372Z" />
 
-        <path title="Bahia" id="BA" class="nordeste" data-nome="Bahia" data-regiao="NE"
+        <path title="Maranhão" id="MA" class="nordeste"
+          d="M498 223L530 194L550 138L572 142L582 165L631 171L609 201L610 249L561 269L552 320L530 297L542 276L517 260L522 226Z" />
+        <path title="Piauí" id="PI" class="nordeste"
+          d="M552 320L561 269L610 249L609 201L631 171L635 174L641 174L656 262L655 278L641 290L613 307L593 304L591 324L572 333L556 318L555 320Z" />
+        <path title="Ceará" id="CE" class="nordeste"
+          d="M656 262L641 174L667 173L719 213L694 243L691 268L683 272L672 262Z" />
+        <path title="Rio Grande do Norte" id="RN" class="nordeste"
+          d="M694 243L719 213L753 219L763 246L736 242L734 248L714 250L720 236Z" />
+        <path title="Paraíba" id="PB" class="nordeste"
+          d="M691 268L694 243L720 236L714 250L734 248L736 242L763 246L766 266L725 281L719 261Z" />
+        <path title="Pernambuco" id="PE" class="nordeste"
+          d="M641 290L655 278L656 262L672 262L683 272L691 268L719 261L725 281L766 266L759 293L725 303L708 293L700 302L678 286L651 304Z" />
+        <path title="Alagoas" id="AL" class="nordeste"
+          d="M759 293L735 324L705 306L703 304L701 304L700 302L708 293L725 303Z" />
+        <path title="Sergipe" id="SE" class="nordeste" d="M717 344L700 333L709 322L705 306L735 324Z" />
+        <path title="Bahia" id="BA" class="nordeste"
           d="M556 318L572 333L591 324L593 304L613 307L641 290L651 304L678 286L700 302L701 304L703 304L705 306L709 322L700 333L717 344L687 378L683 468L672 480L661 473L655 455L669 436L662 430L640 429L590 400L550 412L548 373L549 347L539 340Z" />
 
-        <path title="Ceará" id="CE" class="nordeste" data-nome="Ceará" data-regiao="NE"
-          d="M656 262L641 174L667 173L719 213L694 243L691 268L683 272L672 262Z" />
-
-        <path title="Distrito Federal" id="DF" class="centro-oeste" data-nome="Distrito Federal" data-regiao="CO"
-          d="M525 435L507 430L522 424Z" />
-
-        <path title="Espírito Santo" id="ES" class="sudeste" data-nome="Espírito Santo" data-regiao="SE"
-          d="M661 473L672 480L671 504L648 539L633 535L630 528L648 503L644 479Z" />
-
-        <path title="Goiás" id="GO" class="centro-oeste" data-nome="Goiás" data-regiao="CO"
+        <path title="Mato Grosso" id="MT" class="centro-oeste"
+          d="M252 291L312 291L317 263L344 303L469 312L464 372L453 412L415 452L414 474L398 472L403 458L391 467L358 457L330 472L324 465L311 440L285 439L268 388L285 364L283 341L252 335Z" />
+        <path title="Goiás" id="GO" class="centro-oeste"
           d="M414 474L415 452L453 412L464 372L471 363L468 371L485 380L496 371L518 384L548 373L550 412L533 415L535 432L525 435L522 424L507 430L525 435L526 475L468 487L456 503L418 486Z" />
-
-        <path title="Maranhão" id="MA" class="nordeste" data-nome="Maranhão" data-regiao="NE"
-          d="M498 223L530 194L550 138L572 142L582 165L631 171L609 201L610 249L561 269L552 320L530 297L542 276L517 260L522 226Z" />
-
-        <path title="Minas Gerais" id="MG" class="sudeste" data-nome="Minas Gerais" data-regiao="SE"
-          d="M550 412L590 400L640 429L662 430L669 436L655 455L661 473L644 479L648 503L630 528L622 548L574 561L544 571L523 513L495 522L483 511L455 515L454 507L456 503L468 487L526 475L525 435L535 432L533 415Z" />
-
-        <path title="Mato Grosso do Sul" id="MS" class="centro-oeste" data-nome="Mato Grosso do Sul" data-regiao="CO"
+        <path title="Distrito Federal" id="DF" class="centro-oeste" d="M525 435L507 430L522 424Z" />
+        <path title="Mato Grosso do Sul" id="MS" class="centro-oeste"
           d="M390 594L369 592L361 559L320 555L324 465L330 472L358 457L391 467L403 458L398 472L414 474L418 486L456 503L454 507L455 515L414 565Z" />
 
-        <path title="Mato Grosso" id="MT" class="centro-oeste" data-nome="Mato Grosso" data-regiao="CO"
-          d="M252 291L312 291L317 263L344 303L469 312L464 372L453 412L415 452L414 474L398 472L403 458L391 467L358 457L330 472L324 465L311 440L285 439L268 388L285 364L283 341L252 335Z" />
-
-        <path title="Pará" id="PA" class="norte" data-nome="Pará" data-regiao="N"
-          d="M380 68L383 82L408 92L433 141L473 103L505 128L550 138L530 194L498 223L509 228L507 238L489 254L488 283L469 312L344 303L317 263L311 249L356 157L344 160L314 140L300 111L304 91L356 78L359 67Z" />
-
-        <path title="Paraíba" id="PB" class="nordeste" data-nome="Paraíba" data-regiao="NE"
-          d="M691 268L694 243L720 236L714 250L734 248L736 242L763 246L766 266L725 281L719 261Z" />
-
-        <path title="Pernambuco" id="PE" class="nordeste" data-nome="Pernambuco" data-regiao="NE"
-          d="M641 290L655 278L656 262L672 262L683 272L691 268L719 261L725 281L766 266L759 293L725 303L708 293L700 302L678 286L651 304Z" />
-
-        <path title="Piauí" id="PI" class="nordeste" data-nome="Piauí" data-regiao="NE"
-          d="M552 320L561 269L610 249L609 201L631 171L635 174L641 174L656 262L655 278L641 290L613 307L593 304L591 324L572 333L556 318L555 320Z" />
-
-        <path title="Paraná" id="PR" class="sul" data-nome="Paraná" data-regiao="S"
-          d="M390 594L414 565L474 571L487 606L512 617L511 617L511 618L510 618L504 625L502 632L463 633L463 632L462 632L462 633L463 633L447 646L403 637L399 625L385 624Z" />
-
-        <path title="Rio de Janeiro" id="RJ" class="sudeste" data-nome="Rio de Janeiro" data-regiao="SE"
+        <path title="Minas Gerais" id="MG" class="sudeste"
+          d="M550 412L590 400L640 429L662 430L669 436L655 455L661 473L644 479L648 503L630 528L622 548L574 561L544 571L523 513L495 522L483 511L455 515L454 507L456 503L468 487L526 475L525 435L535 432L533 415Z" />
+        <path title="Espírito Santo" id="ES" class="sudeste"
+          d="M661 473L672 480L671 504L648 539L633 535L630 528L648 503L644 479Z" />
+        <path title="Rio de Janeiro" id="RJ" class="sudeste"
           d="M574 561L622 548L630 528L633 535L648 539L627 572L575 580L574 573L586 566Z" />
-
-        <path title="Rio Grande do Norte" id="RN" class="nordeste" data-nome="Rio Grande do Norte" data-regiao="NE"
-          d="M694 243L719 213L753 219L763 246L736 242L734 248L714 250L720 236Z" />
-
-        <path title="Rondônia" id="RO" class="norte" data-nome="Rondônia" data-regiao="N"
-          d="M252 291L252 335L283 341L285 364L268 388L197 364L181 349L179 312L154 313L151 311L202 294L215 275Z" />
-
-        <path title="Roraima" id="RR" class="norte" data-nome="Roraima" data-regiao="N"
-          d="M211 72L189 33L228 42L278 12L291 38L287 80L304 91L300 111L280 112L275 131L258 127L253 148L245 144L233 132L229 78Z" />
-
-        <path title="Rio Grande do Sul" id="RS" class="sul" data-nome="Rio Grande do Sul" data-regiao="S"
-          d="M400 655L432 658L478 681L472 698L475 696L479 698L459 734L406 785L413 764L402 753L358 733L343 714L327 715L363 676Z" />
-
-        <path title="Santa Catarina" id="SC" class="sul" data-nome="Santa Catarina" data-regiao="S"
-          d="M502 632L505 661L479 698L475 696L472 698L478 681L432 658L400 655L403 637L447 646L463 633Z" />
-
-        <path title="Sergipe" id="SE" class="nordeste" data-nome="Sergipe" data-regiao="NE"
-          d="M717 344L700 333L709 322L705 306L735 324Z" />
-
-        <path title="São Paulo" id="SP" class="sudeste" data-nome="São Paulo" data-regiao="SE"
+        <path title="São Paulo" id="SP" class="sudeste"
           d="M455 515L483 511L495 522L523 513L544 571L574 561L586 566L574 573L575 580L512 617L487 606L474 571L414 565Z" />
 
-        <path title="Tocantins" id="TO" class="norte" data-nome="Tocantins" data-regiao="N"
-          d="M469 312L488 283L489 254L507 238L509 228L498 223L522 226L517 260L542 276L530 297L552 320L555 320L556 318L539 340L549 347L548 373L518 384L496 371L485 380L468 371L471 363L464 372Z" />
+        <path title="Paraná" id="PR" class="sul"
+          d="M390 594L414 565L474 571L487 606L512 617L511 617L511 618L510 618L504 625L502 632L463 633L463 632L462 632L462 633L463 633L447 646L403 637L399 625L385 624Z" />
+        <path title="Rio Grande do Sul" id="RS" class="sul"
+          d="M400 655L432 658L478 681L472 698L475 696L479 698L459 734L406 785L413 764L402 753L358 733L343 714L327 715L363 676Z" />
+        <path title="Santa Catarina" id="SC" class="sul"
+          d="M502 632L505 661L479 698L475 696L472 698L478 681L432 658L400 655L403 637L447 646L463 633Z" />
 
       </svg>
 
-      <div class="map-description">
+      <div id="map-description">
         <h1>Estado (SIGLA)</h1>
-
         <p>Imagem do Origami</p>
-
-        <p>
-          Descrição longa do Origami. Texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto texto texto texto texto texto texto texto
-          texto texto texto texto
-        </p>
+        <p> Descrição longa do Origami. </p>
       </div>
     </div>
 
