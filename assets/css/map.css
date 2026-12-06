@@ -12,6 +12,24 @@
 	padding: 8px;
 }
 
+#map-description h1 {
+	text-align: center;
+}
+
+#map-text {
+	width: 100%;
+	text-align: justify;
+}
+
+#map-text img {
+	float: left;
+	width: 30%;
+	padding: 8px;
+	border: 2px solid var(--color-text-main);
+	border-radius: 8px;
+	margin: 8px;
+}
+
 #map-brasil {
 	width: 50%;
 	padding: 8px;
