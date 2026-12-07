@@ -6,9 +6,13 @@
   text-align: center;
 }
 
+.hero-section > button {
+  align-self: flex-end;
+  margin-bottom: var(--space-sm);
+}
+
 .hero-section nav {
   width: 100%;
-  margin-top: var(--space-md);
 }
 
 .hero-section menu {
@@ -17,10 +21,6 @@
   gap: clamp(12px, 2vw, var(--space-md));
   width: 100%;
   list-style: none;
-}
-
-.game-header {
-  max-width: 1100px;
 }
 
 .mode-card {
@@ -32,26 +32,29 @@
   background-color: var(--color-bg-card);
   border: 2px solid var(--color-border-light);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
 }
 
 .mode-card:hover:not(:disabled) {
   background-color: var(--color-bg-card);
-  transform: translateY(-6px);
+  transform: translateY(-4px);
 }
 
 .mode-card img {
   width: 100%;
   aspect-ratio: 4 / 3;
+  object-fit: contain;
   border: 2px solid transparent;
   border-radius: var(--radius-sm);
   transition: border-color var(--transition-base);
 }
 
 .mode-card h3 {
+  margin-top: var(--space-xs);
   color: var(--color-text-main);
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.04em;
 }
 
 .easy-mode:hover,
@@ -66,36 +69,50 @@
 .loop-mode:hover,
 .loop-mode:hover img { border-color: var(--color-loop); }
 
-.game-section > header {
+.game-section > header.game-header {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
   width: 100%;
-  padding-bottom: var(--space-md);
+  max-width: none;
+  margin: 0 0 var(--space-md);
   text-align: left;
 }
 
 .game-header-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   width: 100%;
   gap: var(--space-md);
+}
+
+.game-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
 }
 
 .game-info-header {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: var(--space-xs);
   width: 100%;
 }
 
-.game-section > header h2 {
-  margin: 16px 0;
-  font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+.game-info-header h2 {
+  margin: 0;
+  color: var(--color-primary);
 }
 
-#tentativas-info {
+#tentativas-info,
+#progresso-info {
+  margin: 0;
   padding: var(--space-xs) var(--space-md);
+  font-size: 0.92rem;
   font-weight: bold;
   color: var(--color-text-main);
   background-color: var(--color-bg-subtle);
@@ -103,45 +120,197 @@
   border-radius: var(--radius-sm);
 }
 
-.origami-descricao {
-  margin: 0;
-  font-size: 0.95rem;
-  color: var(--color-text-muted, #555);
-  line-height: 1.5;
+#progresso-info strong {
+  color: var(--color-primary);
 }
 
 .origami-descricao p {
-  margin: 0 0 var(--space-xs) 0;
-}
-
-.tutorial-link {
-  gap: var(--space-xs);
-  text-decoration: none;
-  margin-top: 4px;
-}
-
-.tutorial-link:hover {
-  text-decoration: underline;
+  margin-bottom: var(--space-xs);
 }
 
 .btn-danger {
   background-color: var(--color-danger);
 }
 
+.btn-danger:hover:not(:disabled) {
+  background-color: var(--color-danger-hover);
+}
+
 #tentativas-count {
   color: var(--color-danger);
-  font-size: 1.15rem;
+  font-size: 1.1rem;
 }
 
 .board-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(clamp(135px, 20vw, 200px), 1fr));
-  gap: clamp(10px, 2vw, var(--space-md));
+  display: flex;
+  flex-direction: column;
   width: 100%;
   padding: clamp(12px, 2.5vw, var(--space-lg));
   background-color: var(--color-bg-subtle);
-  border: 2px solid var(--color-border-dashed);
+  border: 2px dashed var(--color-border-dashed);
   border-radius: var(--radius-md);
+}
+
+.board-container > ol {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(14px, 2.5vw, var(--space-lg));
+  width: 100%;
+  list-style: none;
+}
+
+/* Conjunto visual de cada etapa */
+.board-container > ol > li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: clamp(12px, 2vw, var(--space-md));
+  background-color: var(--color-bg-card);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  animation: revelarEtapa 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: border-color var(--transition-base), background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.board-container > ol > li > header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-xs);
+  border-bottom: 1px dashed var(--color-border-dashed);
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--color-text-main);
+}
+
+.board-container > ol > li > header span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-light);
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+}
+
+/* Rodapé da etapa ativa com botão de Dica (Hint) */
+.board-container > ol > li > footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: var(--space-xs);
+  border-top: 1px dashed var(--color-border-dashed);
+}
+
+.board-container > ol > li > footer button {
+  font-size: 0.85rem;
+}
+
+.board-container > ol > li > footer button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Limite máximo de 4 cards por fileira */
+.board-container > ol > li > div {
+  display: grid;
+  grid-template-columns: repeat(min(var(--cols, 4), 4), minmax(0, 1fr));
+  gap: clamp(10px, 2vw, var(--space-md));
+  width: 100%;
+}
+
+/* Etapa concluída: folha de papel dobrada sem contorno na área recortada */
+.board-container > ol > li[data-status="completed"] {
+  border: none;
+  border-radius: var(--radius-sm) 0 var(--radius-sm) var(--radius-sm);
+  background-color: color-mix(in srgb, var(--color-light-green) 42%, var(--color-bg-card));
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+  box-shadow: none;
+  filter:
+    drop-shadow(0 0 1px var(--color-easy))
+    drop-shadow(0 0 1px var(--color-easy));
+}
+
+.board-container > ol > li[data-status="completed"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-easy);
+  border-bottom-left-radius: 4px;
+  pointer-events: none;
+}
+
+.board-container > ol > li[data-status="completed"] > header {
+  padding-right: 22px;
+  border-bottom-color: color-mix(in srgb, var(--color-easy) 40%, transparent);
+}
+
+.board-container > ol > li[data-status="completed"] > header span:last-child {
+  padding: 4px 14px;
+  color: #ffffff;
+  background-color: var(--color-easy);
+  border: none;
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+}
+
+/* Tira contínua de papel com animação de união ao concluir */
+.board-container > ol > li[data-status="completed"] > div {
+  gap: 0;
+  background-color: var(--color-bg-card);
+  border: 2px solid var(--color-easy);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  animation: unirPassos 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.board-container > ol > li[data-status="completed"] .game-card {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  animation: none;
+}
+
+.board-container > ol > li[data-status="completed"] .game-card:not(:nth-child(4n + 1)) {
+  border-left: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+}
+
+.board-container > ol > li[data-status="completed"] .game-card:nth-child(n + 5) {
+  border-top: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+}
+
+@keyframes revelarEtapa {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes unirPassos {
+  0% {
+    gap: clamp(10px, 2vw, var(--space-md));
+    transform: scale(1.015);
+  }
+  65% {
+    gap: 0;
+    transform: scale(0.99);
+  }
+  100% {
+    gap: 0;
+    transform: scale(1);
+  }
 }
 
 #btn-tentar,
@@ -154,51 +323,101 @@
   cursor: not-allowed;
 }
 
+/* Cards arrastáveis */
 .game-card {
   position: relative;
   width: 100%;
+  padding: 0;
   background-color: var(--color-bg-card);
-  border: 2px solid var(--color-border-light);
-  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border-solid);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
 }
 
 .game-card:hover:not(:disabled) {
   background-color: var(--color-bg-card);
   border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.game-card:active:not(:disabled),
+.game-card.dragging {
+  cursor: grabbing;
+  opacity: 0.55;
+  transform: scale(0.97);
+}
+
+.game-card.drag-over {
+  border-color: var(--color-primary);
+  border-style: dashed;
+  background-color: var(--color-bg-subtle);
+  transform: scale(1.02);
+}
+
+.game-card:disabled {
+  cursor: default;
+  box-shadow: none;
+}
+
+.game-card:disabled:hover {
+  transform: none;
 }
 
 .game-card img {
+  width: 100%;
   aspect-ratio: 4 / 3;
+  object-fit: contain;
   padding: var(--space-xs);
-  transition: filter var(--transition-base);
+  pointer-events: none;
 }
 
-.game-card.selected,
+/* Destaque animado quando o Hint posiciona um card */
+.game-card.hint-move {
+  z-index: 3;
+  border-color: var(--color-medium);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-medium) 25%, transparent), var(--shadow-md);
+  animation: pulsoHint 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pulsoHint {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* Indicador de posição limpo */
+.game-card > span {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
 .game-card.correct {
   border-color: var(--color-easy);
 }
 
-.game-card.selected img {
-  filter: grayscale(80%) opacity(0.5);
-}
-
-.game-card span {
-  display: none;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: clamp(34px, 5vw, 44px);
-  height: clamp(34px, 5vw, 44px);
-  align-items: center;
-  justify-content: center;
+.game-card.correct > span {
   color: #ffffff;
-  background-color: rgba(62, 39, 35, 0.85);
-  border-radius: 50%;
-}
-
-.game-card.selected span {
-  display: flex;
+  background-color: var(--color-easy);
+  border-color: var(--color-easy);
 }
 
 .game-card.error {
@@ -206,10 +425,191 @@
   animation: shake 0.4s ease-in-out;
 }
 
+.game-card.error > span {
+  color: #ffffff;
+  background-color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+/* Dialog personalizado com temática de papel dobrado sem contorno no recorte */
+dialog {
+  width: min(92vw, 460px);
+  margin: auto;
+  padding: 0;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-card);
+  border: none;
+  border-radius: var(--radius-md) 0 var(--radius-md) var(--radius-md);
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%);
+  filter:
+    drop-shadow(0 0 1px var(--color-border-solid))
+    drop-shadow(0 0 1px var(--color-border-solid))
+    drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
+  overflow: hidden;
+}
+
+dialog[open] {
+  animation: revelarEtapa 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+dialog::backdrop {
+  background-color: rgba(62, 39, 35, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+dialog::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 26px;
+  height: 26px;
+  background-color: var(--color-border-solid);
+  border-bottom-left-radius: 4px;
+  pointer-events: none;
+}
+
+dialog[data-type="victory"] {
+  filter:
+    drop-shadow(0 0 1px var(--color-easy))
+    drop-shadow(0 0 1px var(--color-easy))
+    drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
+}
+
+dialog[data-type="victory"]::before {
+  background-color: var(--color-easy);
+}
+
+dialog[data-type="defeat"] {
+  filter:
+    drop-shadow(0 0 1px var(--color-danger))
+    drop-shadow(0 0 1px var(--color-danger))
+    drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
+}
+
+dialog[data-type="defeat"]::before {
+  background-color: var(--color-danger);
+}
+
+dialog > article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: clamp(1.5rem, 4vw, 2.25rem) var(--space-lg);
+  text-align: center;
+}
+
+dialog > article > header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+dialog > article > header span {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  background-color: var(--color-bg-subtle);
+  border: 2px solid var(--color-border-light);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+dialog[data-type="victory"] > article > header span {
+  color: #ffffff;
+  background-color: var(--color-easy);
+  border-color: var(--color-easy);
+}
+
+dialog[data-type="defeat"] > article > header span {
+  color: #ffffff;
+  background-color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+dialog > article > header h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+dialog > article > p {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+dialog > article > ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  width: 100%;
+  text-align: left;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+dialog > article > ul li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+dialog > article > ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+dialog > article > ul strong {
+  color: var(--color-text-main);
+}
+
+dialog > article > footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  margin-top: var(--space-xs);
+}
+
 @keyframes shake {
   0%, 100% { transform: translateX(0); }
   25% { transform: translateX(-6px); }
   75% { transform: translateX(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board-container > ol > li,
+  .board-container > ol > li[data-status="completed"] > div,
+  dialog[open],
+  .game-card.hint-move,
+  .game-card.error {
+    animation: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .board-container > ol > li > div {
+    grid-template-columns: repeat(min(var(--cols, 2), 2), minmax(0, 1fr));
+  }
+
+  .board-container > ol > li[data-status="completed"] .game-card:nth-child(odd) {
+    border-left: none;
+  }
+
+  .board-container > ol > li[data-status="completed"] .game-card:nth-child(even) {
+    border-left: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+  }
+
+  .board-container > ol > li[data-status="completed"] .game-card:nth-child(n + 3) {
+    border-top: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+  }
 }
 
 @media (max-width: 540px) {
@@ -227,10 +627,7 @@
 
   .mode-card h3 {
     flex: 1;
+    margin-top: 0;
     text-align: left;
-  }
-
-  .game-section > header {
-    flex-direction: column;
   }
 }
