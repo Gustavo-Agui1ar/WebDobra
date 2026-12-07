@@ -1,4 +1,4 @@
-/*global document, fetch, console */
+/*global window, document, fetch, console */
 import CardFactory from "./component/card.js";
 import Header from "./component/header.js";
 
@@ -7,6 +7,9 @@ headerComponent.render("header", "map.html");
 
 const cardFactory = new CardFactory();
 let itemsById = null;
+
+const MOBILE_LAYOUT_QUERY = "(max-width: 900px)";
+const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
 
 const REGIOES = Object.freeze({
     norte: {
@@ -103,8 +106,10 @@ const REGIOES = Object.freeze({
 
 const DOM = {
     stage: document.getElementById("map-stage"),
+    badge: document.getElementById("map-region-badge"),
     canvas: document.querySelector(".map-canvas"),
     regions: document.querySelectorAll(".map-canvas .region"),
+    panel: document.getElementById("region-panel"),
     title: document.getElementById("region-title"),
     description: document.getElementById("region-description"),
     cardSlot: document.getElementById("featured-card-slot"),
@@ -120,16 +125,72 @@ function wrapInListItem(element) {
     return li;
 }
 
-function updateStageTint(regionKey) {
-    if (!DOM.stage) {
+function previewRegionOnMap(regionKey) {
+    const targetKey = regionKey || selectedRegionKey;
+
+    if (DOM.stage) {
+        if (targetKey) {
+            DOM.stage.dataset.tint = targetKey;
+        } else {
+            delete DOM.stage.dataset.tint;
+        }
+    }
+
+    if (DOM.badge) {
+        const data = targetKey && REGIOES[targetKey];
+        if (data) {
+            DOM.badge.textContent = data.title;
+            DOM.badge.classList.add("is-visible");
+        } else {
+            DOM.badge.classList.remove("is-visible");
+        }
+    }
+}
+
+function smoothScrollTo(targetY, duration) {
+    const startY = window.scrollY;
+    const distance = targetY - startY;
+    let startTime = null;
+
+    function step(currentTime) {
+        if (!startTime) {
+            startTime = currentTime;
+        }
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const ease = progress < 0.5
+            ? 4 * progress * progress * progress
+            : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+        window.scrollTo(0, startY + distance * ease);
+
+        if (progress < 1) {
+            window.requestAnimationFrame(step);
+        }
+    }
+
+    window.requestAnimationFrame(step);
+}
+
+function scrollToPanelOnSmallScreens() {
+    if (!DOM.panel || !window.matchMedia(MOBILE_LAYOUT_QUERY).matches) {
         return;
     }
 
-    if (regionKey) {
-        DOM.stage.dataset.tint = regionKey;
-    } else {
-        delete DOM.stage.dataset.tint;
+    const headerEl = document.querySelector("header");
+    const headerOffset = headerEl ? headerEl.offsetHeight + 16 : 24;
+    const targetY = DOM.panel.getBoundingClientRect().top + window.scrollY - headerOffset;
+
+    DOM.panel.classList.remove("is-entering");
+    void DOM.panel.offsetWidth;
+    DOM.panel.classList.add("is-entering");
+
+    if (window.matchMedia(REDUCED_MOTION_QUERY).matches) {
+        window.scrollTo(0, targetY);
+        return;
     }
+
+    smoothScrollTo(targetY, 650);
 }
 
 async function getItemsMap() {
@@ -171,7 +232,7 @@ function selectRegion(regionKey) {
     }
 
     selectedRegionKey = regionKey;
-    updateStageTint(regionKey);
+    previewRegionOnMap(regionKey);
 
     DOM.regions.forEach(function (svg) {
         const isCurrent = svg.dataset.region === regionKey;
@@ -205,6 +266,8 @@ function selectRegion(regionKey) {
         DOM.ctaLink.textContent = data.ctaLabel;
         DOM.ctaLink.href = data.ctaUrl;
     }
+
+    scrollToPanelOnSmallScreens();
 }
 
 async function initMap() {
@@ -229,10 +292,10 @@ async function initMap() {
         const path = svg.querySelector("path");
         if (path) {
             path.addEventListener("mouseenter", function () {
-                updateStageTint(key);
+                previewRegionOnMap(key);
             });
             path.addEventListener("mouseleave", function () {
-                updateStageTint(selectedRegionKey);
+                previewRegionOnMap(null);
             });
             path.addEventListener("click", function () {
                 selectRegion(key);
@@ -240,10 +303,10 @@ async function initMap() {
         }
 
         svg.addEventListener("focus", function () {
-            updateStageTint(key);
+            previewRegionOnMap(key);
         });
         svg.addEventListener("blur", function () {
-            updateStageTint(selectedRegionKey);
+            previewRegionOnMap(null);
         });
         svg.addEventListener("keydown", function (event) {
             if (event.key === "Enter" || event.key === " ") {

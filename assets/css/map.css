@@ -38,6 +38,8 @@
 
 .map-stage {
   --stage-tint: transparent;
+  --badge-accent: var(--color-primary);
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -52,22 +54,66 @@
 
 .map-stage[data-tint="norte"] {
   --stage-tint: var(--color-light-green);
+  --badge-accent: #537c18;
 }
 
 .map-stage[data-tint="nordeste"] {
   --stage-tint: var(--color-light-blue);
+  --badge-accent: #0e6d98;
 }
 
 .map-stage[data-tint="centro-oeste"] {
   --stage-tint: var(--color-light-yellow);
+  --badge-accent: #a8840a;
 }
 
 .map-stage[data-tint="sudeste"] {
   --stage-tint: var(--color-light-pink);
+  --badge-accent: #a34f03;
 }
 
 .map-stage[data-tint="sul"] {
   --stage-tint: color-mix(in srgb, #e31919 26%, #ffffff);
+  --badge-accent: #960f0f;
+}
+
+/* Indicador flutuante dentro da área do mapa */
+.map-region-badge {
+  position: absolute;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  font-size: 0.88rem;
+  font-weight: bold;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-card);
+  border: 1.5px solid var(--badge-accent);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.map-region-badge::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--badge-accent);
+}
+
+.map-region-badge.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .map-canvas {
@@ -157,9 +203,25 @@
   flex-direction: column;
   justify-content: space-between;
   height: 490px;
+  scroll-margin-top: var(--space-lg);
   padding: clamp(1rem, 2.2vw, 1.5rem);
   background-color: var(--color-bg-subtle);
   border: 1px solid var(--color-border-solid);
+}
+
+.region-panel.is-entering {
+  animation: panelSlideDown 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes panelSlideDown {
+  from {
+    opacity: 0.45;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .region-panel > header {
@@ -197,11 +259,23 @@
 .featured-card-list > li:not(.empty-state) {
   --card-outline: color-mix(in srgb, var(--color-text-main) 24%, var(--color-border-solid));
   width: 100%;
+  animation: cardReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1);
   filter:
     drop-shadow(0 0 1px var(--card-outline))
     drop-shadow(0 0 1px var(--card-outline))
     drop-shadow(0 4px 10px rgba(62, 39, 35, 0.09));
   transition: filter var(--transition-base), transform var(--transition-base);
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .featured-card-list > li:not(.empty-state):hover,
@@ -300,11 +374,7 @@
   }
 
   .map-stage {
-    padding: var(--space-md) var(--space-sm) var(--space-sm);
-  }
-
-  .region-panel {
-    min-height: auto;
+    padding: var(--space-xl) var(--space-sm) var(--space-sm);
   }
 
   .featured-card-list .card figure.card-image-wrapper {
