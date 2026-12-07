@@ -22,12 +22,24 @@
 
     <main>
       <section id="hero-section" class="hero-section">
-        <h2>DOBRE SUA MEMÓRIA</h2>
+        <button
+          type="button"
+          id="btn-regras"
+          class="btn outline"
+          aria-haspopup="dialog"
+          aria-controls="game-dialog"
+        >
+          <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+          Como jogar
+        </button>
 
-        <p>
-          Organize as etapas das dobraduras na ordem correta e descubra até onde
-          sua memória pode chegar. Escolha o seu desafio:
-        </p>
+        <header>
+          <h2>DOBRE SUA MEMÓRIA</h2>
+          <p>
+            Arraste cada conjunto de dobraduras para a ordem correta e avance
+            etapa por etapa até completar o origami. Escolha o seu desafio:
+          </p>
+        </header>
 
         <nav aria-label="Escolha a dificuldade do jogo">
           <menu>
@@ -38,37 +50,40 @@
                 data-mode="facil"
                 aria-label="Jogar no modo Fácil"
               >
-                <img src="../assets/imgs/easy-mode.png" />
+                <img src="../assets/imgs/easy-mode.png" alt="" />
                 <h3>Fácil</h3>
               </button>
             </li>
             <li>
               <button
+                type="button"
                 class="mode-card medium-mode"
                 data-mode="medio"
                 aria-label="Jogar no modo Médio"
               >
-                <img src="../assets/imgs/medium-mode.png" />
+                <img src="../assets/imgs/medium-mode.png" alt="" />
                 <h3>Médio</h3>
               </button>
             </li>
             <li>
               <button
+                type="button"
                 class="mode-card hard-mode"
                 data-mode="dificil"
                 aria-label="Jogar no modo Difícil"
               >
-                <img src="../assets/imgs/hard-mode.png" />
+                <img src="../assets/imgs/hard-mode.png" alt="" />
                 <h3>Difícil</h3>
               </button>
             </li>
             <li>
               <button
+                type="button"
                 class="mode-card loop-mode"
                 data-mode="loop"
                 aria-label="Jogar no modo Loop Infinito"
               >
-                <img src="../assets/imgs/loop-mode.png" />
+                <img src="../assets/imgs/loop-mode.png" alt="" />
                 <h3>Loop</h3>
               </button>
             </li>
@@ -83,19 +98,28 @@
       >
         <header class="game-header">
           <div class="game-header-top">
-            <button id="btn-voltar" class="btn-danger">
+            <button type="button" id="btn-voltar" class="btn-danger">
               <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
               Voltar ao Menu
             </button>
-            <p id="tentativas-info" aria-live="polite" aria-atomic="true">
-              Tentativas: <output id="tentativas-count">3</output>
-            </p>
+
+            <div class="game-status-bar">
+              <p id="progresso-info" aria-live="polite" aria-atomic="true">
+                Etapa <output id="etapa-atual">1</output> de
+                <output id="etapa-total">1</output> •
+                <strong id="etapas-restantes">Última etapa</strong>
+              </p>
+
+              <p id="tentativas-info" aria-live="polite" aria-atomic="true">
+                Tentativas: <output id="tentativas-count">3</output>
+              </p>
+            </div>
           </div>
 
           <hgroup class="game-info-header">
             <h2 id="titulo-tabuleiro"></h2>
             <div id="origami-descricao" class="origami-descricao"></div>
-            <a id="link-tutorial" class="tutorial-link" href="#">
+            <a id="link-tutorial" class="btn text" href="#">
               <i class="fa-solid fa-book-open" aria-hidden="true"></i>
               Ver tutorial completo deste modelo
             </a>
@@ -106,9 +130,10 @@
           id="game-board"
           class="board-container"
           role="region"
-          aria-label="Tabuleiro com as etapas do origami"
+          aria-label="Tabuleiro com os conjuntos de etapas do origami"
+          aria-live="polite"
         >
-          <p>Os cards do jogo aparecerão aqui...</p>
+          <p class="empty-state">Os cards do jogo aparecerão aqui...</p>
         </div>
 
         <button type="button" id="btn-tentar" disabled>Tentar</button>
@@ -119,6 +144,21 @@
         </button>
       </section>
     </main>
+
+    <dialog
+      id="game-dialog"
+      aria-labelledby="dialog-titulo"
+      aria-describedby="dialog-mensagem"
+    >
+      <article>
+        <header>
+          <span id="dialog-icone" aria-hidden="true"></span>
+          <h3 id="dialog-titulo"></h3>
+        </header>
+        <p id="dialog-mensagem"></p>
+        <footer id="dialog-acoes"></footer>
+      </article>
+    </dialog>
 
     <footer>
       <p><small>&copy; 2026 WebDobra. Todos os direitos reservados.</small></p>
