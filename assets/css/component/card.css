@@ -1,56 +1,95 @@
+/* Contentor do card no grid garante contorno e sombra sem corte pelo clip-path */
+.grid > * {
+  --card-outline: color-mix(in srgb, var(--color-text-main) 24%, var(--color-border-solid));
+  filter:
+    drop-shadow(0 0 1px var(--card-outline))
+    drop-shadow(0 0 1px var(--card-outline))
+    drop-shadow(0 4px 10px rgba(62, 39, 35, 0.09));
+  transition: filter var(--transition-base), transform var(--transition-base);
+}
+
+.grid > *:hover,
+.grid > *:focus-within {
+  transform: translateY(-4px);
+  filter:
+    drop-shadow(0 0 1.3px var(--color-primary))
+    drop-shadow(0 0 1.3px var(--color-primary))
+    drop-shadow(0 10px 18px rgba(62, 39, 35, 0.14));
+}
+
 .card {
   --fold: 32px;
-  --paper-page-bg: var(--color-bg-body, var(--color-bg-subtle, #f8f9fa));
-  
+  --line-color: color-mix(in srgb, var(--color-text-main) 24%, var(--color-border-solid));
+
   position: relative;
   height: 100%;
   display: flex;
   flex-direction: column;
   background-color: var(--color-bg-card);
-  border: 2px solid var(--color-border-light);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  
+  border-radius: 0 var(--radius-md) var(--radius-md) var(--radius-md);
+  overflow: hidden;
   clip-path: polygon(var(--fold) 0%, 100% 0%, 100% 100%, 0% 100%, 0% var(--fold));
-  transition: all 0.3s ease; 
+  transition: clip-path var(--transition-base);
 }
 
+/* Triângulo da aba dobrada com contorno visível na diagonal e nos lados internos */
 .card::after {
   content: "";
   position: absolute;
-  top: 0; 
+  top: 0;
   left: 0;
   width: var(--fold);
   height: var(--fold);
-  background: var(--color-border-light);
-  border: 2px solid var(--color-border-light);
+  background: linear-gradient(
+    135deg,
+    transparent calc(50% - 1.5px),
+    var(--line-color) calc(50% - 1.5px),
+    var(--line-color) 50%,
+    var(--color-bg-subtle) 50%
+  );
+  border-right: 1.5px solid var(--line-color);
+  border-bottom: 1.5px solid var(--line-color);
+  border-bottom-right-radius: 4px;
   pointer-events: none;
   z-index: 2;
-  transition: all 0.3s ease;
+  transition:
+    width var(--transition-base),
+    height var(--transition-base),
+    background var(--transition-base),
+    border-color var(--transition-base);
 }
 
 .card:hover,
 .card:focus-within {
-  --fold: 40px; 
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--color-primary);
-  clip-path: polygon(var(--fold) 0%, 100% 0%, 100% 100%, 0% 100%, 0% var(--fold));
+  --fold: 38px;
+}
+
+.card:hover::after,
+.card:focus-within::after {
+  background: linear-gradient(
+    135deg,
+    transparent calc(50% - 1.5px),
+    var(--color-primary) calc(50% - 1.5px),
+    var(--color-primary) 50%,
+    color-mix(in srgb, var(--color-primary) 14%, var(--color-bg-card)) 50%
+  );
+  border-right-color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
 }
 
 .card-link {
   display: flex;
-  flex-wrap: wrap; 
-  align-items: center; 
-  flex-grow: 1; 
+  flex-wrap: wrap;
+  align-items: center;
+  flex-grow: 1;
   text-decoration: none;
   color: inherit;
-  outline: none; 
+  outline: none;
 }
 
 .card-link:focus-visible {
   outline: 3px solid color-mix(in srgb, var(--color-primary) 40%, transparent);
-  outline-offset: 4px; 
+  outline-offset: -4px;
 }
 
 .card-link > figure,
@@ -60,19 +99,19 @@
 }
 
 .card figure.card-image-wrapper {
-  aspect-ratio: 16 / 9; 
-  max-height: 250px;
-  padding: var(--space-sm);
+  aspect-ratio: 16 / 9;
+  max-height: 220px;
   background-color: var(--color-bg-subtle);
-  border-bottom: 1px solid var(--color-border-light);
+  border-bottom: 2px solid var(--line-color);
   margin: 0;
+  overflow: hidden;
 }
 
 .card figure.card-image-wrapper img {
   width: 100%;
   height: 100%;
-  object-fit: scale-down;
-  transition: transform 0.3s ease;
+  object-fit: cover;
+  transition: transform var(--transition-base);
   color: var(--color-text-muted);
 }
 
@@ -81,42 +120,44 @@
 }
 
 .card h3 {
-  font-size: clamp(1.1rem, 4vw, 1.2rem);
+  font-size: clamp(1.1rem, 2vw, 1.2rem);
   color: var(--color-text-main);
   padding: var(--space-md) var(--space-md) var(--space-xs);
   margin: 0;
 }
 
 .card p {
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: 0.94rem;
+  line-height: 1.55;
   color: var(--color-text-muted);
   margin: 0;
   padding: 0 var(--space-md) var(--space-md);
 }
 
+/* Mantém a linha tracejada e os metadados sempre alinhados na base do card */
 .card:has(.badge, .card-meta-item) p {
-  border-bottom: 2px dashed var(--color-border-light); 
+  margin-top: auto;
+  border-bottom: 2px dashed var(--line-color);
   margin-bottom: var(--space-sm);
   padding-bottom: var(--space-sm);
 }
 
 .card-link > .badge,
 .card-link > .card-meta-item {
-  flex: 0 0 auto; 
+  flex: 0 0 auto;
   margin-bottom: var(--space-md);
 }
 
 .card .badge {
   --badge: var(--color-text-muted);
-  margin-left: var(--space-md); 
-  padding: 0.25rem 0.6rem;
+  margin-left: var(--space-md);
+  padding: 0.25rem 0.65rem;
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--badge);
   background-color: color-mix(in srgb, var(--badge) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--badge) 30%, transparent); 
+  border: 1px solid color-mix(in srgb, var(--badge) 30%, transparent);
   border-radius: 999px;
 }
 

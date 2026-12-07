@@ -1,0 +1,79 @@
+{
+  "nome": "Folha",
+  "tempo": "Menos de 5 minutos",
+  "folha": "15x15 cm (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Dependendo da estação do ano, as árvores criam novas folhas ou as perdem em tons vibrantes de verde, vermelho, laranja, amarelo ou marrom.</p>",
+  "imagem": "tutorials/leaf/imgs/origami_leaf.jpg",
+  "video_completo": "",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado colorido voltado para cima e dobre o papel ao meio na diagonal.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-1.jpg"
+    },
+    {
+      "numero": 2,
+      "descricao": "Dobre ao longo das linhas pontilhadas para criar o caule da folha.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-2.jpg",
+      "descricao2": "🍂 Dica de dobradura: Você pode ajustar a largura da dobra para fazer um caule mais largo ou mais fino."
+    },
+    {
+      "numero": 3,
+      "descricao": "Abaixe o canto superior e dobre ao longo da linha pontilhada. O tamanho da tira de papel pode variar.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-3.jpg"
+    },
+    {
+      "numero": 4,
+      "descricao": "Leve o canto para cima e dobre o papel para alinhar com a borda inferior da camada de baixo.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-4.jpg"
+    },
+    {
+      "numero": 5,
+      "descricao": "Novamente, dobre o canto para baixo para alinhar com a borda superior da camada de baixo.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-5.jpg"
+    },
+    {
+      "numero": 6,
+      "descricao": "Novamente, dobre o canto para cima para alinhar com a borda superior da camada de baixo.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-6.jpg"
+    },
+    {
+      "numero": 7,
+      "descricao": "Repita esse movimento dobrando o modelo para cima e para baixo em sanfona até chegar à parte superior.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-7.jpg",
+      "video": "tutorials/leaf/videos/leaf-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Estique o modelo desdobrando os passos 3 a 7.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-8.jpg"
+    },
+    {
+      "numero": 9,
+      "descricao": "Dobre a camada superior do modelo ao longo da linha pontilhada no canto inferior direito.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-9.jpg"
+    },
+    {
+      "numero": 10,
+      "descricao": "Repita do outro lado.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-10.jpg"
+    },
+    {
+      "numero": 11,
+      "descricao": "Levante e abra a camada superior.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-11.jpg"
+    },
+    {
+      "numero": 12,
+      "descricao": "Pronto! Sua folha tradicional de origami está finalizada.",
+      "imagem": "tutorials/leaf/imgs/leaf-step-12.jpg"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/leaf/"
+    }
+  ]
+}

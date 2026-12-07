@@ -1,0 +1,169 @@
+{
+  "nome": "Beija-flor",
+  "tempo": "10-15 minutos",
+  "folha": "15x15 cm (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Este beija-flor de origami foi criado por Cekouat León, um artista de origami e entusiasta da vida selvagem que estuda os animais de perto. Essa perspectiva fica evidente nas proporções. Mesmo sendo um modelo simples, o corpo, as asas e o bico parecem equilibrados e realistas. Cekouat quis criar um beija-flor que fosse “para todos”, mantendo a sequência acessível e, ao mesmo tempo, dando ao modelo uma forma clara e reconhecível.</p>",
+  "imagem": "tutorials/hummingbird/imgs/origami-hummingbird.jpg",
+  "video_completo": "",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado colorido voltado para cima, em posição de losango. Dobre e desdobre ambas as diagonais.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Vire o papel.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre e desdobre o papel ao meio na horizontal e na vertical.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Leve os cantos esquerdo e direito para baixo até o canto inferior. Achate o papel em uma Base Quadrada usando os vincos existentes.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-4.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-4.mp4"
+    },
+    {
+      "numero": 5,
+      "descricao": "Dobre as bordas esquerda e direita da aba superior até a linha central vertical.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-5.png"
+    },
+    {
+      "numero": 6,
+      "descricao": "Dobre o canto superior para baixo de modo que ele se alinhe com as bordas superiores criadas no Passo 5.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-6.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-6.mp4"
+    },
+    {
+      "numero": 7,
+      "descricao": "Desdobre as dobras do Passo 5.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-7.png"
+    },
+    {
+      "numero": 8,
+      "descricao": "Levante a camada superior e leve o canto inferior para cima para formar uma dobra pétala. As bordas externas devem encontrar a linha central vertical.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-8.png",
+      "imagem2": "tutorials/hummingbird/imgs/hummingbird-step-8.5.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-8.mp4"
+    },
+    {
+      "numero": 9,
+      "descricao": "Vire o modelo.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-9.png"
+    },
+    {
+      "numero": 10,
+      "descricao": "Dobre e desdobre as bordas esquerda e direita até encontrarem a linha central vertical.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-10.png"
+    },
+    {
+      "numero": 11,
+      "descricao": "Assim como no Passo 8, levante a camada superior e leve o canto inferior para cima para formar outra dobra pétala.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-11.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-11.mp4"
+    },
+    {
+      "numero": 12,
+      "descricao": "Dobre a aba superior para baixo ao longo do vinco existente.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-12.png"
+    },
+    {
+      "numero": 13,
+      "descricao": "Dobre o canto superior da aba do meio para baixo até a linha central horizontal.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-13.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Dobre a aba do meio para baixo ao longo da linha central horizontal.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-14.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Dobre o modelo ao meio, da esquerda para a direita.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-15.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-15.mp4"
+    },
+    {
+      "numero": 16,
+      "descricao": "Dobre o canto superior para a direita. Comece o vinco a partir da linha central horizontal. Marque bem o vinco e, em seguida, desdobre.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-16.png",
+      "descricao2": "🐦 Dica de dobradura: Não há um ponto de referência exato para esta dobra. Esta parte se tornará a cabeça do pássaro, então dobre do jeito que preferir.",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-16.mp4"
+    },
+    {
+      "numero": 17,
+      "descricao": "Faça uma dobra invertida para dentro ao longo dos vincos que você acabou de fazer para formar a cabeça.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-17.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-17.mp4"
+    },
+    {
+      "numero": 18,
+      "descricao": "Levante a aba inferior. Coloque um dedo sob a primeira camada e separe-as delicadamente. Empurre a borda esquerda e faça uma dobra achatada (squash fold).",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-18.png",
+      "descricao2": "🐦 Dica de dobradura: Queremos que as partes superior e inferior das asas fiquem simétricas. Olhe para a parte de trás do modelo e alinhe os vincos antes de achatar. Vá com calma nesta etapa.",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-18.mp4"
+    },
+    {
+      "numero": 19,
+      "descricao": "Repita os Passos 17 e 18 no outro lado.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-19.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "Dobre o canto inferior para a direita. Comece o vinco onde a asa e o corpo se cruzam. Marque bem o vinco e, em seguida, desdobre.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-20.png",
+      "descricao2": "🐦 Dica de dobradura: Novamente, não há um ponto de referência exato para a cauda. Apenas dobre de uma maneira que pareça harmoniosa para você.",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-20.mp4"
+    },
+    {
+      "numero": 21,
+      "descricao": "Faça uma dobra invertida para dentro ao longo dos vincos que você acabou de fazer para formar a cauda.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-21.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-21.mp4"
+    },
+    {
+      "numero": 22,
+      "descricao": "Dobre a aba na parte de trás da cauda para cima.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-22.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-22.mp4"
+    },
+    {
+      "numero": 23,
+      "descricao": "Dobre o canto inferior para cima até o ponto onde as camadas se cruzam.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-23.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-23.mp4"
+    },
+    {
+      "numero": 24,
+      "descricao": "Dobre a cauda ao meio, de baixo para cima.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-24.png",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-24.mp4"
+    },
+    {
+      "numero": 25,
+      "descricao": "Belisque a área da cabeça para dar forma ao bico.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-25.png",
+      "descricao2": "🐦 Dica de dobradura: Vá com calma e faça dobras precisas. Se este passo parecer difícil, confira o vídeo onde mostro exatamente como modelar o bico. Você consegue 👍",
+      "video": "tutorials/hummingbird/videos/hummingbird-step-25.mp4"
+    },
+    {
+      "numero": 26,
+      "descricao": "Pronto! Seu beija-flor de origami está finalizado.",
+      "imagem": "tutorials/hummingbird/imgs/hummingbird-step-26.png"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/hummingbird/"
+    }
+  ]
+}
