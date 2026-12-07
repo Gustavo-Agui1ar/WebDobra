@@ -1,13 +1,13 @@
 {
   "nome": "Camaleão",
   "tempo": "15 minutos",
-  "folha": "6 x 6 (Kami)",
+  "folha": "6x6 (Kami)",
   "dificuldade": "medio",
-  "descricao": "<p>O camaleão de origami simboliza adaptação, transformação e resiliência. Na arte de dobrar papel, essa figura une a delicadeza técnica do origami à capacidade natural do réptil de se ajustar a diferentes ambientes e situações.<p>",
-  "imagem": "tutorials/chameleon/imgs/chameleon-step-1.png",
-  "video_completo": "https://www.youtube.com/watch?v=3MpIZHV0-fU",
+  "descricao": "<p>O camaleão de origami simboliza adaptação, transformação e resiliência. Na arte de dobrar papel, essa figura une a delicadeza técnica do origami à capacidade natural do réptil de se ajustar a diferentes ambientes e situações.</p>",
+  "imagem": "tutorials/chameleon/imgs/origami-chameleon.jpg",
+  "video_completo": "https://www.youtube.com/embed/3MpIZHV0-fU",
   "passos": [
-     {
+    {
       "numero": 1,
       "descricao": "Comece com o lado colorido do papel voltado para cima, em uma posição de losango. Dobre e desdobre ambas as diagonais.",
       "imagem": "tutorials/chameleon/imgs/chameleon-step-1.png"
@@ -18,12 +18,12 @@
       "imagem": "tutorials/chameleon/imgs/chameleon-step-2.png",
       "video": "tutorials/chameleon/videos/chameleon-step-2.mp4"
     },
-        {
+    {
       "numero": 3,
       "descricao": "Dobre o canto esquerdo até a marca que você acabou de fazer e, em seguida, desdobre.",
       "imagem": "tutorials/chameleon/imgs/chameleon-step-3.png"
     },
-        {
+    {
       "numero": 4,
       "descricao": "Repita o passo 3 no lado direito.",
       "imagem": "tutorials/chameleon/imgs/chameleon-step-4.png"
@@ -157,7 +157,7 @@
     },
     {
       "numero": 26,
-      "descricao": "Faça uma dobra invertida interna na cauda, ​​seguindo os vincos do passo 25.",
+      "descricao": "Faça uma dobra invertida interna na cauda, seguindo os vincos do passo 25.",
       "imagem": "tutorials/chameleon/imgs/chameleon-step-26.png",
       "video": "tutorials/chameleon/videos/chameleon-step-26.mp4"
     },
@@ -181,7 +181,7 @@
     },
     {
       "numero": 30,
-      "descricao": "Faça uma dobra vincada ao longo das marcas dos passos 24 e 29.",
+      "descricao": "Faça uma dobra em degrau (crimp) ao longo das marcas dos passos 24 e 29.",
       "imagem": "tutorials/chameleon/imgs/chameleon-step-30.png",
       "video": "tutorials/chameleon/videos/chameleon-step-30.mp4"
     },
@@ -191,5 +191,11 @@
       "imagem": "tutorials/chameleon/imgs/chameleon-step-31.png",
       "video": "tutorials/chameleon/videos/chameleon-step-31.mp4"
     }
-]
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/chameleon/"
+    }
+  ]
 }

@@ -1,0 +1,129 @@
+{
+  "nome": "Caracol",
+  "tempo": "15 minutos",
+  "folha": "15x15 cm (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>É o momento perfeito para aproveitar um artesanato relaxante enquanto as temperaturas esfriam e as folhas de outono começam a cair.</p>",
+  "imagem": "tutorials/snail/imgs/origami-snail.jpg",
+  "video_completo": "https://www.youtube.com/embed/e7ISHUWBeDY",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado colorido do papel voltado para cima. Dobre e desdobre ambas as diagonais.",
+      "imagem": "tutorials/snail/imgs/snail-step-1.jpg"
+    },
+    {
+      "numero": 2,
+      "descricao": "Vire o papel e dobre-o ao meio na horizontal e na vertical. Em seguida, desdobre.",
+      "imagem": "tutorials/snail/imgs/snail-step-2.jpg"
+    },
+    {
+      "numero": 3,
+      "descricao": "Gire o papel em 45 graus no sentido horário. Em seguida, dobre ao longo das linhas pontilhadas usando os vincos existentes para criar uma base quadrada.",
+      "imagem": "tutorials/snail/imgs/snail-step-3.jpg",
+      "video": "tutorials/snail/videos/snail-step-3.mp4"
+    },
+    {
+      "numero": 4,
+      "descricao": "Dobre e desdobre a aba direita até a linha central.",
+      "imagem": "tutorials/snail/imgs/snail-step-4.jpg",
+      "descricao2": "🐌 Dica de dobradura: Se você já tem prática com dobras achatadas (squash folds), pode pular este passo."
+    },
+    {
+      "numero": 5,
+      "descricao": "Abra a aba direita e faça uma dobra achatada (squash fold) usando os vincos feitos no Passo 4.",
+      "imagem": "tutorials/snail/imgs/snail-step-5.jpg",
+      "video": "tutorials/snail/videos/snail-step-5.mp4"
+    },
+    {
+      "numero": 6,
+      "descricao": "Repita os Passos 4 e 5 mais três vezes em todos os lados.",
+      "imagem": "tutorials/snail/imgs/snail-step-6.jpg"
+    },
+    {
+      "numero": 7,
+      "descricao": "Dobre a aba direita ao longo da linha pontilhada de modo que o ângulo seja reduzido em cerca de um terço.",
+      "imagem": "tutorials/snail/imgs/snail-step-7.jpg"
+    },
+    {
+      "numero": 8,
+      "descricao": "Dobre a borda direita da aba superior até encontrar a linha central.",
+      "imagem": "tutorials/snail/imgs/snail-step-8.jpg"
+    },
+    {
+      "numero": 9,
+      "descricao": "Dobre a aba superior esquerda ao meio para que sua borda esquerda fique alinhada com a linha central.",
+      "imagem": "tutorials/snail/imgs/snail-step-9.jpg"
+    },
+    {
+      "numero": 10,
+      "descricao": "Mais uma vez, dobre a aba superior esquerda ao meio para que sua borda esquerda fique alinhada com a linha central.",
+      "imagem": "tutorials/snail/imgs/snail-step-10.jpg"
+    },
+    {
+      "numero": 11,
+      "descricao": "Vire o modelo e repita os Passos 7 a 10.",
+      "imagem": "tutorials/snail/imgs/snail-step-11.jpg",
+      "video": "tutorials/snail/videos/snail-step-11.mp4"
+    },
+    {
+      "numero": 12,
+      "descricao": "Vire a aba superior esquerda para o lado direito e, em seguida, repita do outro lado.",
+      "imagem": "tutorials/snail/imgs/snail-step-12.jpg",
+      "video": "tutorials/snail/videos/snail-step-12.mp4"
+    },
+    {
+      "numero": 13,
+      "descricao": "Repita os Passos 7 a 10 em ambos os lados, aplicando as dobras de forma espelhada.",
+      "imagem": "tutorials/snail/imgs/snail-step-13.jpg",
+      "video": "tutorials/snail/videos/snail-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Vire a aba superior direita para o lado esquerdo e, em seguida, repita do outro lado.",
+      "imagem": "tutorials/snail/imgs/snail-step-14.jpg",
+      "video": "tutorials/snail/videos/snail-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Agora concentre-se na parte superior do modelo. Faça cuidadosamente uma dobra invertida para dentro em cada uma das duas abas laterais. Elas se tornarão as antenas do caracol.",
+      "imagem": "tutorials/snail/imgs/snail-step-15.jpg",
+      "video": "tutorials/snail/videos/snail-step-15.mp4"
+    },
+    {
+      "numero": 16,
+      "descricao": "Em cada lado, dobre as duas abas centrais para dentro para que fiquem escondidas no interior do modelo.",
+      "imagem": "tutorials/snail/imgs/snail-step-16.jpg",
+      "video": "tutorials/snail/videos/snail-step-16.mp4"
+    },
+    {
+      "numero": 17,
+      "descricao": "Levante delicadamente as antenas do caracol para que apontem para a frente, adiante da cabeça. Em seguida, dobre o canto inferior para cima ao longo da linha pontilhada. Isso fará com que a concha fique em pé.",
+      "imagem": "tutorials/snail/imgs/snail-step-17.jpg"
+    },
+    {
+      "numero": 18,
+      "descricao": "Enrole e modele as antenas como preferir.",
+      "imagem": "tutorials/snail/imgs/snail-step-18.jpg",
+      "video": "tutorials/snail/videos/snail-step-18.mp4"
+    },
+    {
+      "numero": 19,
+      "descricao": "Abra e estique delicadamente as camadas verticais até que inflem como um balão. Isso formará a concha do caracol.",
+      "imagem": "tutorials/snail/imgs/snail-step-19.jpg",
+      "descricao2": "🐌 Dica de dobradura: Vá devagar nesta etapa. Use as duas mãos para modelar a concha uniformemente sem rasgar o papel. Um pouco de paciência faz toda a diferença!",
+      "video": "tutorials/snail/videos/snail-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "Pronto! Seu caracol de origami está finalizado.",
+      "imagem": "tutorials/snail/imgs/snail-step-20.jpg"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/snail/"
+    }
+  ]
+}

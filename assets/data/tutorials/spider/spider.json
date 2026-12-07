@@ -1,0 +1,197 @@
+{
+  "nome": "Aranha",
+  "tempo": "20-30 minutos",
+  "folha": "2 folhas 15x15 cm (Kami)",
+  "dificuldade": "medio",
+  "descricao": "<p>Você está pronto para encarar um modelo desafiador? Esta aranha de origami vai colocar suas habilidades de dobradura à prova.</p>",
+  "imagem": "tutorials/spider/imgs/origami-spider.jpg",
+  "video_completo": "https://www.youtube.com/embed/5q2faN8I_q0",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado branco do papel voltado para cima. Dobre e desdobre ao meio.",
+      "imagem": "tutorials/spider/imgs/spider-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Dobre e desdobre ao meio no outro sentido. Em seguida, vire o papel.",
+      "imagem": "tutorials/spider/imgs/spider-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre e desdobre ao longo das diagonais.",
+      "imagem": "tutorials/spider/imgs/spider-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Gire o papel em 45° no sentido anti-horário. Em seguida, vire-o.",
+      "imagem": "tutorials/spider/imgs/spider-step-4.png"
+    },
+    {
+      "numero": 5,
+      "descricao": "Achate ao longo dos vincos existentes para formar uma Base Quadrada.",
+      "imagem": "tutorials/spider/imgs/spider-step-5.png",
+      "video": "tutorials/spider/videos/spider-step-5.mp4"
+    },
+    {
+      "numero": 6,
+      "descricao": "Levante a aba superior direita e faça uma dobra achatada (squash fold).",
+      "imagem": "tutorials/spider/imgs/spider-step-6.png",
+      "imagem2": "tutorials/spider/imgs/spider-step-6.5.png",
+      "video": "tutorials/spider/videos/spider-step-6.mp4"
+    },
+    {
+      "numero": 7,
+      "descricao": "Vire o modelo e repita o Passo 6 do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-7.png",
+      "video": "tutorials/spider/videos/spider-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Repita o Passo 6 nas duas abas restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-8.png",
+      "video": "tutorials/spider/videos/spider-step-8.mp4"
+    },
+    {
+      "numero": 9,
+      "descricao": "Dobre e desdobre as bordas esquerda e direita até a linha central.",
+      "imagem": "tutorials/spider/imgs/spider-step-9.jpg"
+    },
+    {
+      "numero": 10,
+      "descricao": "Use os vincos do Passo 9 para fazer uma dobra pétala.",
+      "imagem": "tutorials/spider/imgs/spider-step-10.jpg",
+      "video": "tutorials/spider/videos/spider-step-10.mp4"
+    },
+    {
+      "numero": 11,
+      "descricao": "Vire o modelo e repita o Passo 10 do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-11.jpg",
+      "video": "tutorials/spider/videos/spider-step-11.mp4"
+    },
+    {
+      "numero": 12,
+      "descricao": "Repita o Passo 10 nas abas restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-12.jpg",
+      "video": "tutorials/spider/videos/spider-step-12.mp4"
+    },
+    {
+      "numero": 13,
+      "descricao": "Gire o modelo em 180°.",
+      "imagem": "tutorials/spider/imgs/spider-step-13.jpg"
+    },
+    {
+      "numero": 14,
+      "descricao": "Dobre o triângulo superior para cima. Em seguida, separe delicadamente as duas abas superiores para abrir a aba triangular.",
+      "imagem": "tutorials/spider/imgs/spider-step-14.jpg",
+      "video": "tutorials/spider/videos/spider-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Pressione o centro para baixo e embuta a aba triangular para dentro do bolso. Você está invertendo os vincos do triângulo para fazer uma dobra afundada aberta (open sink).",
+      "imagem": "tutorials/spider/imgs/spider-step-15.jpg",
+      "video": "tutorials/spider/videos/spider-step-15.mp4"
+    },
+    {
+      "numero": 16,
+      "descricao": "Vire o modelo e repita os Passos 14 e 15 do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-16.jpg",
+      "video": "tutorials/spider/videos/spider-step-16.mp4"
+    },
+    {
+      "numero": 17,
+      "descricao": "Repita os Passos 14 e 15 nas abas restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-17.jpg",
+      "video": "tutorials/spider/videos/spider-step-17.mp4"
+    },
+    {
+      "numero": 18,
+      "descricao": "Dobre as bordas superiores esquerda e direita até a linha central. Vire o modelo e repita do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-18.jpg"
+    },
+    {
+      "numero": 19,
+      "descricao": "Repita o Passo 18 nas abas restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-19.jpg",
+      "video": "tutorials/spider/videos/spider-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "Faça uma dobra invertida para dentro nas abas superiores ao longo das linhas pontilhadas. Vire o modelo e repita do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-20.jpg",
+      "video": "tutorials/spider/videos/spider-step-20.mp4"
+    },
+    {
+      "numero": 21,
+      "descricao": "Puxe um par de pernas para baixo e achate-as.",
+      "imagem": "tutorials/spider/imgs/spider-step-21.jpg",
+      "video": "tutorials/spider/videos/spider-step-21.mp4"
+    },
+    {
+      "numero": 22,
+      "descricao": "Faça uma dobra invertida para dentro nas pontas das pernas para articulá-las.",
+      "imagem": "tutorials/spider/imgs/spider-step-22.jpg",
+      "descricao2": "🕷️ Dica de dobradura: Você também pode fazer uma dobra invertida para fora nas pernas. No entanto, recomenda-se usar papel colorido dos dois lados para evitar marcas brancas.",
+      "video": "tutorials/spider/videos/spider-step-22.mp4"
+    },
+    {
+      "numero": 23,
+      "descricao": "Assopre delicadamente no orifício para inflar o corpo da aranha.",
+      "imagem": "tutorials/spider/imgs/spider-step-23.jpg",
+      "video": "tutorials/spider/videos/spider-step-23.mp4"
+    },
+    {
+      "numero": 24,
+      "descricao": "Crie outra Base Sapo repetindo os Passos 1 a 12 em uma nova folha de papel.",
+      "imagem": "tutorials/spider/imgs/spider-step-24.png"
+    },
+    {
+      "numero": 25,
+      "descricao": "Dobre a aba triangular superior para cima. Em seguida, repita do outro lado.",
+      "imagem": "tutorials/spider/imgs/spider-step-25.png"
+    },
+    {
+      "numero": 26,
+      "descricao": "Vire a aba superior direita para a esquerda e repita o Passo 25. Em seguida, repita nas abas restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-26.png",
+      "video": "tutorials/spider/videos/spider-step-26.mp4"
+    },
+    {
+      "numero": 27,
+      "descricao": "Faça uma dobra em prega (pleat) nas abas superiores esquerda e direita por trás das camadas frontais. Repita do outro lado, dobrando em um ângulo ligeiramente mais alto.",
+      "imagem": "tutorials/spider/imgs/spider-step-27.png",
+      "video": "tutorials/spider/videos/spider-step-27.mp4"
+    },
+    {
+      "numero": 28,
+      "descricao": "Na altura das camadas frontais, dobre as bordas do corpo e das pernas até a linha central. Comece dobrando de cima para baixo, criando uma dobra giratória na junção. Repita em todos os lados restantes.",
+      "imagem": "tutorials/spider/imgs/spider-step-28.png",
+      "video": "tutorials/spider/videos/spider-step-28.mp4"
+    },
+    {
+      "numero": 29,
+      "descricao": "Faça uma dobra em montanha nas pernas para cima ao longo das linhas pontilhadas.",
+      "imagem": "tutorials/spider/imgs/spider-step-29.png",
+      "descricao2": "🕷️ Dica de dobradura: Novamente, você também pode fazer uma dobra invertida para fora nas pernas. Contudo, recomenda-se usar papel colorido dos dois lados para evitar frestas brancas.",
+      "video": "tutorials/spider/videos/spider-step-29.mp4"
+    },
+    {
+      "numero": 30,
+      "descricao": "Encaixe a metade superior finalizada dentro da metade inferior.",
+      "imagem": "tutorials/spider/imgs/spider-step-30.png",
+      "video": "tutorials/spider/videos/spider-step-30.mp4"
+    },
+    {
+      "numero": 31,
+      "descricao": "Pronto! Sua aranha de origami está montada. Ajuste a posição das pernas para dar equilíbrio e realismo.",
+      "imagem": "tutorials/spider/imgs/spider-step-31.png",
+      "descricao2": "🕷️ Dica de modelagem: Dê vida à sua aranha de origami! O vídeo tutorial completo mostra como modelar e refinar o formato para um visual ainda mais realista. Com alguns ajustes extras, sua aranha ganhará um novo nível de detalhes."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/spider/"
+    }
+  ]
+}

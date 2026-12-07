@@ -7,6 +7,7 @@
   background-color: var(--color-bg-card, #ffffff);
   border-radius: var(--radius-sm, 8px);
   box-shadow: var(--shadow-sm, 0 4px 10px rgba(0, 0, 0, 0.05));
+  overflow: hidden;
 }
 
 .carousel-track {
@@ -54,10 +55,23 @@
   object-fit: scale-down;
 }
 
+/* Modo fill opcional (desativado por padrão) */
+.carousel[data-fill="true"] .carousel-media,
+.carousel-media[data-fill="true"] {
+  padding: 0;
+}
+
+.carousel[data-fill="true"] .carousel-media img,
+.carousel[data-fill="true"] .carousel-slide video,
+.carousel-media[data-fill="true"] img,
+.carousel-slide video[data-fill="true"] {
+  object-fit: cover;
+}
+
 .carousel .carousel-prev,
-.carousel .carousel-next {
+.carousel .carousel-next,
+.carousel .carousel-pause {
   position: absolute;
-  top: 50%;
   z-index: 10;
   width: 36px;
   height: 36px;
@@ -67,12 +81,29 @@
   border: 1px solid #ccc;
   border-radius: 50%;
   cursor: pointer;
-  transform: translateY(-50%);
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.carousel .carousel-prev,
+.carousel .carousel-next {
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .carousel .carousel-prev { left: 10px; }
 .carousel .carousel-next { right: 10px; }
+
+.carousel .carousel-pause {
+  top: 10px;
+  right: 10px;
+  font-size: 0.85rem;
+}
+
+.carousel .carousel-pause[aria-pressed="true"] {
+  color: #ffffff;
+  background-color: var(--color-primary, #c95c27);
+  border-color: var(--color-primary, #c95c27);
+}
 
 .carousel .carousel-prev:hover:not(:disabled),
 .carousel .carousel-next:hover:not(:disabled),
@@ -81,6 +112,12 @@
   color: #ffffff;
   background-color: var(--color-primary, #c95c27);
   transform: translateY(-50%);
+}
+
+.carousel .carousel-pause:hover:not(:disabled),
+.carousel .carousel-pause:focus-visible {
+  color: #ffffff;
+  background-color: var(--color-primary, #c95c27);
 }
 
 .carousel .carousel-dots {
