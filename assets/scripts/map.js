@@ -1,153 +1,257 @@
+/*global document, fetch, console */
+import CardFactory from "./component/card.js";
 import Header from "./component/header.js";
 
 const headerComponent = new Header();
 headerComponent.render("header", "map.html");
 
-// Para cada região: nome exibido, imagem, texto alternativo da imagem,
-// descrição longa e página que abre ao clicar.
-const REGIOES = {
-	norte: {
-		nome: "Norte",
-		imagem: "../assets/data/tutorials/frog/imgs/frog.jpg",
-		textoImagem: "Origami da região Norte",
-		descricao: "Sapo: O sapo saltador de origami é um modelo clássico que existe desde pelo menos a década de 1960, frequentemente associado a Lillian Oppenheimer e Shari Lewis. Sua principal característica é a capacidade de saltar quando pressionamos suas costas, tornando-o um modelo divertido e interativo. Sua montagem utiliza dobras simples, mas o papel fica mais espesso nas etapas finais. Pequenas imperfeições são normais e não comprometem o resultado, desde que o sapo consiga realizar seu movimento de salto.",
-		pagina: "../pages/tutorial.html?origami=frog",
-	},
-	nordeste: {
-		nome: "Nordeste",
-		imagem: "../assets/data/tutorials/camel/imgs/camel.jpg",
-		textoImagem: "Origami de Camelo da região Nordeste",
-		descricao: "Camelo: O camelo de origami simboliza força, liberdade, nobreza e velocidade. Na arte japonesa de dobrar papel, essa figura une o simbolismo tradicional do animal ao propósito meditativo de transformar uma folha simples na essência de um espírito livre e determinado.",
-		pagina: "../pages/tutorial.html?origami=camel",
-	},
-	"centro-oeste": {
-		nome: "Centro-Oeste",
-		imagem: "../assets/data/tutorials/owl/imgs/owl.jpg",
-		textoImagem: "Origami da região Centro-Oeste",
-		descricao: "Coruja: O origami de coruja simboliza sabedoria, boa sorte, proteção e um caminho livre de sofrimentos. Ele une o simbolismo universal da ave à tradição japonesa de jogos de palavras e bons desejos associados à arte de dobrar papel.",
-		pagina: "../pages/tutorial.html?origami=owl",
-	},
-	sudeste: {
-		nome: "Sudeste",
-		imagem: "../assets/data/tutorials/crab/imgs/crab-completed.jpg",
-		textoImagem: "Origami da região Sudeste",
-		descricao: "Caranguejo: O caranguejo de origami simboliza principalmente proteção, adaptação, renovação e perseverança. Na tradição japonesa e na simbologia geral das dobraduras, ele representa a capacidade de enfrentar desafios com paciência e de se proteger em ambientes em constante mudança.",
-		pagina: "../pages/tutorial.html?origami=crab",
-	},
-	sul: {
-		nome: "Sul",
-		imagem: "../assets/data/tutorials/horse/imgs/horse.jpg",
-		textoImagem: "Origami da região Sul",
-		descricao: "Cavalo: O cavalo de origami simboliza força, liberdade, nobreza e velocidade. Na arte japonesa de dobrar papel, essa figura une o simbolismo tradicional do animal ao propósito meditativo de transformar uma folha simples na essência de um espírito livre e determinado.",
-		pagina: "../pages/tutorial.html?origami=horse",
-	},
+const cardFactory = new CardFactory();
+let itemsById = null;
+
+const REGIOES = Object.freeze({
+    norte: {
+        title: "Região Norte",
+        description:
+            "Berço da Floresta Amazônica e da maior biodiversidade do planeta, onde rios e florestas abrigam espécies únicas da fauna brasileira.",
+        ctaPrompt: "Quer transformar mais espécies da Amazônia em arte?",
+        ctaLabel: "Ver todos os origamis de animais",
+        ctaUrl: "category.html?cat=animais",
+        origamiId: "frog",
+        fallbackItem: {
+            id: "frog",
+            title: "Sapo de Papel",
+            description: "Um clássico origami interativo. Pressione a parte traseira para fazê-lo saltar!",
+            image: "../assets/data/tutorials/frog/imgs/frog.jpg",
+            difficulty: "Fácil",
+            time: "5-10 min",
+            steps: "23 passos"
+        }
+    },
+    nordeste: {
+        title: "Região Nordeste",
+        description:
+            "Entre praias ensolaradas, estuários e manguezais, reúne uma rica fauna costeira presente de ponta a ponta no litoral nordestino.",
+        ctaPrompt: "Quer explorar mais dobraduras de animais?",
+        ctaLabel: "Ver todos os origamis de animais",
+        ctaUrl: "category.html?cat=animais",
+        origamiId: "crab",
+        fallbackItem: {
+            id: "crab",
+            title: "Caranguejo de Papel",
+            description: "Um modelo interessante e desafiador. Vire o caranguejo para ver seu movimento!",
+            image: "../assets/data/tutorials/crab/imgs/crab-completed.jpg",
+            difficulty: "Fácil",
+            time: "15-20 min",
+            steps: "32 passos"
+        }
+    },
+    "centro-oeste": {
+        title: "Região Centro-Oeste",
+        description:
+            "Coração do Cerrado e do Pantanal brasileiro, santuário de aves majestosas e da rica vida silvestre do interior do país.",
+        ctaPrompt: "Quer dobrar mais animais do Cerrado e do Pantanal?",
+        ctaLabel: "Ver todos os origamis de animais",
+        ctaUrl: "category.html?cat=animais",
+        origamiId: "owl",
+        fallbackItem: {
+            id: "owl",
+            title: "Coruja de Papel",
+            description: "Símbolo de sabedoria e proteção com detalhes expressivos nas asas e no olhar.",
+            image: "../assets/data/tutorials/owl/imgs/owl.jpg",
+            difficulty: "Fácil",
+            time: "10-15 min",
+            steps: "22 passos"
+        }
+    },
+    sudeste: {
+        title: "Região Sudeste",
+        description:
+            "Entre a Mata Atlântica, matas nebulares e serras, abriga dezenas de espécies de aves polinizadoras e flores nativas.",
+        ctaPrompt: "Quer conhecer mais modelos da fauna brasileira?",
+        ctaLabel: "Ver todos os origamis de animais",
+        ctaUrl: "category.html?cat=animais",
+        origamiId: "hummingbird",
+        fallbackItem: {
+            id: "hummingbird",
+            title: "Beija-Flor de Papel",
+            description: "Leveza e equilíbrio em uma dobradura inspirada nas aves da Mata Atlântica.",
+            image: "../assets/data/tutorials/hummingbird/imgs/hummingbird.jpg",
+            difficulty: "Médio",
+            time: "10-15 min",
+            steps: "24 passos"
+        }
+    },
+    sul: {
+        title: "Região Sul",
+        description:
+            "Dos pampas gaúchos às florestas de araucárias, inspira dobraduras ligadas à fauna campeira e às matas subtropicais.",
+        ctaPrompt: "Quer descobrir mais origamis de animais?",
+        ctaLabel: "Ver todos os origamis de animais",
+        ctaUrl: "category.html?cat=animais",
+        origamiId: "horse",
+        fallbackItem: {
+            id: "horse",
+            title: "Cavalo de Papel",
+            description: "Uma figura básica mas icônica. Comece a dobrar!",
+            image: "../assets/data/tutorials/horse/imgs/horse.jpg",
+            difficulty: "Fácil",
+            time: "5 min",
+            steps: "20 passos"
+        }
+    }
+});
+
+const DOM = {
+    stage: document.getElementById("map-stage"),
+    canvas: document.querySelector(".map-canvas"),
+    regions: document.querySelectorAll(".map-canvas .region"),
+    title: document.getElementById("region-title"),
+    description: document.getElementById("region-description"),
+    cardSlot: document.getElementById("featured-card-slot"),
+    ctaPrompt: document.getElementById("region-cta-prompt"),
+    ctaLink: document.getElementById("region-cta-link")
 };
 
-// true = abre a página em uma nova aba | false = na mesma aba
-const ABRIR_EM_NOVA_ABA = false;
+let selectedRegionKey = null;
 
-// true = ao tirar o mouse do mapa, volta ao texto/imagem originais do HTML
-// false = mantém a última região exibida
-const RESTAURAR_AO_SAIR = true;
-
-const mapa = document.getElementById("map-brasil");
-const titulo = document.querySelector("#map-description h1");
-const imagem = document.querySelector("#map-text img");
-const descricao = document.querySelector("#map-text p");
-
-// Guarda o conteúdo original do HTML para poder restaurá-lo depois
-const padrao = {
-	titulo: titulo.textContent,
-	src: imagem.getAttribute("src"),
-	alt: imagem.alt,
-	descricao: descricao.textContent,
-};
-
-// Descobre a região de um estado pela classe do <path> (norte, sul, ...)
-function regiaoDe(path) {
-	const chave = [...path.classList].find((c) => Object.hasOwn(REGIOES, c));
-	return chave ? { chave, ...REGIOES[chave] } : null;
+function wrapInListItem(element) {
+    const li = document.createElement("li");
+    li.appendChild(element);
+    return li;
 }
 
-function mostrar(path) {
-	const regiao = regiaoDe(path);
-	if (!regiao) return;
-	titulo.textContent = `${regiao.nome} - ${path.getAttribute("title")} (${path.id})`;
-	imagem.src = regiao.imagem;
-	imagem.alt = regiao.textoImagem;
-	descricao.textContent = regiao.descricao;
+function updateStageTint(regionKey) {
+    if (!DOM.stage) {
+        return;
+    }
+
+    if (regionKey) {
+        DOM.stage.dataset.tint = regionKey;
+    } else {
+        delete DOM.stage.dataset.tint;
+    }
 }
 
-function restaurar() {
-	titulo.textContent = padrao.titulo;
-	imagem.src = padrao.src;
-	imagem.alt = padrao.alt;
-	descricao.textContent = padrao.descricao;
+async function getItemsMap() {
+    if (itemsById) {
+        return itemsById;
+    }
+
+    itemsById = new Map();
+
+    try {
+        const response = await fetch("../assets/data/categories.json");
+        if (!response.ok) {
+            console.error(`HTTP error! status: ${response.status}`);
+            return itemsById;
+        }
+
+        const categories = await response.json();
+        categories.forEach(function (category) {
+            if (!Array.isArray(category.items)) {
+                return;
+            }
+            category.items.forEach(function (item) {
+                if (item && item.id) {
+                    itemsById.set(item.id.toLowerCase(), item);
+                }
+            });
+        });
+    } catch (error) {
+        console.error("Erro ao carregar dados:", error);
+    }
+
+    return itemsById;
 }
 
-function abrirPagina(regiao) {
-	if (!regiao.pagina) return;
-	if (ABRIR_EM_NOVA_ABA) {
-		window.open(regiao.pagina, "_blank", "noopener");
-	} else {
-		window.location.assign(regiao.pagina);
-	}
+function selectRegion(regionKey) {
+    const data = REGIOES[regionKey];
+    if (!data) {
+        return;
+    }
+
+    selectedRegionKey = regionKey;
+    updateStageTint(regionKey);
+
+    DOM.regions.forEach(function (svg) {
+        const isCurrent = svg.dataset.region === regionKey;
+        svg.classList.toggle("is-active", isCurrent);
+        svg.setAttribute("aria-pressed", String(isCurrent));
+    });
+
+    if (DOM.title) {
+        DOM.title.textContent = data.title;
+    }
+    if (DOM.description) {
+        DOM.description.textContent = data.description;
+    }
+
+    if (DOM.cardSlot) {
+        const itemFromJson = itemsById && itemsById.get(data.origamiId.toLowerCase());
+        const itemData = itemFromJson || data.fallbackItem;
+
+        const card = cardFactory.create({
+            ...itemData,
+            url: itemData.url || `tutorial.html?origami=${itemData.id}`
+        });
+
+        DOM.cardSlot.replaceChildren(wrapInListItem(card));
+    }
+
+    if (DOM.ctaPrompt) {
+        DOM.ctaPrompt.textContent = data.ctaPrompt;
+    }
+    if (DOM.ctaLink) {
+        DOM.ctaLink.textContent = data.ctaLabel;
+        DOM.ctaLink.href = data.ctaUrl;
+    }
 }
 
-// Torna cada estado acessível por teclado
-mapa.querySelectorAll("path").forEach((path) => {
-	const regiao = regiaoDe(path);
-	if (!regiao) return;
-	path.setAttribute("tabindex", "0");
-	path.setAttribute("role", "link");
-	path.setAttribute("aria-label", `${path.getAttribute("title")} — região ${regiao.nome}`);
-});
+async function initMap() {
+    if (!DOM.canvas) {
+        return;
+    }
 
-// Mouse sobre um estado -> mostra os dados da região
-mapa.addEventListener("mouseover", (e) => {
-	const path = e.target.closest("path");
-	if (path) mostrar(path);
-});
+    await getItemsMap();
 
-if (RESTAURAR_AO_SAIR) {
-	mapa.addEventListener("mouseleave", restaurar);
+    DOM.regions.forEach(function (svg) {
+        const key = svg.dataset.region;
+        const data = REGIOES[key];
+        if (!data) {
+            return;
+        }
+
+        svg.setAttribute("tabindex", "0");
+        svg.setAttribute("role", "button");
+        svg.setAttribute("aria-pressed", "false");
+        svg.setAttribute("aria-label", `Selecionar ${data.title}`);
+
+        const path = svg.querySelector("path");
+        if (path) {
+            path.addEventListener("mouseenter", function () {
+                updateStageTint(key);
+            });
+            path.addEventListener("mouseleave", function () {
+                updateStageTint(selectedRegionKey);
+            });
+            path.addEventListener("click", function () {
+                selectRegion(key);
+            });
+        }
+
+        svg.addEventListener("focus", function () {
+            updateStageTint(key);
+        });
+        svg.addEventListener("blur", function () {
+            updateStageTint(selectedRegionKey);
+        });
+        svg.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                selectRegion(key);
+            }
+        });
+    });
 }
 
-// Teclado: foco mostra, Enter/Espaço abre
-mapa.addEventListener("focusin", (e) => {
-	const path = e.target.closest("path");
-	if (path) mostrar(path);
-});
-
-mapa.addEventListener("keydown", (e) => {
-	if (e.key !== "Enter" && e.key !== " ") return;
-	const path = e.target.closest("path");
-	const regiao = path && regiaoDe(path);
-	if (regiao) {
-		e.preventDefault();
-		abrirPagina(regiao);
-	}
-});
-
-// Clique: abre a página da região.
-// Em telas de toque não existe "hover": o 1º toque mostra a região
-// e o 2º toque na mesma região abre a página.
-let tipoPonteiro = "mouse";
-let regiaoSelecionada = null;
-
-mapa.addEventListener("pointerdown", (e) => {
-	tipoPonteiro = e.pointerType;
-});
-
-mapa.addEventListener("click", (e) => {
-	const path = e.target.closest("path");
-	const regiao = path && regiaoDe(path);
-	if (!regiao) return;
-
-	if (tipoPonteiro === "touch" && regiaoSelecionada !== regiao.chave) {
-		regiaoSelecionada = regiao.chave;
-		mostrar(path);
-		return;
-	}
-	abrirPagina(regiao);
-});
+initMap();

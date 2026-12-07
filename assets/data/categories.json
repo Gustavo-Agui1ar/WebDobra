@@ -103,6 +103,17 @@
         "description": "It’s the perfect time to enjoy a relaxing craft as the temperatures cool down and the autumn leaves begin to fall.",
         "image": "../assets/data/tutorials/snail/imgs/origami-snail.jpg",
         "url": "tutorial.html?origami=snail"
+      },
+      {
+        "id": "turtle",
+        "title": "Tartaruga",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5-10 min",
+        "steps": 20,
+        "description": "Let’s learn how to fold an origami turtle, a model with a rounded, slightly three-dimensional shape.",
+        "image": "../assets/data/tutorials/turtle/imgs/origami-turtle.jpg",
+        "url": "tutorial.html?origami=turtle"
       }
     ]
   },
