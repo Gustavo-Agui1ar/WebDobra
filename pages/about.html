@@ -1,43 +1,110 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../assets/css/style.css" />
-    <link rel="stylesheet" href="../assets/css/component/header.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
 
-    <script type="module" src="../assets/scripts/about.js"></script>
-    <title>Document</title>
-  </head>
-  <body>
-    <header>
-      <div class="logo">
-        <img src="../assets/imgs/logo.svg" alt="Logo" />
-        <h1>WebDobra</h1>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/component/header.css" />
+  <link rel="stylesheet" href="../assets/css/about.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+  <script type="module" src="../assets/scripts/about.js"></script>
+  <title>Sobre</title>
+</head>
+
+<body>
+
+  <header> <!-- carregado dinamicamente --> </header>
+
+  <main class="container">
+    <section>
+      <h1>Sobre o Projeto</h1>
+      <p>O Webdobra nasceu como um projeto acadêmico da disciplina Padrões Web (ICSM49) da Universidade Tecnológica
+        Federal do Paraná (UTFPR), sob orientação do Prof. Leonelo Dell Anhol Almeida. O objetivo principal é trazer
+        mais da cultura do origami para o mundo .</p>
+      <p>A página conta com jogos, mapa, passo a passo, desafios, tutoriais e muito mais, para você que está do outro
+        lado, possa aprender e se divertir com a cultura do origami.</p>
+    </section>
+
+    <section class="card highlight">
+      <h2> Por que origami?</h2>
+      <p>A cultura do origami já teve o seu ápice em meados de 2002, quando foi impulsionado por uma coincidência
+        cultural histórica: Copa do mundo de 2002 no Japão e na coreia do Sul. Enquanto a Seleção Brasileira disputava o
+        torneio em solo asiático, o Brasil sediava simultaneamente o Mundial de Origami, no qual grandes artistas
+        internacionais foram atraídos o que resultou em uma grande cobertura midiática, popularizando a técnica em
+        oficinas, escolas, e programas de televisão por todo país.</p>
+      <p>Após um período de grande visibilidade no Brasil, especialmente em 2002, o origami foi perdendo espaço na
+        atenção do público. É nesse contexto que nasce a WebDobra, com a missão de reacender o interesse por essa arte
+        milenar, tornando-a mais acessível por meio de tutoriais, técnicas e criatividade. Afinal, toda grande criação
+        começa com uma simples folha de papel, e queremos ajudar essa arte a conquistar novos espaços e novas gerações.
+      </p>
+    </section>
+
+    <section>
+      <h2>Processo de construção</h2>
+      <p>Durante a construção do projeto, a equipe adotou a metodologia Kanban e Trello para organizar e acompanhar e
+        distribuir as tarefas ao longo do projeto. As escolhas se justificam pela flexibilidade do método, que permite
+        visualizar o fluxo de trabalho em tempo real, identificar gargalos e adaptar prioridades sem a rigidez de ciclos
+        fixos e com rápido repasse de atividades para os integrantes do grupo</p>
+      <p>A etapa de prototipagem envolveu a elaboração de um mapa do site e de um wireframe. O mapa do site foi
+        desenvolvido em formato de fluxograma, com o objetivo de representar a estrutura da plataforma e os possíveis
+        caminhos de navegação do usuário. Já o wireframe foi utilizado para planejar a organização visual das páginas,
+        definindo a disposição dos elementos e dos conteúdos antes do início da implementação.</p>
+    </section>
+
+    <section>
+      <h1>Equipe WebDobra</h1>
+
+      <div class="equipe">
+        <div class="member">
+          <img src="../assets/imgs/profile/phoenix.png" class="img-profile" alt="Foto de Gustavo" />
+          <a href="https://github.com/Gustavo-Agui1ar" target="_blank" class="github">
+            <img src="../assets/imgs/github-logo.svg" alt="">
+            <span>Gustavo Aguilar</span>
+          </a>
+        </div>
+
+        <div class="member">
+          <img src="../assets/imgs/profile/t-rex.png" class="img-profile" alt="Foto de Jhonatan" />
+          <a href="https://github.com/Jhonatan274" target="_blank" class="github">
+            <img src="../assets/imgs/github-logo.svg" alt="">
+            <span>Jhonatan Mendes</span>
+          </a>
+        </div>
+
+        <div class="member">
+          <img src="../assets/imgs/profile/dragon.png" class="img-profile" alt="Foto de Luis" />
+          <a href="https://github.com/Luis-engbit" target="_blank" class="github">
+            <img src="../assets/imgs/github-logo.svg" alt="">
+            <span>Luis Felipe</span>
+          </a>
+        </div>
+
+        <div class="member">
+          <img src="../assets/imgs/profile/lion.png" class="img-profile" alt="Foto de Matheus" />
+          <a href="https://github.com/0x4D4453" target="_blank" class="github">
+            <img src="../assets/imgs/github-logo.svg" alt="">
+            <span>Matheus Dias</span>
+          </a>
+        </div>
+
+        <div class="member">
+          <img src="../assets/imgs/profile/crocodile.png" class="img-profile" alt="Foto de Rogério">
+          <a href="https://github.com/rslabiski" target="_blank" class="github">
+            <img src="../assets/imgs/github-logo.svg" alt="">
+            <span>Rogério Slabiski Melo</span>
+          </a>
+        </div>
       </div>
-      <nav>
-        <ul>
-          <li><a href="../index.html">Inicio</a></li>
-          <li><a href="about.html" class="active">Sobre</a></li>
-          <li><a href="game.html">Memorigami</a></li>
-          <li><a href="map.html">Mapa</a></li>
-          <li><a href="category.html">Categorias</a></li>
-          <li><a href="history.html">Histórias</a></li>
-        </ul>
-      </nav>
-    </header>
+    </section>
 
-    <!-- Comentário: integrante ainda não realizou suas inserções no git por isso a página aparece apenas com seu esqueleto -->
-    <main class="about-container">
-      <!-- Conteúdo pendente de commit -->
-    </main>
+  </main>
 
-    <footer>
+  <footer>
       <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
-    </footer>
-  </body>
+  </footer>
+
+</body>
+
 </html>

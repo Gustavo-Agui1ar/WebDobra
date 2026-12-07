@@ -1,0 +1,35 @@
+.equipe {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+}
+
+.member {
+	min-width: 250px;
+	padding: 16px;
+	margin: 16px;
+	border-style: solid;
+	border-color: var(--color-header-bg);;
+	border-radius: 8px;
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
+.img-profile {
+	width: 100px;
+	object-fit: cover;
+}
+
+.github {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.github img {
+	width: 20px;
+	height: 20px;
+}
