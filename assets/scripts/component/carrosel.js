@@ -1,22 +1,25 @@
 import createOrigamiFold from "./origami_simple_fold.js";
 
 export default class Carousel {
-  constructor(element, items = []) {
+  constructor(element, items = [], options = {}) {
     if (!element) return;
 
     this.carousel = element;
     this.items = Array.isArray(items) ? items : [];
     this.currentIndex = 0;
     this.timer = null;
+    this.isPaused = false;
 
-    this.autoplay = element.dataset.autoplay === "true";
-    this.interval = Number(element.dataset.interval) || 5000;
-    this.height = Number(element.dataset.height) || 400;
+    this.autoplay = options.autoplay ?? element.dataset.autoplay === "true";
+    this.interval = Number(options.interval ?? element.dataset.interval) || 5000;
+    this.height = Number(options.height ?? element.dataset.height) || 400;
+    this.fill = Boolean(options.fill ?? element.dataset.fill === "true");
 
-    this.showTitle = element.dataset.showTitle !== "false";
-    this.showDescription = element.dataset.showDescription !== "false";
-    this.showArrows = element.dataset.showArrows !== "false";
-    this.showDots = element.dataset.showDots !== "false";
+    this.showTitle = options.showTitle ?? element.dataset.showTitle !== "false";
+    this.showDescription = options.showDescription ?? element.dataset.showDescription !== "false";
+    this.showArrows = options.showArrows ?? element.dataset.showArrows !== "false";
+    this.showDots = options.showDots ?? element.dataset.showDots !== "false";
+    this.showPause = options.showPause ?? element.dataset.showPause !== "false";
 
     this.prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
@@ -24,6 +27,7 @@ export default class Carousel {
 
     this.track = null;
     this.dotsContainer = null;
+    this.pauseBtn = null;
     this.slides = [];
     this.dots = [];
 
@@ -35,10 +39,13 @@ export default class Carousel {
   createContentNode(item) {
     if (!item) return document.createDocumentFragment();
 
+    const shouldFill = Boolean(item.fill ?? this.fill);
+
     switch (item.type) {
       case "image": {
         const figure = document.createElement("figure");
         figure.className = "carousel-media";
+        if (shouldFill) figure.dataset.fill = "true";
 
         const img = document.createElement("img");
         img.src = item.image;
@@ -64,16 +71,17 @@ export default class Carousel {
         video.src = item.video || item.src;
         video.controls = true;
         video.preload = "metadata";
+        if (shouldFill) video.dataset.fill = "true";
         return video;
       }
 
       case "origami": {
         const figure = document.createElement("figure");
         figure.className = "carousel-media origami-container";
-        
+
         const origami = createOrigamiFold(item);
         figure.appendChild(origami.render());
-        
+
         return figure;
       }
 
@@ -91,6 +99,7 @@ export default class Carousel {
 
   render() {
     this.carousel.replaceChildren();
+    this.carousel.dataset.fill = String(this.fill);
 
     if (this.items.length === 0) {
       const emptyText = document.createElement("p");
@@ -105,6 +114,7 @@ export default class Carousel {
     const hasMultipleItems = this.items.length > 1;
     const showArrows = this.showArrows && hasMultipleItems;
     const showDots = this.showDots && hasMultipleItems;
+    const showPause = this.autoplay && this.showPause && hasMultipleItems;
 
     this.track = document.createElement("div");
     this.track.className = "carousel-track";
@@ -141,6 +151,21 @@ export default class Carousel {
     });
 
     fragment.appendChild(this.track);
+
+    if (showPause) {
+      this.pauseBtn = document.createElement("button");
+      this.pauseBtn.type = "button";
+      this.pauseBtn.className = "carousel-pause";
+      this.pauseBtn.setAttribute("aria-pressed", "false");
+      this.pauseBtn.setAttribute("aria-label", "Pausar apresentação");
+
+      const iconPause = document.createElement("i");
+      iconPause.className = "fa-solid fa-pause";
+      iconPause.setAttribute("aria-hidden", "true");
+      this.pauseBtn.appendChild(iconPause);
+
+      fragment.appendChild(this.pauseBtn);
+    }
 
     if (showArrows) {
       const btnPrev = document.createElement("button");
@@ -194,17 +219,17 @@ export default class Carousel {
   bindEvents() {
     if (this.items.length <= 1) return;
 
-    if (this.showArrows) {
-      this.carousel.addEventListener("click", (e) => {
-        if (e.target.closest(".carousel-next")) {
-          this.next();
-          this.resetTimer();
-        } else if (e.target.closest(".carousel-prev")) {
-          this.previous();
-          this.resetTimer();
-        }
-      });
-    }
+    this.carousel.addEventListener("click", (e) => {
+      if (e.target.closest(".carousel-pause")) {
+        this.togglePause();
+      } else if (this.showArrows && e.target.closest(".carousel-next")) {
+        this.next();
+        this.resetTimer();
+      } else if (this.showArrows && e.target.closest(".carousel-prev")) {
+        this.previous();
+        this.resetTimer();
+      }
+    });
 
     if (this.showDots && this.dotsContainer) {
       this.dotsContainer.addEventListener("click", (e) => {
@@ -230,9 +255,35 @@ export default class Carousel {
 
     if (this.autoplay) {
       this.carousel.addEventListener("mouseenter", () => this.stop());
-      this.carousel.addEventListener("mouseleave", () => this.start());
+      this.carousel.addEventListener("mouseleave", () => {
+        if (!this.isPaused) this.start();
+      });
       this.carousel.addEventListener("focusin", () => this.stop());
-      this.carousel.addEventListener("focusout", () => this.start());
+      this.carousel.addEventListener("focusout", () => {
+        if (!this.isPaused) this.start();
+      });
+    }
+  }
+
+  togglePause() {
+    this.isPaused = !this.isPaused;
+
+    if (this.isPaused) {
+      this.stop();
+    } else {
+      this.start();
+    }
+
+    if (this.pauseBtn) {
+      this.pauseBtn.setAttribute("aria-pressed", String(this.isPaused));
+      this.pauseBtn.setAttribute(
+        "aria-label",
+        this.isPaused ? "Retomar apresentação" : "Pausar apresentação"
+      );
+      const icon = this.pauseBtn.querySelector("i");
+      if (icon) {
+        icon.className = this.isPaused ? "fa-solid fa-play" : "fa-solid fa-pause";
+      }
     }
   }
 
@@ -265,7 +316,6 @@ export default class Carousel {
   update() {
     this.updateTransform();
 
-    // Atualiza estado ativo dos dots
     if (this.showDots && this.dots.length > 0) {
       this.dots.forEach((dot, index) => {
         dot.classList.toggle("active", index === this.currentIndex);
@@ -288,12 +338,12 @@ export default class Carousel {
     if (animatedParts.length === 0) return;
 
     animatedParts.forEach((part) => (part.style.animation = "none"));
-    void currentSlide.offsetWidth; 
+    void currentSlide.offsetWidth;
     animatedParts.forEach((part) => (part.style.animation = ""));
   }
 
   start() {
-    if (!this.autoplay || this.items.length <= 1 || this.timer) return;
+    if (!this.autoplay || this.isPaused || this.items.length <= 1 || this.timer) return;
     this.timer = setInterval(() => this.next(), this.interval);
   }
 
@@ -306,6 +356,6 @@ export default class Carousel {
 
   resetTimer() {
     this.stop();
-    this.start();
+    if (!this.isPaused) this.start();
   }
 }

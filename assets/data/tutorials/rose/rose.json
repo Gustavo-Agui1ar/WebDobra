@@ -1,0 +1,107 @@
+{
+  "nome": "Rosa",
+  "tempo": "5-10 minutos",
+  "folha": "15x15 cm (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Procurando uma rosa que você possa dobrar a partir de um único quadrado de papel? Esta rosa tradicional de origami é uma ótima opção para começar!</p>",
+  "imagem": "tutorials/rose/imgs/origami-rose.jpg",
+  "video_completo": "https://www.youtube.com/embed/paycKHdQwjU",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado branco do papel voltado para cima. Dobre o papel ao meio nas duas direções e, em seguida, desdobre.",
+      "imagem": "tutorials/rose/imgs/rose-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Dobre o canto inferior esquerdo até o ponto central.",
+      "imagem": "tutorials/rose/imgs/rose-step-2.png",
+      "video": "tutorials/rose/videos/rose-step-2.mp4"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre os três cantos restantes até o ponto central.",
+      "imagem": "tutorials/rose/imgs/rose-step-3.png",
+      "descricao2": "🌹 Dica de dobradura: Em vez de mirar apenas no ponto central, concentre-se em alinhar cada canto com os cantos ao lado dele.",
+      "video": "tutorials/rose/videos/rose-step-3.mp4"
+    },
+    {
+      "numero": 4,
+      "descricao": "Dobre todos os quatro cantos até o ponto central novamente.",
+      "imagem": "tutorials/rose/imgs/rose-step-4.png",
+      "descricao2": "🌹 Dica de dobradura: Segure as camadas juntas enquanto dobra para que elas não saiam do lugar.",
+      "video": "tutorials/rose/videos/rose-step-4.mp4"
+    },
+    {
+      "numero": 5,
+      "descricao": "Dobre todos os quatro cantos até o ponto central mais uma vez.",
+      "imagem": "tutorials/rose/imgs/rose-step-5.png",
+      "video": "tutorials/rose/videos/rose-step-5.mp4"
+    },
+    {
+      "numero": 6,
+      "descricao": "Dobre os cantos centrais das quatro abas superiores para fora, de modo que suas pontas ultrapassem as bordas externas.",
+      "imagem": "tutorials/rose/imgs/rose-step-6.png",
+      "video": "tutorials/rose/videos/rose-step-6.mp4"
+    },
+    {
+      "numero": 7,
+      "descricao": "Dobre as quatro abas seguintes ao meio, levando seus cantos centrais para fora até encontrarem a primeira fileira de pétalas.",
+      "imagem": "tutorials/rose/imgs/rose-step-7.png",
+      "video": "tutorials/rose/videos/rose-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Repita com as últimas quatro abas, levando seus cantos centrais para fora até encontrarem a segunda fileira de pétalas.",
+      "imagem": "tutorials/rose/imgs/rose-step-8.png",
+      "descricao2": "🌹 Dica de dobradura: Não se preocupe se ainda não parecer perfeita. Vamos modelar as pétalas no Passo 10.",
+      "video": "tutorials/rose/videos/rose-step-8.mp4"
+    },
+    {
+      "numero": 9,
+      "descricao": "Faça uma dobra em montanha nos quatro cantos externos para trás do modelo.",
+      "imagem": "tutorials/rose/imgs/rose-step-9.png",
+      "video": "tutorials/rose/videos/rose-step-9.mp4"
+    },
+    {
+      "numero": 10,
+      "descricao": "Curve delicadamente as pétalas para fora para dar à rosa um formato mais natural.",
+      "imagem": "tutorials/rose/imgs/rose-step-10.png",
+      "descricao2": "🌹 Dica de dobradura: Use a ponta dos dedos ou as unhas para curvar as pétalas, ou experimente uma ferramenta como uma dobradeira ou uma caneta para obter curvas mais suaves. Comece pelo centro e vá em direção às bordas. Vá com calma e continue modelando até ficar satisfeito com o resultado!",
+      "video": "tutorials/rose/videos/rose-step-10.mp4"
+    },
+    {
+      "numero": 11,
+      "descricao": "Pronto! Sua rosa de origami está finalizada. Se desejar fazer uma folha para acompanhá-la, siga os passos abaixo.",
+      "imagem": "tutorials/rose/imgs/rose-step-11.png"
+    },
+    {
+      "numero": 12,
+      "descricao": "Comece com o lado colorido do papel voltado para cima. Dobre o papel ao meio na diagonal.",
+      "imagem": "tutorials/rose/imgs/rose-step-12.png"
+    },
+    {
+      "numero": 13,
+      "descricao": "Dobre o canto inferior direito da camada superior para cima, em direção à borda dobrada mais longa. Não há pontos de referência exatos para esta dobra, então ajuste o tamanho como preferir. Repita atrás.",
+      "imagem": "tutorials/rose/imgs/rose-step-13.png",
+      "video": "tutorials/rose/videos/rose-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Levante e abra a camada superior.",
+      "imagem": "tutorials/rose/imgs/rose-step-14.png",
+      "video": "tutorials/rose/videos/rose-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Pronto! A folha da sua rosa está finalizada.",
+      "imagem": "tutorials/rose/imgs/rose-step-15.png"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/rose/"
+    }
+  ]
+}

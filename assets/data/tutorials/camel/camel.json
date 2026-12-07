@@ -1,13 +1,13 @@
 {
   "nome": "Camelo",
   "tempo": "5 minutos",
-  "folha": "6 x 6 (Kami)",
+  "folha": "6x6 (Kami)",
   "dificuldade": "facil",
-  "descricao": "<p>O camelo de origami simboliza força, liberdade, nobreza e velocidade. Na arte japonesa de dobrar papel, essa figura une o simbolismo tradicional do animal ao propósito meditativo de transformar uma folha simples na essência de um espírito livre e determinado.<p>",
-  "imagem": "tutorials/camel/imgs/camel-step-1.png",
-  "video_completo": "https://www.youtube.com/watch?v=g5586TJhRw8",
+  "descricao": "<p>O camelo de origami simboliza força, liberdade, nobreza e velocidade. Na arte japonesa de dobrar papel, essa figura une o simbolismo tradicional do animal ao propósito meditativo de transformar uma folha simples na essência de um espírito livre e determinado.</p>",
+  "imagem": "tutorials/camel/imgs/origami-camel.jpg",
+  "video_completo": "https://www.youtube.com/embed/g5586TJhRw8",
   "passos": [
-     {
+    {
       "numero": 1,
       "descricao": "Comece com o lado colorido voltado para cima, em uma posição de losango. Dobre e desdobre ao longo de ambas as diagonais.",
       "imagem": "tutorials/camel/imgs/camel-step-1.png"
@@ -17,12 +17,12 @@
       "descricao": "Vire o papel.",
       "imagem": "tutorials/camel/imgs/camel-step-2.png"
     },
-        {
+    {
       "numero": 3,
       "descricao": "Dobre e desdobre ao meio em ambos os lados.",
       "imagem": "tutorials/camel/imgs/camel-step-3.png"
     },
-        {
+    {
       "numero": 4,
       "descricao": "Dobre ao longo dos vincos existentes para formar uma base quadrada.",
       "imagem": "tutorials/camel/imgs/camel-step-4.png"
@@ -162,5 +162,11 @@
       "imagem": "tutorials/camel/imgs/camel-step-27.png",
       "video": "tutorials/camel/videos/camel-step-27.mp4"
     }
-]
+  ],
+  "fontes": [
+    {
+      "nome": "Origami.me",
+      "url": "https://origami.me/camel/"
+    }
+  ]
 }
