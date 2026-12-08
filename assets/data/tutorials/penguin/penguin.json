@@ -1,0 +1,54 @@
+{
+  "nome": "How to Fold a Very Easy Origami Penguin",
+  "tempo": "Less than 5 minutos",
+  "folha": "6 x 6 in (15 x 15 cm) origami paper (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Let’s fold an origami penguin, a playful and creative project perfect for beginners of all ages.<p>",
+  "imagem": "tutorials/penguin/imgs/origami-penguin.jpg",
+  "video_completo": "https://www.youtube.com/watch?v=vZU9j7Mv3co",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Start with the colored side facing up, with the paper in a diamond position (so a corner points up).",
+      "imagem": "tutorials/penguin/imgs/penguin-step-1.jpg",
+      "descricao2": "Fold and unfold the paper in half diagonally (top corner to bottom corner). Then, turn the paper over."
+    },
+    {
+      "numero": 2,
+      "descricao": "Fold the top edges inward, but don’t fold all the way to the centerline . Leave a gap between the edges (see the next diagram for reference).",
+      "imagem": "tutorials/penguin/imgs/penguin-step-2.jpg"
+    },
+    {
+      "numero": 3,
+      "descricao": "Turn the paper over.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-3.jpg"
+    },
+    {
+      "numero": 4,
+      "descricao": "Fold the side corners inward along the dotted lines.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-4.jpg"
+    },
+    {
+      "numero": 5,
+      "descricao": "Fold the bottom corner up, using the bottom corners of the flaps from Step 4 as a guide.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-5.jpg"
+    },
+    {
+      "numero": 6,
+      "descricao": "Fold the paper in half vertically, using the crease you made back in Step 1.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-6.jpg"
+    },
+    {
+      "numero": 7,
+      "descricao": "Make an outside reverse fold at the top corner to form the penguin’s head.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-7.jpg",
+      "descricao2": "🐧 Folding tip : Make this step easier by pre-creasing the head using a valley fold and a mountain fold at the same level on both sides as shown in the video.",
+      "video": "tutorials/penguin/videos/penguin-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "",
+      "imagem": "tutorials/penguin/imgs/penguin-step-8.jpg"
+    }
+  ]
+}

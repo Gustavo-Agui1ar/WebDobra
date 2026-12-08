@@ -12,7 +12,7 @@ export default class Header {
       { label: "Início", url: this.homeUrl, key: "index.html" },
       { label: "Sobre", url: `${pagesPath}about.html`, key: "about.html" },
       { label: "Memorigami", url: `${pagesPath}game.html`, key: "game.html" },
-      { label: "Mapa", url: `${pagesPath}map.html`, key: "map.html" },
+      { label: "Fauna Brasil", url: `${pagesPath}map.html`, key: "map.html" },
       { label: "Categorias", url: `${pagesPath}category.html`, key: "category.html" },
       { label: "Histórias", url: `${pagesPath}history.html`, key: "history.html" },
     ];

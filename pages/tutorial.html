@@ -1,75 +1,64 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="stylesheet" href="../assets/css/style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="../assets/css/tutorial.css" />
-    <link
-      rel="stylesheet"
-      href="../assets/css/component/origami_simple_fold.css"
-    />
-    <link rel="stylesheet" href="../assets/css/component/carrosel.css" />
-    <link rel="stylesheet" href="../assets/css/component/header.css" />
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-    <script type="module" src="../assets/scripts/tutorial.js"></script>
-    <title>Tutorial - WebDobra</title>
-  </head>
-  <body>
-    <header></header>
+  <link rel="stylesheet" href="../assets/css/tutorial.css">
+  <link rel="stylesheet" href="../assets/css/component/origami_simple_fold.css">
+  <link rel="stylesheet" href="../assets/css/component/carrosel.css">
+  <link rel="stylesheet" href="../assets/css/component/header.css">
 
-    <main class="container main-content narrow">
-      <header class="tutorial-header">
-        <article class="tutorial-intro">
-          <div class="tutorial-text">
-            <h2 id="tutorial-title"></h2>
-            <p id="tutorial-description"></p>
-          </div>
+  <script type="module" src="../assets/scripts/tutorial.js"></script>
+  <title>Tutorial - WebDobra</title>
+</head>
 
-          <figure>
-            <img id="tutorial-main-image" src="" alt="" />
-          </figure>
-        </article>
+<body>
+  <header></header>
 
-        <section class="tutorial-meta">
-          <h3>O que precisa?</h3>
-          <ul>
-            <li><strong>Folha:</strong> <span id="meta-folha"></span></li>
-            <li><strong>Tempo:</strong> <span id="meta-tempo"></span></li>
-            <li>
-              <strong>Dificuldade:</strong>
-              <span id="meta-dificuldade"></span>
-            </li>
-          </ul>
-        </section>
+  <main class="container main-content narrow">
+    <header class="tutorial-header">
+      <article class="tutorial-intro">
+        <div class="tutorial-text">
+          <h1 id="tutorial-title">Tutorial de Origami</h1>
+          <p id="tutorial-description"></p>
+        </div>
 
-        <aside
-          id="tutorial-video-container"
-          aria-label="Vídeo do tutorial completo"
-          style="display: none"
-        ></aside>
-      </header>
+        <figure>
+          <img id="tutorial-main-image" src="../assets/imgs/logo.svg" alt="">
+        </figure>
+      </article>
 
-      <section
-        id="tutorial-steps-container"
-        class="tutorial-steps"
-        aria-label="Passos do tutorial"
-      ></section>
+      <section class="tutorial-meta">
+        <h2>O que precisa?</h2>
+        <ul>
+          <li><strong>Folha:</strong> <span id="meta-folha"></span></li>
+          <li><strong>Tempo:</strong> <span id="meta-tempo"></span></li>
+          <li>
+            <strong>Dificuldade:</strong>
+            <span id="meta-dificuldade"></span>
+          </li>
+        </ul>
+      </section>
 
-      <footer id="tutorial-sources-container" class="tutorial-sources">
-        <h3>Fontes e Referências</h3>
-        <ul id="tutorial-sources-list"></ul>
-      </footer>
-    </main>
+      <aside id="tutorial-video-container" aria-label="Vídeo do tutorial completo" style="display: none"></aside>
+    </header>
 
-    <footer>
-      <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
+    <div id="tutorial-steps-container" class="tutorial-steps" role="region" aria-label="Passos do tutorial"></div>
+
+    <footer id="tutorial-sources-container" class="tutorial-sources">
+      <h2>Fontes e Referências</h2>
+      <ul id="tutorial-sources-list"></ul>
     </footer>
-  </body>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
+  </footer>
+</body>
+
 </html>

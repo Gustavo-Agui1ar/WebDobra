@@ -1,111 +1,105 @@
 <!doctype html>
-
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
-  <link rel="stylesheet" href="../assets/css/map.css" />
-  <link rel="stylesheet" href="../assets/css/component/header.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-  <title>Mapa - WebDobra</title>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/component/header.css">
+  <link rel="stylesheet" href="../assets/css/component/card.css">
+  <link rel="stylesheet" href="../assets/css/map.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <title>Fauna Brasileira em Origami - WebDobra</title>
   <script type="module" src="../assets/scripts/map.js"></script>
-  <!-- 
-	Referências dos mapas:
-	* Daniel Pipkin: https://codepen.io/dpip
-	* JrDevCJ (GitHub): https://github.com/JrDevCJ/css-tutorial.git 
-	-->
 </head>
 
 <body>
-  <header> <!-- Renderizado dinamicamente por js--> </header>
+  <header></header>
 
   <main>
-    <div id="map-container">
-      <svg id="map-brasil" xmlns:mapsvg="http://mapsvg.com" xmlns:dc="http://purl.org/dc/elements/1.1/"
-        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg"
-        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 797">
+    <section class="map-page" aria-labelledby="map-page-title">
+      <header class="map-banner">
+        <h1 id="map-page-title">Fauna Brasileira em Origami</h1>
+        <p>
+          Clique em uma região do Brasil no mapa para fixá-la e descobrir o
+          animal símbolo representado na arte da dobradura.
+        </p>
+      </header>
 
-        <path title="Roraima" id="RR" class="norte"
-          d="M211 72L189 33L228 42L278 12L291 38L287 80L304 91L300 111L280 112L275 131L258 127L253 148L245 144L233 132L229 78Z" />
-        <path title="Amazonas" id="AM" class="norte"
-          d="M17 258L34 219L90 201L100 137L88 107L103 102L92 83L139 72L146 93L165 101L211 72L229 78L233 132L245 144L253 148L258 127L275 131L280 112L300 111L314 140L344 160L356 157L311 249L317 263L312 291L252 291L215 275L202 294L151 311L85 272Z" />
-        <path title="Amapá" id="AP" class="norte"
-          d="M473 103L433 141L408 92L383 82L380 68L418 73L445 29L460 73L475 83Z" />
-        <path title="Pará" id="PA" class="norte"
-          d="M380 68L383 82L408 92L433 141L473 103L505 128L550 138L530 194L498 223L509 228L507 238L489 254L488 283L469 312L344 303L317 263L311 249L356 157L344 160L314 140L300 111L304 91L356 78L359 67Z" />
-        <path title="Acre" id="AC" class="norte"
-          d="M154 313L116 337L81 336L77 310L47 315L27 303L17 258L85 272L151 311Z" />
-        <path title="Rondônia" id="RO" class="norte"
-          d="M252 291L252 335L283 341L285 364L268 388L197 364L181 349L179 312L154 313L151 311L202 294L215 275Z" />
-        <path title="Tocantins" id="TO" class="norte"
-          d="M469 312L488 283L489 254L507 238L509 228L498 223L522 226L517 260L542 276L530 297L552 320L555 320L556 318L539 340L549 347L548 373L518 384L496 371L485 380L468 371L471 363L464 372Z" />
+      <div class="map-layout">
+        <div class="map-stage" id="map-stage" role="group" aria-label="Mapa interativo das 5 regiões do Brasil">
+          <span class="map-region-badge" id="map-region-badge" aria-hidden="true"></span>
 
-        <path title="Maranhão" id="MA" class="nordeste"
-          d="M498 223L530 194L550 138L572 142L582 165L631 171L609 201L610 249L561 269L552 320L530 297L542 276L517 260L522 226Z" />
-        <path title="Piauí" id="PI" class="nordeste"
-          d="M552 320L561 269L610 249L609 201L631 171L635 174L641 174L656 262L655 278L641 290L613 307L593 304L591 324L572 333L556 318L555 320Z" />
-        <path title="Ceará" id="CE" class="nordeste"
-          d="M656 262L641 174L667 173L719 213L694 243L691 268L683 272L672 262Z" />
-        <path title="Rio Grande do Norte" id="RN" class="nordeste"
-          d="M694 243L719 213L753 219L763 246L736 242L734 248L714 250L720 236Z" />
-        <path title="Paraíba" id="PB" class="nordeste"
-          d="M691 268L694 243L720 236L714 250L734 248L736 242L763 246L766 266L725 281L719 261Z" />
-        <path title="Pernambuco" id="PE" class="nordeste"
-          d="M641 290L655 278L656 262L672 262L683 272L691 268L719 261L725 281L766 266L759 293L725 303L708 293L700 302L678 286L651 304Z" />
-        <path title="Alagoas" id="AL" class="nordeste"
-          d="M759 293L735 324L705 306L703 304L701 304L700 302L708 293L725 303Z" />
-        <path title="Sergipe" id="SE" class="nordeste" d="M717 344L700 333L709 322L705 306L735 324Z" />
-        <path title="Bahia" id="BA" class="nordeste"
-          d="M556 318L572 333L591 324L593 304L613 307L641 290L651 304L678 286L700 302L701 304L703 304L705 306L709 322L700 333L717 344L687 378L683 468L672 480L661 473L655 455L669 436L662 430L640 429L590 400L550 412L548 373L549 347L539 340Z" />
+          <div class="map-canvas">
+            <!-- Norte -->
+            <svg class="region norte" data-region="norte" xmlns="http://www.w3.org/2000/svg" viewBox="35 45 670 455">
+              <path
+                d="M 320 48 L 336 51 L 319 77 L 347 94 L 356 86 L 374 108 L 405 111 L 417 130 L 447 133 L 465 114 L 488 109 L 513 121 L 540 119 L 555 86 L 577 129 L 556 152 L 584 166 L 596 157 L 614 179 L 702 198 L 691 232 L 664 272 L 646 286 L 665 300 L 658 345 L 692 353 L 685 396 L 692 412 L 692 463 L 644 474 L 631 466 L 617 468 L 604 456 L 592 464 L 579 444 L 566 444 L 566 379 L 421 379 L 411 346 L 402 378 L 329 378 L 329 439 L 366 467 L 352 495 L 257 464 L 237 415 L 194 427 L 165 453 L 118 454 L 118 417 L 84 417 L 38 366 L 38 351 L 54 336 L 56 315 L 73 289 L 122 283 L 144 199 L 126 179 L 124 159 L 144 158 L 144 146 L 130 146 L 130 134 L 198 134 L 198 151 L 235 142 L 264 108 L 254 96 L 267 81 L 285 86 Z" />
+            </svg>
 
-        <path title="Mato Grosso" id="MT" class="centro-oeste"
-          d="M252 291L312 291L317 263L344 303L469 312L464 372L453 412L415 452L414 474L398 472L403 458L391 467L358 457L330 472L324 465L311 440L285 439L268 388L285 364L283 341L252 335Z" />
-        <path title="Goiás" id="GO" class="centro-oeste"
-          d="M414 474L415 452L453 412L464 372L471 363L468 371L485 380L496 371L518 384L548 373L550 412L533 415L535 432L525 435L522 424L507 430L525 435L526 475L468 487L456 503L418 486Z" />
-        <path title="Distrito Federal" id="DF" class="centro-oeste" d="M525 435L507 430L522 424Z" />
-        <path title="Mato Grosso do Sul" id="MS" class="centro-oeste"
-          d="M390 594L369 592L361 559L320 555L324 465L330 472L358 457L391 467L403 458L398 472L414 474L418 486L456 503L454 507L455 515L414 565Z" />
+            <!-- Nordeste -->
+            <svg class="region nordeste" data-region="nordeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="642 194 318 426">
+              <path
+                d="M 702 198 L 736 217 L 732 244 L 765 230 L 804 247 L 849 244 L 889 273 L 939 297 L 956 319 L 953 355 L 945 381 L 917 412 L 897 425 L 875 456 L 861 474 L 852 540 L 845 597 L 828 616 L 815 592 L 778 577 L 762 560 L 746 524 L 729 513 L 692 526 L 692 463 L 692 412 L 685 396 L 692 353 L 658 345 L 665 300 L 646 286 L 664 272 L 691 232 Z" />
+            </svg>
 
-        <path title="Minas Gerais" id="MG" class="sudeste"
-          d="M550 412L590 400L640 429L662 430L669 436L655 455L661 473L644 479L648 503L630 528L622 548L574 561L544 571L523 513L495 522L483 511L455 515L454 507L456 503L468 487L526 475L525 435L535 432L533 415Z" />
-        <path title="Espírito Santo" id="ES" class="sudeste"
-          d="M661 473L672 480L671 504L648 539L633 535L630 528L648 503L644 479Z" />
-        <path title="Rio de Janeiro" id="RJ" class="sudeste"
-          d="M574 561L622 548L630 528L633 535L648 539L627 572L575 580L574 573L586 566Z" />
-        <path title="São Paulo" id="SP" class="sudeste"
-          d="M455 515L483 511L495 522L523 513L544 571L574 561L586 566L574 573L575 580L512 617L487 606L474 571L414 565Z" />
+            <!-- Centro-Oeste -->
+            <svg class="region centro-oeste" data-region="centro-oeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="325 342 372 408">
+              <path
+                d="M 329 378 L 402 378 L 411 346 L 421 379 L 566 379 L 566 444 L 579 444 L 592 464 L 604 456 L 617 468 L 631 466 L 644 474 L 692 463 L 692 526 L 680 540 L 678 560 L 662 567 L 645 565 L 612 577 L 582 581 L 569 608 L 553 616 L 554 636 L 536 650 L 548 667 L 533 680 L 524 703 L 507 725 L 503 745 L 477 743 L 462 688 L 437 678 L 438 636 L 427 623 L 423 591 L 402 566 L 363 566 L 363 513 L 352 495 L 366 467 L 329 439 Z" />
+            </svg>
 
-        <path title="Paraná" id="PR" class="sul"
-          d="M390 594L414 565L474 571L487 606L512 617L511 617L511 618L510 618L504 625L502 632L463 633L463 632L462 632L462 633L463 633L447 646L403 637L399 625L385 624Z" />
-        <path title="Rio Grande do Sul" id="RS" class="sul"
-          d="M400 655L432 658L478 681L472 698L475 696L479 698L459 734L406 785L413 764L402 753L358 733L343 714L327 715L363 676Z" />
-        <path title="Santa Catarina" id="SC" class="sul"
-          d="M502 632L505 661L479 698L475 696L472 698L478 681L432 658L400 655L403 637L447 646L463 633Z" />
+            <!-- Sudeste -->
+            <svg class="region sudeste" data-region="sudeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="520 509 312 272">
+              <path
+                d="M 692 526 L 729 513 L 746 524 L 762 560 L 778 577 L 815 592 L 828 616 L 815 650 L 810 675 L 772 706 L 727 712 L 691 738 L 663 755 L 635 777 L 602 761 L 582 758 L 564 740 L 546 737 L 537 715 L 524 703 L 533 680 L 548 667 L 536 650 L 554 636 L 553 616 L 569 608 L 582 581 L 612 577 L 645 565 L 662 567 L 678 560 L 680 540 Z" />
+            </svg>
 
-      </svg>
-
-      <div id="map-description">
-        <h1>Mapa de Origamis</h1>
-        <div id="map-text">
-          <img src="../assets/imgs/logo.svg" alt="Imagem do Origami">
-          <p>
-            Selecione uma região e descubra o Origami dela.
-          </p>
+            <!-- Sul -->
+            <svg class="region sul" data-region="sul" xmlns="http://www.w3.org/2000/svg" viewBox="431 699 208 275">
+              <path
+                d="M 524 703 L 537 715 L 546 737 L 564 740 L 582 758 L 602 761 L 635 777 L 624 795 L 622 836 L 596 868 L 577 899 L 553 922 L 537 954 L 518 970 L 520 951 L 525 945 L 503 929 L 463 897 L 447 886 L 435 889 L 456 863 L 478 845 L 495 839 L 503 819 L 512 791 L 494 789 L 497 767 L 503 745 L 507 725 Z" />
+            </svg>
+          </div>
         </div>
 
-      </div>
-    </div>
+        <article class="region-panel panel" id="region-panel" aria-live="polite">
+          <header>
+            <h2 id="region-title">Explore as Regiões do Brasil</h2>
+            <p id="region-description">
+              Cada região brasileira guarda biomas e animais únicos. Clique
+              sobre uma região no mapa ao lado para fixá-la e conhecer seu
+              origami em destaque.
+            </p>
+          </header>
 
+          <ul class="featured-card-list" id="featured-card-slot">
+            <li class="empty-state">
+              <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
+              <span>Clique em uma região no mapa para revelar o origami</span>
+            </li>
+          </ul>
+
+          <footer>
+            <p>
+              <span id="region-cta-prompt">Quer conhecer toda a coleção de dobraduras?</span>
+              <a href="category.html?cat=animais" class="btn text" id="region-cta-link">
+                Ver todos os origamis de animais
+              </a>
+            </p>
+          </footer>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
   </footer>
-
 </body>
 
 </html>

@@ -1,0 +1,131 @@
+{
+  "nome": "How to Make an Easy Origami Turtle",
+  "tempo": "5-10 minutos",
+  "folha": "6 x 6 in (15 x 15 cm) origami paper (Kami). I used marbled paper for the model in the featured picture, but I wouldn’t recommend it, as it’s quite thick and tore a bit.",
+  "dificuldade": "facil",
+  "descricao": "<p>Let’s learn how to fold an origami turtle, a model with a rounded, slightly three-dimensional shape.<p>",
+  "imagem": "tutorials/turtle/imgs/origami-turtle.jpg",
+  "video_completo": "https://www.youtube.com/watch?v=Na4xi097Z0o",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Start with the white side of the paper facing up. Fold the paper in half vertically, then unfold to create a centerline.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Turn the paper over.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Fold the bottom left and right corners to the centerline.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Turn the paper over.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-4.png"
+    },
+    {
+      "numero": 5,
+      "descricao": "On each side, fold the bottom edge to the centerline, only through the top layer. The bottom layer will move to the front.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-5.png",
+      "video": "tutorials/turtle/videos/turtle-step-5.mp4"
+    },
+    {
+      "numero": 6,
+      "descricao": "Rotate the paper 180°.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-6.png"
+    },
+    {
+      "numero": 7,
+      "descricao": "Fold the bottom left corner to the centerline. Make sure the circled points meet.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-7.png",
+      "video": "tutorials/turtle/videos/turtle-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Fold the top flap down along the dashed line.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-8.png",
+      "descricao2": "🐢 Folding tip : Look at the dots on the diagram. They show where the flap should fold. You can also check the next diagram to see how the result should look.",
+      "video": "tutorials/turtle/videos/turtle-step-8.mp4"
+    },
+    {
+      "numero": 9,
+      "descricao": "Repeat Steps 7 and 8 on the right side.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-9.png",
+      "video": "tutorials/turtle/videos/turtle-step-9.mp4"
+    },
+    {
+      "numero": 10,
+      "descricao": "Fold the white square area in half from top to bottom along the horizontal diagonal.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-10.png",
+      "video": "tutorials/turtle/videos/turtle-step-10.mp4"
+    },
+    {
+      "numero": 11,
+      "descricao": "Fold the flap you just folded up. Use the circled points as a guide. The top flap should meet the two points where the lower layers meet.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-11.png",
+      "video": "tutorials/turtle/videos/turtle-step-11.mp4"
+    },
+    {
+      "numero": 12,
+      "descricao": "Fold the bottom right edge to meet the top edge. Crease well, then unfold.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-12.png",
+      "imagem2": "tutorials/turtle/imgs/turtle-step-12.5.png",
+      "video": "tutorials/turtle/videos/turtle-step-12.mp4"
+    },
+    {
+      "numero": 13,
+      "descricao": "Make a swivel fold as shown. Lift the top layer, fold along the crease from Step 12 , adjust the layers, then flatten.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-13.png",
+      "descricao2": "🐢 Folding tip : Here, we are shaping the left side of the turtle’s head. You can adjust the vertical crease angle to your liking.",
+      "video": "tutorials/turtle/videos/turtle-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Repeat Steps 12 and 13 on the left side.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-14.png",
+      "video": "tutorials/turtle/videos/turtle-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Pleat fold the bottom corner to form the turtle’s tail.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-15.png",
+      "descricao2": "🐢 Folding tip : This step shapes the tail and adds a 3D form to the shell. I like to start with the mountain fold by pinching the paper along the dashed line. If this step feels tricky, you can watch the video to see how I do it.",
+      "video": "tutorials/turtle/videos/turtle-step-15.mp4"
+    },
+    {
+      "numero": 16,
+      "descricao": "Turn the model over.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-16.png",
+      "video": "tutorials/turtle/videos/turtle-step-16.mp4"
+    },
+    {
+      "numero": 17,
+      "descricao": "Mountain fold the shell’s left and right corners to round the shell. There are no exact reference points, so adjust the angles to your liking. Try to fold both sides symmetrically.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-17.png",
+      "video": "tutorials/turtle/videos/turtle-step-17.mp4"
+    },
+    {
+      "numero": 18,
+      "descricao": "Pleat fold the tail to shorten it and lock the bottom layers.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-18.png",
+      "descricao2": "🐢 Folding tip : Turn the model over to pleat the tail and fold it twice, in and out. It is easier this way.",
+      "video": "tutorials/turtle/videos/turtle-step-18.mp4"
+    },
+    {
+      "numero": 19,
+      "descricao": "Narrow the legs to add shape and volume.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-19.png",
+      "descricao2": "🐢 Folding tip : You can also pleat the front legs to shorten them and add more volume to your model.",
+      "video": "tutorials/turtle/videos/turtle-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "🐢 Folding tip : I also like to pleat the head slightly to shorten it and add more volume. It makes the turtle look like it is hiding its head.",
+      "imagem": "tutorials/turtle/imgs/turtle-step-20.png"
+    }
+  ]
+}

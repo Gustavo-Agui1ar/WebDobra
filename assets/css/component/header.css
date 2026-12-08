@@ -91,17 +91,18 @@ body > header nav a.active {
     z-index: 1000;
     opacity: 0;
     visibility: hidden;
-    pointer-events: none;
     transform: translateY(-15px);
     background-color: var(--color-header-bg, #f3e5db);
     box-shadow: var(--shadow-md, 0 8px 16px rgba(0, 0, 0, 0.1));
-    transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+    transition:
+      opacity 0.25s,
+      transform 0.25s,
+      visibility 0.25s;
   }
 
   body > header nav.open {
     opacity: 1;
     visibility: visible;
-    pointer-events: auto;
     transform: translateY(0);
   }
 
