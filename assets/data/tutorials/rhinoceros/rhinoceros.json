@@ -1,235 +1,235 @@
 {
-  "nome": "Rhinoceros",
+  "nome": "Rinoceronte",
   "tempo": "20-30 minutos",
-  "folha": "9.5 x 9.5 in (24 x 24 cm) origami paper (Kami) or Kraft",
+  "folha": "Papel de origami (Kami) ou Kraft de 24 x 24 cm (9,5 x 9,5 pol.)",
   "dificuldade": "medio",
-  "descricao": "<p>Let’s learn how to fold an origami rhinoceros designed by Caleb Witte. This model has a strong shape with a large horn, a raised back, and short, sturdy legs that make it easy to recognize.<p>",
+  "descricao": "<p>Vamos aprender a dobrar um rinoceronte de origami criado por Caleb Witte. Este modelo tem um formato marcante com um chifre grande, costas elevadas e pernas curtas e robustas que o tornam fácil de reconhecer.<p>",
   "imagem": "tutorials/rhinoceros/imgs/origami-rhinoceros.jpg",
   "video_completo": "",
   "passos": [
     {
       "numero": 1,
-      "descricao": "Start with the white side of the paper facing up in a diamond position. Fold the paper in half vertically, then unfold.",
+      "descricao": "Comece com o lado branco do papel voltado para cima na posição de losango. Dobre o papel ao meio verticalmente e depois desdobre.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-1.png"
     },
     {
       "numero": 2,
-      "descricao": "Fold the bottom left and right edges to the vertical centerline.",
+      "descricao": "Dobre as bordas inferiores esquerda e direita até a linha central vertical.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-2.png"
     },
     {
       "numero": 3,
-      "descricao": "Fold the top left and right edges in half at a right angle, then unfold.",
+      "descricao": "Dobre as bordas superiores esquerda e direita ao meio em um ângulo reto e depois desdobre.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-3.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-3.mp4"
     },
     {
       "numero": 4,
-      "descricao": "Turn the paper over.",
+      "descricao": "Vire o papel do outro lado.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-4.png"
     },
     {
       "numero": 5,
-      "descricao": "Fold the top corner down along the line connecting the left and right corners. Then unfold.",
+      "descricao": "Dobre a ponta superior para baixo ao longo da linha que conecta as pontas esquerda e direita. Depois desdobre.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-5.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-5.mp4"
     },
     {
       "numero": 6,
-      "descricao": "Turn the paper over.",
+      "descricao": "Vire o papel do outro lado.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-6.png"
     },
     {
       "numero": 7,
-      "descricao": "Collapse along the existing creases to form a square shape by bringing the left and right corners down to meet the vertical centerline.",
+      "descricao": "Colapse ao longo dos vincos existentes para formar um quadrado, trazendo as pontas esquerda e direita para baixo até encontrarem a linha central vertical.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-7.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-7.mp4"
     },
     {
       "numero": 8,
-      "descricao": "Squash fold the top left flap.",
+      "descricao": "Faça uma dobra squash (achatada) na aba superior esquerda.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-8.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-8.mp4"
     },
     {
       "numero": 9,
-      "descricao": "Fold and unfold the bottom left and right edges to the vertical centerline.",
+      "descricao": "Dobre e desdobre as bordas inferiores esquerda e direita até a linha central vertical.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-9.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-9.mp4"
     },
     {
       "numero": 10,
-      "descricao": "Petal fold the horizontal edge upward to form a small corner, using the creases made in Step 9.",
+      "descricao": "Faça uma dobra pétala na borda horizontal para cima para formar uma pequena ponta, usando os vincos feitos no Passo 9.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-10.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-10.mp4"
     },
     {
       "numero": 11,
-      "descricao": "Fold the corner down along the existing crease.",
+      "descricao": "Dobre a ponta para baixo ao longo do vinco existente.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-11.png"
     },
     {
       "numero": 12,
-      "descricao": "Fold one flap back to the left side.",
+      "descricao": "Dobre uma aba de volta para o lado esquerdo.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-12.png"
     },
     {
       "numero": 13,
-      "descricao": "Repeat Steps 8 to 12 on the right side. Then fold one flap to the right.",
+      "descricao": "Repita os Passos 8 a 12 no lado direito. Em seguida, dobre uma aba para a direita.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-13.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-13.mp4"
     },
     {
       "numero": 14,
-      "descricao": "Fold the bottom corner up to the top along the existing crease.",
+      "descricao": "Dobre a ponta inferior para cima até o topo ao longo do vinco existente.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-14.png"
     },
     {
       "numero": 15,
-      "descricao": "Fold the top corner down to the circled point, then unfold.",
+      "descricao": "Dobre a ponta superior para baixo até o ponto circulado e depois desdobre.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-15.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-15.mp4"
     },
     {
       "numero": 16,
-      "descricao": "Fold the top flap down again along the existing crease.",
+      "descricao": "Dobre a aba superior para baixo novamente ao longo do vinco existente.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-16.png"
     },
     {
       "numero": 17,
-      "descricao": "Pleat the mountain fold from Step 15 upward to the nearest horizontal crease, creating a new valley fold.",
+      "descricao": "Faça uma prega (pleat) na dobra montanha do Passo 15 para cima até o vinco horizontal mais próximo, criando uma nova dobra vale.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-17.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-17.mp4"
     },
     {
       "numero": 18,
-      "descricao": "Fold the two flaps upward together.",
+      "descricao": "Dobre as duas abas para cima juntas.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-18.png"
     },
     {
       "numero": 19,
-      "descricao": "Fold the bottom corner up to the circled point, then unfold.",
+      "descricao": "Dobre a ponta inferior para cima até o ponto circulado e depois desdobre.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-19.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-19.mp4"
     },
     {
       "numero": 20,
-      "descricao": "Turn the model over.",
+      "descricao": "Vire o modelo do outro lado.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-20.png"
     },
     {
       "numero": 21,
-      "descricao": "Fold the top left and right edges to the vertical centerline.",
+      "descricao": "Dobre as bordas superiores esquerda e direita até a linha central vertical.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-21.png",
-      "descricao2": "🦏 Folding tip : Hold all the layers firmly while making these folds to avoid creating a gap at the back of the model.",
+      "descricao2": "🦏 Dica de dobradura: Segure todas as camadas com firmeza ao fazer essas dobras para evitar criar uma abertura na parte de trás do modelo.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-21.mp4"
     },
     {
       "numero": 22,
-      "descricao": "Fold the bottom corner up to the top.",
+      "descricao": "Dobre a ponta inferior para cima até o topo.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-22.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-22.mp4"
     },
     {
       "numero": 23,
-      "descricao": "Fold the top corner down along the existing crease.",
+      "descricao": "Dobre a ponta superior para baixo ao longo do vinco existente.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-23.png"
     },
     {
       "numero": 24,
-      "descricao": "Turn the model over.",
+      "descricao": "Vire o modelo do outro lado.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-24.png"
     },
     {
       "numero": 25,
-      "descricao": "Fold the two small corners upward along the existing creases.",
+      "descricao": "Dobre as duas pontas pequenas para cima ao longo dos vincos existentes.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-25.png",
-      "descricao2": "🦏 Note : I’m using a larger sheet of paper from this step onward because it makes the details easier to see on camera. This model can be folded with 6 × 6 in paper, but I recommend starting with something bigger (9.5 x 9.5 in), especially for your first fold.",
+      "descricao2": "🦏 Nota: Estou usando uma folha de papel maior a partir deste passo porque facilita a visualização dos detalhes na câmera. Este modelo pode ser dobrado com papel de 15 x 15 cm (6 × 6 pol.), mas recomendo começar com algo maior (24 x 24 cm / 9,5 x 9,5 pol.), especialmente na sua primeira tentativa.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-25.mp4"
     },
     {
       "numero": 26,
-      "descricao": "Fold the corners outward as far as they will go. The inner edges should align with the horizontal layers.",
+      "descricao": "Dobre as pontas para fora o máximo possível. As bordas internas devem se alinhar com as camadas horizontais.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-26.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-26.mp4"
     },
     {
       "numero": 27,
-      "descricao": "Fold the two small corners downward along the existing creases.",
+      "descricao": "Dobre as duas pontas pequenas para baixo ao longo dos vincos existentes.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-27.png"
     },
     {
       "numero": 28,
-      "descricao": "Gently fold the right half behind the left half. Be careful not to tear the paper, as the model becomes quite thick at this stage.",
+      "descricao": "Dobre suavemente a metade direita por trás da metade esquerda. Tenha cuidado para não rasgar o papel, pois o modelo fica bem grosso nesta etapa.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-28.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-28.mp4"
     },
     {
       "numero": 29,
-      "descricao": "Rotate the model 1/4 turn anticlockwise.",
+      "descricao": "Gire o modelo 1/4 de volta no sentido anti-horário.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-29.png"
     },
     {
       "numero": 30,
-      "descricao": "Slide the tail downward.",
+      "descricao": "Deslize a cauda para baixo.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-30.png",
-      "descricao2": "🦏 Folding tip : Gently open the leg layers and adjust the tail angle however you like. Then close the model again to set the creases.",
+      "descricao2": "🦏 Dica de dobradura: Abra suavemente as camadas das pernas e ajuste o ângulo da cauda como preferir. Em seguida, feche o modelo novamente para firmar os vincos.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-30.mp4"
     },
     {
       "numero": 31,
-      "descricao": "Fold and unfold along the dashed line. There are no exact reference points for the left end of the fold line.",
+      "descricao": "Dobre e desdobre ao longo da linha tracejada. Não há pontos de referência exatos para a extremidade esquerda da linha de dobra.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-31.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-31.mp4"
     },
     {
       "numero": 32,
-      "descricao": "Inside reverse fold the corner behind the tail flap.",
+      "descricao": "Faça uma dobra reversa para dentro na ponta atrás da aba da cauda.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-32.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-32.mp4"
     },
     {
       "numero": 33,
-      "descricao": "Crimp the tail downward.",
+      "descricao": "Faça uma dobra crimp (vinco duplo) na cauda para baixo.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-33.png",
-      "descricao2": "🦏 Folding tip : You can precrease by folding the tail front and back along the body edges. Then gently open the tail layers and crimp them on each side of the body.",
+      "descricao2": "🦏 Dica de dobradura: Você pode pré-marcar dobrando a cauda para frente e para trás ao longo das bordas do corpo. Em seguida, abra suavemente as camadas da cauda e faça a dobra crimp em cada lado do corpo.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-33.mp4"
     },
     {
       "numero": 34,
-      "descricao": "Tuck the nearest layer of the tail underneath the body. Then repeat on the back side.",
+      "descricao": "Encaixe a camada mais próxima da cauda por baixo do corpo. Em seguida, repita no lado de trás.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-34.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-34.mp4"
     },
     {
       "numero": 35,
-      "descricao": "Outside reverse fold the small horn.",
+      "descricao": "Faça uma dobra reversa para fora no chifre pequeno.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-35.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-35.mp4"
     },
     {
       "numero": 36,
-      "descricao": "Outside reverse fold the large horn. There are many layers here, so fold carefully to avoid tearing the paper.",
+      "descricao": "Faça uma dobra reversa para fora no chifre grande. Há muitas camadas aqui, então dobre com cuidado para evitar rasgar o papel.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-36.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-36.mp4"
     },
     {
       "numero": 37,
-      "descricao": "Rabbit ear fold the small flap to form an ear. Fold gently so the ear stays slightly open. Then repeat on the back side.",
+      "descricao": "Faça uma dobra orelha de coelho na aba pequena para formar uma orelha. Dobre suavemente para que a orelha fique levemente aberta. Em seguida, repita no lado de trás.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-37.png",
-      "descricao2": "🦏 Folding tip : Start by precreasing the top left fold. Fold the top edge down to the nearest vertical edge and unfold. Pinch the right corner to fold it in half, then fold it upward along the existing creases. You can shape the ear further by gently opening it and turning the tip outward to lock it in place for a more realistic look.",
+      "descricao2": "🦏 Dica de dobradura: Comece pré-marcando a dobra superior esquerda. Dobre a borda superior para baixo até a borda vertical mais próxima e desdobre. Belisque a ponta direita para dobrá-la ao meio e depois dobre-a para cima ao longo dos vincos existentes. Você pode modelar ainda mais a orelha abrindo-a suavemente e virando a ponta para fora para travá-la no lugar e obter um visual mais realista.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-37.mp4"
     },
     {
       "numero": 38,
-      "descricao": "Carefully crimp the head downward.",
+      "descricao": "Faça cuidadosamente uma dobra crimp (vinco duplo) na cabeça para baixo.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-38.png",
-      "descricao2": "🦏 Folding tip : This is the most difficult step of this origami rhinoceros, mostly because of the many layers. The fold does not need to be perfectly flat. The goal is simply to adjust the head angle slightly and give it more shape. You can watch the video for extra help with this step.",
+      "descricao2": "🦏 Dica de dobradura: Este é o passo mais difícil deste rinoceronte de origami, principalmente por causa das muitas camadas. A dobra não precisa ficar perfeitamente plana. O objetivo é apenas ajustar levemente o ângulo da cabeça e dar mais forma a ela. Você pode assistir ao vídeo para obter ajuda extra neste passo.",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-38.mp4"
     },
     {
       "numero": 39,
-      "descricao": "Push the back downward so the model becomes three-dimensional. This will also help the rhinoceros stand on its own.",
+      "descricao": "Empurre as costas para baixo para que o modelo fique tridimensional. Isso também ajudará o rinoceronte a ficar em pé sozinho.",
       "imagem": "tutorials/rhinoceros/imgs/rhinoceros-step-39.png",
       "video": "tutorials/rhinoceros/videos/rhinoceros-step-39.mp4"
     },

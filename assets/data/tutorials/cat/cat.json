@@ -1,168 +1,168 @@
 {
-  "nome": "Cat",
+  "nome": "Gato",
   "tempo": "15 minutos",
-  "folha": "cat a unique expression and a striking appearance.",
+  "folha": "uma expressão única e uma aparência marcante ao gato.",
   "dificuldade": "facil",
-  "descricao": "<p>Some origami models capture more than just a shape. They bring personality to life. This cute origami cat, designed by Nicolas Terry, does exactly that.<p>",
+  "descricao": "<p>Alguns modelos de origami capturam mais do que apenas uma forma. Eles dão vida à personalidade. Este lindo gato de origami, criado por Nicolas Terry, faz exatamente isso.<p>",
   "imagem": "tutorials/cat/imgs/origami-cat.jpg",
   "video_completo": "https://www.youtube.com/watch?v=QrdhZLMDh9k",
   "passos": [
     {
       "numero": 1,
-      "descricao": "Start with the white side facing up. Fold the paper diagonally in both directions, then unfold.",
+      "descricao": "Comece com o lado branco voltado para cima. Dobre o papel na diagonal em ambas as direções e depois desdobre.",
       "imagem": "tutorials/cat/imgs/cat-step-1.png"
     },
     {
       "numero": 2,
-      "descricao": "Fold the bottom left edge to meet the center crease.",
+      "descricao": "Dobre a borda inferior esquerda para encontrar o vinco central.",
       "imagem": "tutorials/cat/imgs/cat-step-2.png"
     },
     {
       "numero": 3,
-      "descricao": "Fold the flap created in Step 2 in half.",
+      "descricao": "Dobre a aba criada no Passo 2 ao meio.",
       "imagem": "tutorials/cat/imgs/cat-step-3.png"
     },
     {
       "numero": 4,
-      "descricao": "Unfold the flaps from Steps 2 and 3.",
+      "descricao": "Desdobre as abas dos Passos 2 e 3.",
       "imagem": "tutorials/cat/imgs/cat-step-4.png"
     },
     {
       "numero": 5,
-      "descricao": "Repeat Steps 2-4 on the right side.",
+      "descricao": "Repita os Passos 2 a 4 no lado direito.",
       "imagem": "tutorials/cat/imgs/cat-step-5.png",
       "video": "tutorials/cat/videos/cat-step-5.mp4"
     },
     {
       "numero": 6,
-      "descricao": "Mountain fold along the dotted lines, using the creases made in Steps 1 and 3.",
+      "descricao": "Faça uma dobra montanha ao longo das linhas pontilhadas, usando os vincos feitos nos Passos 1 e 3.",
       "imagem": "tutorials/cat/imgs/cat-step-6.png"
     },
     {
       "numero": 7,
-      "descricao": "Fold along the dotted lines, using the creases from Step 2 as a guide.",
+      "descricao": "Dobre ao longo das linhas pontilhadas, usando os vincos do Passo 2 como guia.",
       "imagem": "tutorials/cat/imgs/cat-step-7.png",
       "video": "tutorials/cat/videos/cat-step-7.mp4"
     },
     {
       "numero": 8,
-      "descricao": "Mountain fold the model in half from left to right along the diagonal crease made in Step 1.",
+      "descricao": "Faça uma dobra montanha no modelo ao meio, da esquerda para a direita, ao longo do vinco diagonal feito no Passo 1.",
       "imagem": "tutorials/cat/imgs/cat-step-8.png"
     },
     {
       "numero": 9,
-      "descricao": "Fold the triangle in half vertically on both sides.",
+      "descricao": "Dobre o triângulo ao meio verticalmente em ambos os lados.",
       "imagem": "tutorials/cat/imgs/cat-step-9.png"
     },
     {
       "numero": 10,
-      "descricao": "Fold and unfold the triangle in half by bringing the top corner to the bottom corner.",
+      "descricao": "Dobre e desdobre o triângulo ao meio, levando a ponta superior até a ponta inferior.",
       "imagem": "tutorials/cat/imgs/cat-step-10.png"
     },
     {
       "numero": 11,
-      "descricao": "Open the top flap of the triangle, and fold along the dotted line.",
+      "descricao": "Abra a aba superior do triângulo e dobre ao longo da linha pontilhada.",
       "imagem": "tutorials/cat/imgs/cat-step-11.png",
       "video": "tutorials/cat/videos/cat-step-11.mp4"
     },
     {
       "numero": 12,
-      "descricao": "Bring the top corner down to the bottom corner so the two triangles sit on top of each other.",
+      "descricao": "Traga a ponta superior para baixo até a ponta inferior, de modo que os dois triângulos fiquem um sobre o outro.",
       "imagem": "tutorials/cat/imgs/cat-step-12.png",
       "video": "tutorials/cat/videos/cat-step-12.mp4"
     },
     {
       "numero": 13,
-      "descricao": "Fold the top flap up along the dotted line.",
+      "descricao": "Dobre a aba superior para cima ao longo da linha pontilhada.",
       "imagem": "tutorials/cat/imgs/cat-step-13.png",
       "video": "tutorials/cat/videos/cat-step-13.mp4"
     },
     {
       "numero": 14,
-      "descricao": "Turn the model over.",
+      "descricao": "Vire o modelo do outro lado.",
       "imagem": "tutorials/cat/imgs/cat-step-14.png"
     },
     {
       "numero": 15,
-      "descricao": "Open the triangle flaps and Squash.",
+      "descricao": "Abra as abas triangulares e achate-as (dobra squash).",
       "imagem": "tutorials/cat/imgs/cat-step-15.png",
       "video": "tutorials/cat/videos/cat-step-15.mp4"
     },
     {
       "numero": 16,
-      "descricao": "Turn the model over again.",
+      "descricao": "Vire o modelo do outro lado novamente.",
       "imagem": "tutorials/cat/imgs/cat-step-16.png"
     },
     {
       "numero": 17,
-      "descricao": "Fold along the dotted line, using the reference points as a guide.",
+      "descricao": "Dobre ao longo da linha pontilhada, usando os pontos de referência como guia.",
       "imagem": "tutorials/cat/imgs/cat-step-17.png"
     },
     {
       "numero": 18,
-      "descricao": "Make a mountain fold just below the cat’s ear. 🐱 Note : From Steps 18 to 22, the diagrams show the folds on only one ear, while both ears are folded in the photos and videos. You can choose to fold one ear at a time or both ears together. Whichever feels more comfortable!",
+      "descricao": "Faça uma dobra montanha logo abaixo da orelha do gato. 🐱 Nota: Dos Passos 18 a 22, os diagramas mostram as dobras em apenas uma orelha, enquanto ambas as orelhas são dobradas nas fotos e nos vídeos. Você pode optar por dobrar uma orelha de cada vez ou ambas juntas. O que for mais confortável!",
       "imagem": "tutorials/cat/imgs/cat-step-18.png"
     },
     {
       "numero": 19,
-      "descricao": "Fold along the dotted line, creating a crease that runs from the middle of the cat’s head to the bottom of the cat’s ear.",
+      "descricao": "Dobre ao longo da linha pontilhada, criando um vinco que vai do meio da cabeça do gato até a base da orelha.",
       "imagem": "tutorials/cat/imgs/cat-step-19.png",
       "video": "tutorials/cat/videos/cat-step-19.mp4"
     },
     {
       "numero": 20,
-      "descricao": "Unfold the creases you made in Steps 18 and 19.",
+      "descricao": "Desdobre os vincos que você fez nos Passos 18 e 19.",
       "imagem": "tutorials/cat/imgs/cat-step-20.png"
     },
     {
       "numero": 21,
-      "descricao": "Inside reverse fold the ear along the creases made in Step 19.",
+      "descricao": "Faça uma dobra reversa para dentro na orelha ao longo dos vincos feitos no Passo 19.",
       "imagem": "tutorials/cat/imgs/cat-step-21.png",
       "video": "tutorials/cat/videos/cat-step-21.mp4"
     },
     {
       "numero": 22,
-      "descricao": "Inside reverse fold the ear again, this time using the creases made in Step 18.",
+      "descricao": "Faça novamente uma dobra reversa para dentro na orelha, desta vez usando os vincos feitos no Passo 18.",
       "imagem": "tutorials/cat/imgs/cat-step-22.png",
       "video": "tutorials/cat/videos/cat-step-22.mp4"
     },
     {
       "numero": 23,
-      "descricao": "Repeat Steps 18 to 22 on the other ear of the origami cat.",
+      "descricao": "Repita os Passos 18 a 22 na outra orelha do gato de origami.",
       "imagem": "tutorials/cat/imgs/cat-step-23.png",
       "video": "tutorials/cat/videos/cat-step-23.mp4"
     },
     {
       "numero": 24,
-      "descricao": "Mountain fold the top of the cat’s head to hide the top triangle.",
+      "descricao": "Faça uma dobra montanha no topo da cabeça do gato para esconder o triângulo superior.",
       "imagem": "tutorials/cat/imgs/cat-step-24.png",
       "video": "tutorials/cat/videos/cat-step-24.mp4"
     },
     {
       "numero": 25,
-      "descricao": "Fold the bottom corner of the head up along the dotted line.",
+      "descricao": "Dobre a ponta inferior da cabeça para cima ao longo da linha pontilhada.",
       "imagem": "tutorials/cat/imgs/cat-step-25.png"
     },
     {
       "numero": 26,
-      "descricao": "Fold the top flap along the dotted line to form the origami cat’s snout.",
+      "descricao": "Dobre a aba superior ao longo da linha pontilhada para formar o focinho do gato de origami.",
       "imagem": "tutorials/cat/imgs/cat-step-26.png"
     },
     {
       "numero": 27,
-      "descricao": "Mountain fold the first layer of the corner near the tail along the dotted line. Repeat on the other side.",
+      "descricao": "Faça uma dobra montanha na primeira camada da ponta próxima à cauda ao longo da linha pontilhada. Repita do outro lado.",
       "imagem": "tutorials/cat/imgs/cat-step-27.png",
       "video": "tutorials/cat/videos/cat-step-27.mp4"
     },
     {
       "numero": 28,
-      "descricao": "Fold the tail along the dotted line, using the reference points as a guide.",
+      "descricao": "Dobre a cauda ao longo da linha pontilhada, usando os pontos de referência como guia.",
       "imagem": "tutorials/cat/imgs/cat-step-28.png",
       "video": "tutorials/cat/videos/cat-step-28.mp4"
     },
     {
       "numero": 29,
-      "descricao": "Make mountain folds along both sides of the cat tail to give it a rounded shape.",
+      "descricao": "Faça dobras montanha ao longo de ambos os lados da cauda do gato para dar a ela um formato arredondado.",
       "imagem": "tutorials/cat/imgs/cat-step-29.png",
       "video": "tutorials/cat/videos/cat-step-29.mp4"
     },
