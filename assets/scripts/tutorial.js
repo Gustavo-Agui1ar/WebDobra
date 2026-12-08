@@ -5,8 +5,6 @@ const headerComponent = new Header();
 headerComponent.render("header", "category.html");
 
 const doc = {
-  menuBtn: document.getElementById("mobile-menu-btn"),
-  nav: document.getElementById("main-nav"),
   stepsContainer: document.getElementById("tutorial-steps-container"),
   title: document.getElementById("tutorial-title"),
   description: document.getElementById("tutorial-description"),
