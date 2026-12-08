@@ -1,0 +1,54 @@
+{
+  "nome": "Como Dobrar um Pinguim de Origami Muito Fácil",
+  "tempo": "Menos de 5 minutos",
+  "folha": "Papel de origami (Kami) de 15 x 15 cm (6 x 6 pol.)",
+  "dificuldade": "facil",
+  "descricao": "<p>Vamos dobrar um pinguim de origami, um projeto divertido e criativo perfeito para iniciantes de todas as idades.<p>",
+  "imagem": "tutorials/penguin/imgs/origami-penguin.jpg",
+  "video_completo": "https://www.youtube.com/watch?v=vZU9j7Mv3co",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado colorido voltado para cima, com o papel na posição de losango (com uma ponta voltada para cima).",
+      "imagem": "tutorials/penguin/imgs/penguin-step-1.jpg",
+      "descricao2": "Dobre e desdobre o papel ao meio na diagonal (ponta superior até a ponta inferior). Em seguida, vire o papel do outro lado."
+    },
+    {
+      "numero": 2,
+      "descricao": "Dobre as bordas superiores para dentro, mas não dobre até a linha central. Deixe um espaço entre as bordas (veja o próximo diagrama como referência).",
+      "imagem": "tutorials/penguin/imgs/penguin-step-2.jpg"
+    },
+    {
+      "numero": 3,
+      "descricao": "Vire o papel do outro lado.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-3.jpg"
+    },
+    {
+      "numero": 4,
+      "descricao": "Dobre as pontas laterais para dentro ao longo das linhas pontilhadas.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-4.jpg"
+    },
+    {
+      "numero": 5,
+      "descricao": "Dobre a ponta inferior para cima, usando as pontas inferiores das abas do Passo 4 como guia.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-5.jpg"
+    },
+    {
+      "numero": 6,
+      "descricao": "Dobre o papel ao meio verticalmente, usando o vinco que você fez no Passo 1.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-6.jpg"
+    },
+    {
+      "numero": 7,
+      "descricao": "Faça uma dobra reversa para fora na ponta superior para formar a cabeça do pinguim.",
+      "imagem": "tutorials/penguin/imgs/penguin-step-7.jpg",
+      "descricao2": "🐧 Dica de dobradura: Facilite este passo pré-marcando a cabeça usando uma dobra vale e uma dobra montanha no mesmo nível em ambos os lados, conforme mostrado no vídeo.",
+      "video": "tutorials/penguin/videos/penguin-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "",
+      "imagem": "tutorials/penguin/imgs/penguin-step-8.jpg"
+    }
+  ]
+}

@@ -49,7 +49,8 @@
   transition: border-color var(--transition-base);
 }
 
-.mode-card h3 {
+.mode-card h3,
+.mode-card .mode-title {
   margin-top: var(--space-xs);
   color: var(--color-text-main);
   font-size: clamp(1rem, 1.5vw, 1.25rem);
@@ -58,16 +59,24 @@
 }
 
 .easy-mode:hover,
-.easy-mode:hover img { border-color: var(--color-easy); }
+.easy-mode:hover img {
+  border-color: var(--color-easy);
+}
 
 .medium-mode:hover,
-.medium-mode:hover img { border-color: var(--color-medium); }
+.medium-mode:hover img {
+  border-color: var(--color-medium);
+}
 
 .hard-mode:hover,
-.hard-mode:hover img { border-color: var(--color-hard); }
+.hard-mode:hover img {
+  border-color: var(--color-hard);
+}
 
 .loop-mode:hover,
-.loop-mode:hover img { border-color: var(--color-loop); }
+.loop-mode:hover img {
+  border-color: var(--color-loop);
+}
 
 .game-section > header.game-header {
   display: flex;
@@ -171,7 +180,10 @@
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   animation: revelarEtapa 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
-  transition: border-color var(--transition-base), background-color var(--transition-base), box-shadow var(--transition-base);
+  transition:
+    border-color var(--transition-base),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
 }
 
 .board-container > ol > li > header {
@@ -229,11 +241,14 @@
 .board-container > ol > li[data-status="completed"] {
   border: none;
   border-radius: var(--radius-sm) 0 var(--radius-sm) var(--radius-sm);
-  background-color: color-mix(in srgb, var(--color-light-green) 42%, var(--color-bg-card));
+  background-color: color-mix(
+    in srgb,
+    var(--color-light-green) 42%,
+    var(--color-bg-card)
+  );
   clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
   box-shadow: none;
-  filter:
-    drop-shadow(0 0 1px var(--color-easy))
+  filter: drop-shadow(0 0 1px var(--color-easy))
     drop-shadow(0 0 1px var(--color-easy));
 }
 
@@ -279,11 +294,17 @@
   animation: none;
 }
 
-.board-container > ol > li[data-status="completed"] .game-card:not(:nth-child(4n + 1)) {
+.board-container
+  > ol
+  > li[data-status="completed"]
+  .game-card:not(:nth-child(4n + 1)) {
   border-left: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
 }
 
-.board-container > ol > li[data-status="completed"] .game-card:nth-child(n + 5) {
+.board-container
+  > ol
+  > li[data-status="completed"]
+  .game-card:nth-child(n + 5) {
   border-top: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
 }
 
@@ -379,14 +400,22 @@
 .game-card.hint-move {
   z-index: 3;
   border-color: var(--color-medium);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-medium) 25%, transparent), var(--shadow-md);
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--color-medium) 25%, transparent),
+    var(--shadow-md);
   animation: pulsoHint 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes pulsoHint {
-  0%   { transform: scale(1); }
-  45%  { transform: scale(1.06); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
 }
 
 /* Indicador de posição limpo */
@@ -407,7 +436,10 @@
   background-color: var(--color-bg-subtle);
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-sm);
-  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
 }
 
 .game-card.correct {
@@ -441,8 +473,7 @@ dialog {
   border: none;
   border-radius: var(--radius-md) 0 var(--radius-md) var(--radius-md);
   clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%);
-  filter:
-    drop-shadow(0 0 1px var(--color-border-solid))
+  filter: drop-shadow(0 0 1px var(--color-border-solid))
     drop-shadow(0 0 1px var(--color-border-solid))
     drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
   overflow: hidden;
@@ -470,8 +501,7 @@ dialog::before {
 }
 
 dialog[data-type="victory"] {
-  filter:
-    drop-shadow(0 0 1px var(--color-easy))
+  filter: drop-shadow(0 0 1px var(--color-easy))
     drop-shadow(0 0 1px var(--color-easy))
     drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
 }
@@ -481,8 +511,7 @@ dialog[data-type="victory"]::before {
 }
 
 dialog[data-type="defeat"] {
-  filter:
-    drop-shadow(0 0 1px var(--color-danger))
+  filter: drop-shadow(0 0 1px var(--color-danger))
     drop-shadow(0 0 1px var(--color-danger))
     drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
 }
@@ -579,9 +608,16 @@ dialog > article > footer {
 }
 
 @keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  25% { transform: translateX(-6px); }
-  75% { transform: translateX(6px); }
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -599,16 +635,27 @@ dialog > article > footer {
     grid-template-columns: repeat(min(var(--cols, 2), 2), minmax(0, 1fr));
   }
 
-  .board-container > ol > li[data-status="completed"] .game-card:nth-child(odd) {
+  .board-container
+    > ol
+    > li[data-status="completed"]
+    .game-card:nth-child(odd) {
     border-left: none;
   }
 
-  .board-container > ol > li[data-status="completed"] .game-card:nth-child(even) {
-    border-left: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+  .board-container
+    > ol
+    > li[data-status="completed"]
+    .game-card:nth-child(even) {
+    border-left: 2px dashed
+      color-mix(in srgb, var(--color-easy) 55%, transparent);
   }
 
-  .board-container > ol > li[data-status="completed"] .game-card:nth-child(n + 3) {
-    border-top: 2px dashed color-mix(in srgb, var(--color-easy) 55%, transparent);
+  .board-container
+    > ol
+    > li[data-status="completed"]
+    .game-card:nth-child(n + 3) {
+    border-top: 2px dashed
+      color-mix(in srgb, var(--color-easy) 55%, transparent);
   }
 }
 
@@ -625,7 +672,8 @@ dialog > article > footer {
     flex-shrink: 0;
   }
 
-  .mode-card h3 {
+  .mode-card h3,
+  .mode-card .mode-title {
     flex: 1;
     margin-top: 0;
     text-align: left;

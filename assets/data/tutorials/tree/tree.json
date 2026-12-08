@@ -1,0 +1,56 @@
+{
+  "nome": "How to Fold an Easy Origami Christmas Tree",
+  "tempo": "Menos de 5 minutos",
+  "folha": "6 x 6 in (15 x 15 cm) origami paper (Kami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Procurando um projeto de origami divertido e festivo? Aprenda a dobrar uma árvore de Natal tradicional de origami, um modelo fácil e encantador, perfeito para iniciantes.</p>",
+  "imagem": "tutorials/tree/imgs/origami-tree.jpg",
+  "video_completo": "",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado branco do papel virado para cima. Dobre e desdobre ao meio na diagonal.",
+      "imagem": "tutorials/tree/imgs/tree-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Gire o papel 45° no sentido horário.",
+      "imagem": "tutorials/tree/imgs/tree-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre as bordas superiores esquerda e direita em direção à linha central, criando uma base de pipa.",
+      "imagem": "tutorials/tree/imgs/tree-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Leve o canto inferior até o canto superior e dobre ao meio.",
+      "imagem": "tutorials/tree/imgs/tree-step-4.png"
+    },
+    {
+      "numero": 5,
+      "descricao": "Dobre as bordas superiores esquerda e direita em direção à linha central.",
+      "imagem": "tutorials/tree/imgs/tree-step-5.png"
+    },
+    {
+      "numero": 6,
+      "descricao": "Dobre o canto superior para baixo ao longo da linha pontilhada, usando os pontos de referência como guia.",
+      "imagem": "tutorials/tree/imgs/tree-step-6.png"
+    },
+    {
+      "numero": 7,
+      "descricao": "Dobre o canto inferior para cima ao longo da linha pontilhada até encontrar a borda inferior do triângulo verde.",
+      "imagem": "tutorials/tree/imgs/tree-step-7.png"
+    },
+    {
+      "numero": 8,
+      "descricao": "Vire o modelo do outro lado.",
+      "imagem": "tutorials/tree/imgs/tree-step-8.png"
+    },
+    {
+      "numero": 9,
+      "descricao": "",
+      "imagem": "tutorials/tree/imgs/tree-step-9.png"
+    }
+  ]
+}

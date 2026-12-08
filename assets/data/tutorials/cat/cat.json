@@ -1,0 +1,175 @@
+{
+  "nome": "Gato",
+  "tempo": "15 minutos",
+  "folha": "uma expressão única e uma aparência marcante ao gato.",
+  "dificuldade": "facil",
+  "descricao": "<p>Alguns modelos de origami capturam mais do que apenas uma forma. Eles dão vida à personalidade. Este lindo gato de origami, criado por Nicolas Terry, faz exatamente isso.<p>",
+  "imagem": "tutorials/cat/imgs/origami-cat.jpg",
+  "video_completo": "https://www.youtube.com/watch?v=QrdhZLMDh9k",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado branco voltado para cima. Dobre o papel na diagonal em ambas as direções e depois desdobre.",
+      "imagem": "tutorials/cat/imgs/cat-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Dobre a borda inferior esquerda para encontrar o vinco central.",
+      "imagem": "tutorials/cat/imgs/cat-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre a aba criada no Passo 2 ao meio.",
+      "imagem": "tutorials/cat/imgs/cat-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Desdobre as abas dos Passos 2 e 3.",
+      "imagem": "tutorials/cat/imgs/cat-step-4.png"
+    },
+    {
+      "numero": 5,
+      "descricao": "Repita os Passos 2 a 4 no lado direito.",
+      "imagem": "tutorials/cat/imgs/cat-step-5.png",
+      "video": "tutorials/cat/videos/cat-step-5.mp4"
+    },
+    {
+      "numero": 6,
+      "descricao": "Faça uma dobra montanha ao longo das linhas pontilhadas, usando os vincos feitos nos Passos 1 e 3.",
+      "imagem": "tutorials/cat/imgs/cat-step-6.png"
+    },
+    {
+      "numero": 7,
+      "descricao": "Dobre ao longo das linhas pontilhadas, usando os vincos do Passo 2 como guia.",
+      "imagem": "tutorials/cat/imgs/cat-step-7.png",
+      "video": "tutorials/cat/videos/cat-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Faça uma dobra montanha no modelo ao meio, da esquerda para a direita, ao longo do vinco diagonal feito no Passo 1.",
+      "imagem": "tutorials/cat/imgs/cat-step-8.png"
+    },
+    {
+      "numero": 9,
+      "descricao": "Dobre o triângulo ao meio verticalmente em ambos os lados.",
+      "imagem": "tutorials/cat/imgs/cat-step-9.png"
+    },
+    {
+      "numero": 10,
+      "descricao": "Dobre e desdobre o triângulo ao meio, levando a ponta superior até a ponta inferior.",
+      "imagem": "tutorials/cat/imgs/cat-step-10.png"
+    },
+    {
+      "numero": 11,
+      "descricao": "Abra a aba superior do triângulo e dobre ao longo da linha pontilhada.",
+      "imagem": "tutorials/cat/imgs/cat-step-11.png",
+      "video": "tutorials/cat/videos/cat-step-11.mp4"
+    },
+    {
+      "numero": 12,
+      "descricao": "Traga a ponta superior para baixo até a ponta inferior, de modo que os dois triângulos fiquem um sobre o outro.",
+      "imagem": "tutorials/cat/imgs/cat-step-12.png",
+      "video": "tutorials/cat/videos/cat-step-12.mp4"
+    },
+    {
+      "numero": 13,
+      "descricao": "Dobre a aba superior para cima ao longo da linha pontilhada.",
+      "imagem": "tutorials/cat/imgs/cat-step-13.png",
+      "video": "tutorials/cat/videos/cat-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Vire o modelo do outro lado.",
+      "imagem": "tutorials/cat/imgs/cat-step-14.png"
+    },
+    {
+      "numero": 15,
+      "descricao": "Abra as abas triangulares e achate-as (dobra squash).",
+      "imagem": "tutorials/cat/imgs/cat-step-15.png",
+      "video": "tutorials/cat/videos/cat-step-15.mp4"
+    },
+    {
+      "numero": 16,
+      "descricao": "Vire o modelo do outro lado novamente.",
+      "imagem": "tutorials/cat/imgs/cat-step-16.png"
+    },
+    {
+      "numero": 17,
+      "descricao": "Dobre ao longo da linha pontilhada, usando os pontos de referência como guia.",
+      "imagem": "tutorials/cat/imgs/cat-step-17.png"
+    },
+    {
+      "numero": 18,
+      "descricao": "Faça uma dobra montanha logo abaixo da orelha do gato. 🐱 Nota: Dos Passos 18 a 22, os diagramas mostram as dobras em apenas uma orelha, enquanto ambas as orelhas são dobradas nas fotos e nos vídeos. Você pode optar por dobrar uma orelha de cada vez ou ambas juntas. O que for mais confortável!",
+      "imagem": "tutorials/cat/imgs/cat-step-18.png"
+    },
+    {
+      "numero": 19,
+      "descricao": "Dobre ao longo da linha pontilhada, criando um vinco que vai do meio da cabeça do gato até a base da orelha.",
+      "imagem": "tutorials/cat/imgs/cat-step-19.png",
+      "video": "tutorials/cat/videos/cat-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "Desdobre os vincos que você fez nos Passos 18 e 19.",
+      "imagem": "tutorials/cat/imgs/cat-step-20.png"
+    },
+    {
+      "numero": 21,
+      "descricao": "Faça uma dobra reversa para dentro na orelha ao longo dos vincos feitos no Passo 19.",
+      "imagem": "tutorials/cat/imgs/cat-step-21.png",
+      "video": "tutorials/cat/videos/cat-step-21.mp4"
+    },
+    {
+      "numero": 22,
+      "descricao": "Faça novamente uma dobra reversa para dentro na orelha, desta vez usando os vincos feitos no Passo 18.",
+      "imagem": "tutorials/cat/imgs/cat-step-22.png",
+      "video": "tutorials/cat/videos/cat-step-22.mp4"
+    },
+    {
+      "numero": 23,
+      "descricao": "Repita os Passos 18 a 22 na outra orelha do gato de origami.",
+      "imagem": "tutorials/cat/imgs/cat-step-23.png",
+      "video": "tutorials/cat/videos/cat-step-23.mp4"
+    },
+    {
+      "numero": 24,
+      "descricao": "Faça uma dobra montanha no topo da cabeça do gato para esconder o triângulo superior.",
+      "imagem": "tutorials/cat/imgs/cat-step-24.png",
+      "video": "tutorials/cat/videos/cat-step-24.mp4"
+    },
+    {
+      "numero": 25,
+      "descricao": "Dobre a ponta inferior da cabeça para cima ao longo da linha pontilhada.",
+      "imagem": "tutorials/cat/imgs/cat-step-25.png"
+    },
+    {
+      "numero": 26,
+      "descricao": "Dobre a aba superior ao longo da linha pontilhada para formar o focinho do gato de origami.",
+      "imagem": "tutorials/cat/imgs/cat-step-26.png"
+    },
+    {
+      "numero": 27,
+      "descricao": "Faça uma dobra montanha na primeira camada da ponta próxima à cauda ao longo da linha pontilhada. Repita do outro lado.",
+      "imagem": "tutorials/cat/imgs/cat-step-27.png",
+      "video": "tutorials/cat/videos/cat-step-27.mp4"
+    },
+    {
+      "numero": 28,
+      "descricao": "Dobre a cauda ao longo da linha pontilhada, usando os pontos de referência como guia.",
+      "imagem": "tutorials/cat/imgs/cat-step-28.png",
+      "video": "tutorials/cat/videos/cat-step-28.mp4"
+    },
+    {
+      "numero": 29,
+      "descricao": "Faça dobras montanha ao longo de ambos os lados da cauda do gato para dar a ela um formato arredondado.",
+      "imagem": "tutorials/cat/imgs/cat-step-29.png",
+      "video": "tutorials/cat/videos/cat-step-29.mp4"
+    },
+    {
+      "numero": 30,
+      "descricao": "",
+      "imagem": "tutorials/cat/imgs/cat-step-30.png"
+    }
+  ]
+}

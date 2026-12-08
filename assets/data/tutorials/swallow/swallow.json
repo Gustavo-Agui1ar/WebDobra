@@ -1,0 +1,151 @@
+{
+  "nome": "Como Dobrar uma Andorinha de Origami Tradicional",
+  "tempo": "5-10 minutos",
+  "folha": "Papel de origami (Kami) de 15 x 15 cm (6 x 6 pol.) ou papel de origami estampado (Chiyogami)",
+  "dificuldade": "facil",
+  "descricao": "<p>Esta andorinha de origami tradicional é um modelo rápido e gratificante que você pode dobrar em menos de cinco minutos.<p>",
+  "imagem": "tutorials/swallow/imgs/origami-swallow.jpg",
+  "video_completo": "https://www.youtube.com/watch?v=b_DPEzBD58E",
+  "passos": [
+    {
+      "numero": 1,
+      "descricao": "Comece com o lado colorido voltado para cima na posição de losango. Dobre e desdobre ambas as diagonais.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-1.png"
+    },
+    {
+      "numero": 2,
+      "descricao": "Vire o papel do outro lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-2.png"
+    },
+    {
+      "numero": 3,
+      "descricao": "Dobre e desdobre ao meio em ambos os sentidos.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-3.png"
+    },
+    {
+      "numero": 4,
+      "descricao": "Colapse ao longo dos vincos para formar uma Base Quadrada.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-4.png",
+      "video": "tutorials/swallow/videos/swallow-step-4.mp4"
+    },
+    {
+      "numero": 5,
+      "descricao": "Dobre as bordas inferiores esquerda e direita (apenas a camada superior) até a linha central.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-5.png"
+    },
+    {
+      "numero": 6,
+      "descricao": "Dobre a ponta superior para baixo, usando as bordas superiores das abas como guia.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-6.png",
+      "video": "tutorials/swallow/videos/swallow-step-6.mp4"
+    },
+    {
+      "numero": 7,
+      "descricao": "Desdobre as abas do Passo 5.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-7.png",
+      "video": "tutorials/swallow/videos/swallow-step-7.mp4"
+    },
+    {
+      "numero": 8,
+      "descricao": "Faça uma dobra pétala trazendo a ponta inferior da aba superior para cima.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-8.png",
+      "video": "tutorials/swallow/videos/swallow-step-8.mp4"
+    },
+    {
+      "numero": 9,
+      "descricao": "Repita os Passos 5 a 8 no outro lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-9.png",
+      "video": "tutorials/swallow/videos/swallow-step-9.mp4"
+    },
+    {
+      "numero": 10,
+      "descricao": "Dobre as bordas inferiores esquerda e direita até a linha central.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-10.png",
+      "video": "tutorials/swallow/videos/swallow-step-10.mp4"
+    },
+    {
+      "numero": 11,
+      "descricao": "Vire o modelo do outro lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-11.png"
+    },
+    {
+      "numero": 12,
+      "descricao": "Dobre as bordas inferiores esquerda e direita até a linha central novamente.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-12.png",
+      "video": "tutorials/swallow/videos/swallow-step-12.mp4"
+    },
+    {
+      "numero": 13,
+      "descricao": "Gire a aba superior para a esquerda. Dobre ao longo da linha tracejada onde esta aba se encontra com a camada de baixo. Vinque bem e desdobre. Em seguida, repita no lado direito.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-13.png",
+      "descricao2": "🐦 Nota: O papel não ficará plano quando você fizer o vinco.",
+      "video": "tutorials/swallow/videos/swallow-step-13.mp4"
+    },
+    {
+      "numero": 14,
+      "descricao": "Dobre as abas superior e direita para a esquerda em um único movimento usando os vincos do Passo 13.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-14.png",
+      "video": "tutorials/swallow/videos/swallow-step-14.mp4"
+    },
+    {
+      "numero": 15,
+      "descricao": "Vire o modelo do outro lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-15.gif"
+    },
+    {
+      "numero": 16,
+      "descricao": "Repita o Passo 13 deste lado. 🐦 Dica de dobradura: Agora que você já pegou o jeito do movimento, tente pular a pré-marcação e ir direto para a dobra do Passo 17.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-16.png",
+      "video": "tutorials/swallow/videos/swallow-step-16.mp4"
+    },
+    {
+      "numero": 17,
+      "descricao": "Repita o Passo 14 deste lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-17.png",
+      "video": "tutorials/swallow/videos/swallow-step-17.mp4"
+    },
+    {
+      "numero": 18,
+      "descricao": "Dobre a ponta inferior para cima (apenas a aba superior) ao longo do vinco existente.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-18.png",
+      "descricao2": "🐦 Dica de dobradura: Dos Passos 18 a 20, vinque tudo bem para que sua andorinha fique bem plana. Após o Passo 21, você pode dobrar levemente o modelo ao meio para ajudá-lo a permanecer plano.",
+      "video": "tutorials/swallow/videos/swallow-step-18.mp4"
+    },
+    {
+      "numero": 19,
+      "descricao": "Dobre a ponta superior para baixo até encontrar o vinco horizontal.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-19.png",
+      "video": "tutorials/swallow/videos/swallow-step-19.mp4"
+    },
+    {
+      "numero": 20,
+      "descricao": "Dobre a aba superior para cima ao longo da linha pontilhada para formar o bico da andorinha.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-20.png",
+      "descricao2": "🐦 Dica de dobradura: Não há um ponto de referência exato, apenas ajuste como preferir.",
+      "video": "tutorials/swallow/videos/swallow-step-20.mp4"
+    },
+    {
+      "numero": 21,
+      "descricao": "Vire o modelo do outro lado.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-21.png"
+    },
+    {
+      "numero": 22,
+      "descricao": "Corte a ponta inferior ao meio ao longo da linha central.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-22.png",
+      "descricao2": "🐦 Dica de dobradura: Abra suavemente as camadas na parte de trás para cortar apenas através da camada superior.",
+      "video": "tutorials/swallow/videos/swallow-step-22.mp4"
+    },
+    {
+      "numero": 23,
+      "descricao": "Dobre as seções cortadas para fora para formar a cauda da andorinha.",
+      "imagem": "tutorials/swallow/imgs/swallow-step-23.png",
+      "video": "tutorials/swallow/videos/swallow-step-23.mp4"
+    },
+    {
+      "numero": 24,
+      "descricao": "",
+      "imagem": "tutorials/swallow/imgs/swallow-step-24.png"
+    }
+  ]
+}
