@@ -34,7 +34,7 @@
         "difficultyLabel": "Fácil",
         "time": "5 min",
         "steps": 20,
-        "description": "Uma figura básica mas icônica. Começe a dobrar!",
+        "description": "Uma figura básica mas icônica. Comece a dobrar!",
         "image": "../assets/data/tutorials/horse/imgs/origami-horse.jpg",
         "url": "tutorial.html?origami=horse"
       },
@@ -45,7 +45,7 @@
         "difficultyLabel": "Fácil",
         "time": "5 min",
         "steps": 20,
-        "description": "Um modelo simples mas memorável. Começe a dobrar!",
+        "description": "Um modelo simples mas memorável. Comece a dobrar!",
         "image": "../assets/data/tutorials/camel/imgs/origami-camel.jpg",
         "url": "tutorial.html?origami=camel"
       },
@@ -56,7 +56,7 @@
         "difficultyLabel": "Fácil",
         "time": "15-20 min",
         "steps": 18,
-        "description": "Um modelo discreto mas elegante. Começe a dobrar!",
+        "description": "Um modelo discreto mas elegante. Comece a dobrar!",
         "image": "../assets/data/tutorials/owl/imgs/origami-owl.jpg",
         "url": "tutorial.html?origami=owl"
       },
@@ -67,83 +67,288 @@
         "difficultyLabel": "Médio",
         "time": "10-15 min",
         "steps": 31,
-        "description": "Uma dobra mais desafiadora. Começe a dobrar e veja o camaleão ganhar vida!",
+        "description": "Uma dobra mais desafiadora. Comece a dobrar e veja o camaleão ganhar vida!",
         "image": "../assets/data/tutorials/chameleon/imgs/origami-chameleon.jpg",
         "url": "tutorial.html?origami=chameleon"
       },
       {
         "id": "spider",
-        "title": "Spider de Papel",
+        "title": "Aranha de Papel",
         "difficulty": "medio",
         "difficultyLabel": "Médio",
         "time": "20-30 min",
         "steps": 31,
-        "description": "Are you ready to tackle one challenging model? This origami spider will put your folding skills to the test.",
+        "description": "Pronto para encarar um modelo desafiador? Esta aranha de origami vai testar suas habilidades de dobradura.",
         "image": "../assets/data/tutorials/spider/imgs/origami-spider.jpg",
         "url": "tutorial.html?origami=spider"
       },
       {
         "id": "hummingbird",
-        "title": "Hummingbird de Papel",
+        "title": "Beija-Flor de Papel",
         "difficulty": "facil",
         "difficultyLabel": "Fácil",
         "time": "10-15 min",
         "steps": 26,
-        "description": "This origami hummingbird was designed by Cekouat León, an origami artist and wildlife enthusiast who studies animals closely. That...",
+        "description": "Este beija-flor de origami foi criado por Cekouat León, artista de origami e entusiasta da vida selvagem que estuda os animais de perto.",
         "image": "../assets/data/tutorials/hummingbird/imgs/origami-hummingbird.jpg",
         "url": "tutorial.html?origami=hummingbird"
       },
       {
         "id": "snail",
-        "title": "Snail de Papel",
+        "title": "Caracol de Papel",
         "difficulty": "facil",
         "difficultyLabel": "Fácil",
         "time": "15 min",
         "steps": 20,
-        "description": "It’s the perfect time to enjoy a relaxing craft as the temperatures cool down and the autumn leaves begin to fall.",
+        "description": "O momento perfeito para aproveitar uma dobradura relaxante enquanto as folhas caem e o clima esfria.",
         "image": "../assets/data/tutorials/snail/imgs/origami-snail.jpg",
         "url": "tutorial.html?origami=snail"
       },
       {
         "id": "turtle",
-        "title": "Tartaruga",
+        "title": "Tartaruga de Papel",
         "difficulty": "facil",
         "difficultyLabel": "Fácil",
         "time": "5-10 min",
         "steps": 20,
-        "description": "Let’s learn how to fold an origami turtle, a model with a rounded, slightly three-dimensional shape.",
+        "description": "Aprenda a dobrar uma tartaruga de origami, um modelo com formato arredondado e levemente tridimensional.",
         "image": "../assets/data/tutorials/turtle/imgs/origami-turtle.jpg",
         "url": "tutorial.html?origami=turtle"
+      },
+      {
+        "id": "rhinoceros",
+        "title": "Rinoceronte de Papel",
+        "difficulty": "medio",
+        "difficultyLabel": "Médio",
+        "time": "20-30 min",
+        "steps": 40,
+        "description": "Aprenda a dobrar um rinoceronte de origami criado por Caleb Witte, um modelo imponente com chifre marcante e dorso elevado.",
+        "image": "../assets/data/tutorials/rhinoceros/imgs/origami-rhinoceros.jpg",
+        "url": "tutorial.html?origami=rhinoceros"
+      },
+      {
+        "id": "cat",
+        "title": "Gato de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "15 min",
+        "steps": 30,
+        "description": "Alguns modelos de origami capturam mais do que uma forma: eles ganham personalidade. Este gato simpático foi criado por Nicolas Terry.",
+        "image": "../assets/data/tutorials/cat/imgs/origami-cat.jpg",
+        "url": "tutorial.html?origami=cat"
+      },
+      {
+        "id": "penguin",
+        "title": "Pinguim de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "Menos de 5 min",
+        "steps": 8,
+        "description": "Dobre um pinguim de origami, um projeto divertido e criativo perfeito para iniciantes de todas as idades.",
+        "image": "../assets/data/tutorials/penguin/imgs/origami-penguin.jpg",
+        "url": "tutorial.html?origami=penguin"
+      },
+      {
+        "id": "swallow",
+        "title": "Andorinha de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5-10 min",
+        "steps": 24,
+        "description": "Esta andorinha tradicional de origami é um modelo rápido e gratificante que você pode dobrar em menos de cinco minutos.",
+        "image": "../assets/data/tutorials/swallow/imgs/origami-swallow.jpg",
+        "url": "tutorial.html?origami=swallow"
       }
     ]
   },
   {
     "id": "flores",
     "title": "Flores e Plantas",
-    "description": "Modelos delicados inspirados na natureza e arranjos florais.",
+    "description": "Modelos delicados inspirados na natureza, florestas e arranjos botânicos.",
     "image": "../assets/data/tutorials/rose/imgs/origami-rose.jpg",
     "items": [
       {
         "id": "rose",
-        "title": "Rose de Papel",
+        "title": "Rosa de Papel",
         "difficulty": "facil",
         "difficultyLabel": "Fácil",
         "time": "5-10 min",
         "steps": 15,
-        "description": "Looking for a rose you can fold from a single square of paper? This traditional origami rose is a lovely one to start with!",
+        "description": "Procurando uma rosa que possa ser dobrada com apenas um quadrado de papel? Esta rosa tradicional de origami é uma ótima opção para começar!",
         "image": "../assets/data/tutorials/rose/imgs/origami-rose.jpg",
         "url": "tutorial.html?origami=rose"
       },
       {
         "id": "folha",
-        "title": "Folha",
+        "title": "Folha de Papel",
         "difficulty": "facil",
         "difficultyLabel": "Fácil",
-        "time": "Less than 5 min",
+        "time": "Menos de 5 min",
         "steps": 12,
-        "description": "Depending on the season, trees either grow new leaves or shed them in vibrant shades of green, red, orange, yellow, or brown.",
+        "description": "Dependendo da estação do ano, as árvores ganham novas folhas ou as renovam em tons vibrantes de verde, vermelho, laranja, amarelo ou marrom.",
         "image": "../assets/data/tutorials/leaf/imgs/origami_leaf.jpg",
         "url": "tutorial.html?origami=leaf"
+      },
+      {
+        "id": "mushroom",
+        "title": "Cogumelo de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "10 min",
+        "steps": 23,
+        "description": "Aprenda a dobrar este cogumelo de origami criado por Michel Grand.",
+        "image": "../assets/data/tutorials/mushroom/imgs/origami-mushroom.jpg",
+        "url": "tutorial.html?origami=mushroom"
+      },
+      {
+        "id": "tree",
+        "title": "Árvore de Natal de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "Menos de 5 min",
+        "steps": 9,
+        "description": "Procurando um projeto divertido e festivo? Aprenda a dobrar uma árvore de Natal tradicional de origami, um modelo fácil e encantador.",
+        "image": "../assets/data/tutorials/tree/imgs/origami-tree.jpg",
+        "url": "tutorial.html?origami=tree"
+      }
+    ]
+  },
+  {
+    "id": "norte",
+    "title": "Região Norte",
+    "description": "Espécies representativas da Floresta Amazônica e dos rios do Norte do Brasil em dobraduras.",
+    "image": "../assets/data/tutorials/frog/imgs/origami-frog.jpg",
+    "items": [
+      {
+        "id": "frog",
+        "title": "Sapo de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5-10 min",
+        "steps": 23,
+        "description": "Um clássico origami interativo. Pressione a parte traseira para fazê-lo saltar!",
+        "image": "../assets/data/tutorials/frog/imgs/origami-frog.jpg",
+        "url": "tutorial.html?origami=frog"
+      },
+      {
+        "id": "spider",
+        "title": "Aranha de Papel",
+        "difficulty": "medio",
+        "difficultyLabel": "Médio",
+        "time": "20-30 min",
+        "steps": 31,
+        "description": "Pronto para encarar um modelo desafiador? Esta aranha de origami vai testar suas habilidades de dobradura.",
+        "image": "../assets/data/tutorials/spider/imgs/origami-spider.jpg",
+        "url": "tutorial.html?origami=spider"
+      }
+    ]
+  },
+  {
+    "id": "nordeste",
+    "title": "Região Nordeste",
+    "description": "Fauna costeira dos manguezais, recifes e praias do litoral nordestino em origami.",
+    "image": "../assets/data/tutorials/crab/imgs/origami-crab.jpg",
+    "items": [
+      {
+        "id": "crab",
+        "title": "Caranguejo de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "15-20 min",
+        "steps": 32,
+        "description": "Um modelo interessante e desafiador. Vire o caranguejo para ver seu movimento!",
+        "image": "../assets/data/tutorials/crab/imgs/origami-crab.jpg",
+        "url": "tutorial.html?origami=crab"
+      },
+      {
+        "id": "turtle",
+        "title": "Tartaruga de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5-10 min",
+        "steps": 20,
+        "description": "Aprenda a dobrar uma tartaruga de origami, um modelo com formato arredondado e levemente tridimensional.",
+        "image": "../assets/data/tutorials/turtle/imgs/origami-turtle.jpg",
+        "url": "tutorial.html?origami=turtle"
+      }
+    ]
+  },
+  {
+    "id": "centro-oeste",
+    "title": "Região Centro-Oeste",
+    "description": "Aves e animais simbólicos do Cerrado e do Pantanal brasileiro.",
+    "image": "../assets/data/tutorials/owl/imgs/origami-owl.jpg",
+    "items": [
+      {
+        "id": "owl",
+        "title": "Coruja de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "15-20 min",
+        "steps": 18,
+        "description": "Um modelo discreto mas elegante. Comece a dobrar!",
+        "image": "../assets/data/tutorials/owl/imgs/origami-owl.jpg",
+        "url": "tutorial.html?origami=owl"
+      }
+    ]
+  },
+  {
+    "id": "sudeste",
+    "title": "Região Sudeste",
+    "description": "Aves da Mata Atlântica e das serras do Sudeste representadas na arte do papel.",
+    "image": "../assets/data/tutorials/hummingbird/imgs/origami-hummingbird.jpg",
+    "items": [
+      {
+        "id": "hummingbird",
+        "title": "Beija-Flor de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "10-15 min",
+        "steps": 26,
+        "description": "Este beija-flor de origami foi criado por Cekouat León, artista de origami e entusiasta da vida selvagem que estuda os animais de perto.",
+        "image": "../assets/data/tutorials/hummingbird/imgs/origami-hummingbird.jpg",
+        "url": "tutorial.html?origami=hummingbird"
+      },
+      {
+        "id": "swallow",
+        "title": "Andorinha de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5-10 min",
+        "steps": 24,
+        "description": "Esta andorinha tradicional de origami é um modelo rápido e gratificante que você pode dobrar em menos de cinco minutos.",
+        "image": "../assets/data/tutorials/swallow/imgs/origami-swallow.jpg",
+        "url": "tutorial.html?origami=swallow"
+      }
+    ]
+  },
+  {
+    "id": "sul",
+    "title": "Região Sul",
+    "description": "Animais dos Pampas e do litoral sulista do Brasil em dobraduras.",
+    "image": "../assets/data/tutorials/horse/imgs/origami-horse.jpg",
+    "items": [
+      {
+        "id": "horse",
+        "title": "Cavalo de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "5 min",
+        "steps": 20,
+        "description": "Uma figura básica mas icônica. Comece a dobrar!",
+        "image": "../assets/data/tutorials/horse/imgs/origami-horse.jpg",
+        "url": "tutorial.html?origami=horse"
+      },
+      {
+        "id": "penguin",
+        "title": "Pinguim de Papel",
+        "difficulty": "facil",
+        "difficultyLabel": "Fácil",
+        "time": "Menos de 5 min",
+        "steps": 8,
+        "description": "Dobre um pinguim de origami, um projeto divertido e criativo perfeito para iniciantes de todas as idades.",
+        "image": "../assets/data/tutorials/penguin/imgs/origami-penguin.jpg",
+        "url": "tutorial.html?origami=penguin"
       }
     ]
   }

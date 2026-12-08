@@ -15,7 +15,7 @@ const cardsData = [
         difficulty: "facil",
         difficultyLabel: "Fácil",
         id: "frog",
-        image: "assets/data/tutorials/frog/imgs/origami-frog.jpg",
+        image: "assets/data/tutorials/frog/imgs/frog-step-23.png",
         steps: 23,
         time: "5 min",
         title: "Sapo de Papel",
@@ -27,22 +27,23 @@ const cardsData = [
         difficulty: "medio",
         difficultyLabel: "Médio",
         id: "flower",
-        image: "assets/data/tutorials/rose/imgs/origami-rose.jpg",
+        image: "assets/data/tutorials/flower/imgs/flower-step-30.png",
         steps: 30,
         time: "10 min",
-        title: "Roza",
-        url: "pages/tutorial.html?origami=rose"
+        title: "Flor de Lótus",
+        url: "pages/tutorial.html?origami=flower"
     },
     {
-        description: "Desdobre o fundo do mar aprendendo a fazer um caraquejo!",
+        description: "O famoso barquinho. Muito simples de fazer e " +
+        "perfeito para ensinar crianças.",
         difficulty: "facil",
         difficultyLabel: "Fácil",
         id: "boat",
-        image: "assets/data/tutorials/crab/imgs/origami-crab.jpg",
+        image: "assets/data/tutorials/boat/imgs/boat-step-15.png",
         steps: 15,
         time: "3 min",
-        title: "Caranguejo",
-        url: "pages/tutorial.html?origami=crab"
+        title: "Barco Tradicional",
+        url: "pages/tutorial.html?origami=boat"
     }
 ];
 
@@ -50,7 +51,7 @@ const bannerItems = [
     {
         description: "Pulando direto para o tutorial do sapo, você " +
         "aprenderá os fundamentos do origami de forma divertida e prática!",
-        image: "assets/imgs/frog-initial.jpg",
+        image: "assets/imgs/logo.svg",
         title: "Novo na arte do Origami? Comece com o Tutorial do Sapo!",
         type: "image",
         url: "pages/tutorial.html?origami=frog"
@@ -58,7 +59,7 @@ const bannerItems = [
     {
         description: "Clique aqui para explorar todas as nossas " +
         "categorias e tutoriais passo a passo!",
-        image: "assets/imgs/origami-world.jpg",
+        image: "assets/imgs/logo.svg",
         title: "Descubra o Mundo dos Origamis",
         type: "image",
         url: "pages/category.html"
@@ -66,7 +67,7 @@ const bannerItems = [
     {
         description: "Descubra a rica história do origami e como essa " +
         "arte antiga se desenvolveu ao longo do tempo!",
-        image: "assets/imgs/history.jpg",
+        image: "assets/imgs/logo.svg",
         title: "Aprenda a História do Origami",
         type: "image",
         url: "pages/history.html"
@@ -74,7 +75,7 @@ const bannerItems = [
     {
         description: "Coloque seus conhecimentos à prova e domine a " +
         "arte do origami com o jogo Memorigami!",
-        image: "assets/imgs/origami-game.webp",
+        image: "assets/imgs/logo.svg",
         title: "Teste seus Conhecimentos sobre Origami e Dobre com Maestria",
         type: "image",
         url: "pages/game.html"

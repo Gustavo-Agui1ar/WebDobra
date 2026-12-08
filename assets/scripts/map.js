@@ -17,14 +17,14 @@ const REGIOES = Object.freeze({
         description:
             "Berço da Floresta Amazônica e da maior biodiversidade do planeta, onde rios e florestas abrigam espécies únicas da fauna brasileira.",
         ctaPrompt: "Quer transformar mais espécies da Amazônia em arte?",
-        ctaLabel: "Ver todos os origamis de animais",
-        ctaUrl: "category.html?cat=animais",
+        ctaLabel: "Ver origamis da Região Norte",
+        ctaUrl: "category.html?cat=norte",
         origamiId: "frog",
         fallbackItem: {
             id: "frog",
             title: "Sapo de Papel",
             description: "Um clássico origami interativo. Pressione a parte traseira para fazê-lo saltar!",
-            image: "../assets/data/tutorials/frog/imgs/frog.jpg",
+            image: "../assets/data/tutorials/frog/imgs/origami-frog.jpg",
             difficulty: "Fácil",
             time: "5-10 min",
             steps: "23 passos"
@@ -34,15 +34,15 @@ const REGIOES = Object.freeze({
         title: "Região Nordeste",
         description:
             "Entre praias ensolaradas, estuários e manguezais, reúne uma rica fauna costeira presente de ponta a ponta no litoral nordestino.",
-        ctaPrompt: "Quer explorar mais dobraduras de animais?",
-        ctaLabel: "Ver todos os origamis de animais",
-        ctaUrl: "category.html?cat=animais",
+        ctaPrompt: "Quer explorar mais dobraduras do litoral nordestino?",
+        ctaLabel: "Ver origamis da Região Nordeste",
+        ctaUrl: "category.html?cat=nordeste",
         origamiId: "crab",
         fallbackItem: {
             id: "crab",
             title: "Caranguejo de Papel",
             description: "Um modelo interessante e desafiador. Vire o caranguejo para ver seu movimento!",
-            image: "../assets/data/tutorials/crab/imgs/crab-completed.jpg",
+            image: "../assets/data/tutorials/crab/imgs/origami-crab.jpg",
             difficulty: "Fácil",
             time: "15-20 min",
             steps: "32 passos"
@@ -53,50 +53,50 @@ const REGIOES = Object.freeze({
         description:
             "Coração do Cerrado e do Pantanal brasileiro, santuário de aves majestosas e da rica vida silvestre do interior do país.",
         ctaPrompt: "Quer dobrar mais animais do Cerrado e do Pantanal?",
-        ctaLabel: "Ver todos os origamis de animais",
-        ctaUrl: "category.html?cat=animais",
+        ctaLabel: "Ver origamis da Região Centro-Oeste",
+        ctaUrl: "category.html?cat=centro-oeste",
         origamiId: "owl",
         fallbackItem: {
             id: "owl",
             title: "Coruja de Papel",
-            description: "Símbolo de sabedoria e proteção com detalhes expressivos nas asas e no olhar.",
-            image: "../assets/data/tutorials/owl/imgs/owl.jpg",
+            description: "Um modelo discreto mas elegante. Comece a dobrar!",
+            image: "../assets/data/tutorials/owl/imgs/origami-owl.jpg",
             difficulty: "Fácil",
-            time: "10-15 min",
-            steps: "22 passos"
+            time: "15-20 min",
+            steps: "18 passos"
         }
     },
     sudeste: {
         title: "Região Sudeste",
         description:
             "Entre a Mata Atlântica, matas nebulares e serras, abriga dezenas de espécies de aves polinizadoras e flores nativas.",
-        ctaPrompt: "Quer conhecer mais modelos da fauna brasileira?",
-        ctaLabel: "Ver todos os origamis de animais",
-        ctaUrl: "category.html?cat=animais",
+        ctaPrompt: "Quer conhecer mais modelos da Mata Atlântica?",
+        ctaLabel: "Ver origamis da Região Sudeste",
+        ctaUrl: "category.html?cat=sudeste",
         origamiId: "hummingbird",
         fallbackItem: {
             id: "hummingbird",
             title: "Beija-Flor de Papel",
             description: "Leveza e equilíbrio em uma dobradura inspirada nas aves da Mata Atlântica.",
-            image: "../assets/data/tutorials/hummingbird/imgs/hummingbird.jpg",
-            difficulty: "Médio",
+            image: "../assets/data/tutorials/hummingbird/imgs/origami-hummingbird.jpg",
+            difficulty: "Fácil",
             time: "10-15 min",
-            steps: "24 passos"
+            steps: "26 passos"
         }
     },
     sul: {
         title: "Região Sul",
         description:
             "Dos pampas gaúchos às florestas de araucárias, inspira dobraduras ligadas à fauna campeira e às matas subtropicais.",
-        ctaPrompt: "Quer descobrir mais origamis de animais?",
-        ctaLabel: "Ver todos os origamis de animais",
-        ctaUrl: "category.html?cat=animais",
+        ctaPrompt: "Quer descobrir mais origamis do Sul do Brasil?",
+        ctaLabel: "Ver origamis da Região Sul",
+        ctaUrl: "category.html?cat=sul",
         origamiId: "horse",
         fallbackItem: {
             id: "horse",
             title: "Cavalo de Papel",
             description: "Uma figura básica mas icônica. Comece a dobrar!",
-            image: "../assets/data/tutorials/horse/imgs/horse.jpg",
+            image: "../assets/data/tutorials/horse/imgs/origami-horse.jpg",
             difficulty: "Fácil",
             time: "5 min",
             steps: "20 passos"
