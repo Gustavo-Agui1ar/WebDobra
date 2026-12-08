@@ -44,8 +44,13 @@
   justify-content: center;
   align-items: center;
   padding: var(--space-lg) var(--space-md) var(--space-md);
-  background-color: color-mix(in srgb, var(--stage-tint) 38%, var(--color-bg-card));
-  border: 1px solid color-mix(in srgb, var(--stage-tint) 55%, var(--color-border-light));
+  background-color: color-mix(
+    in srgb,
+    var(--stage-tint) 38%,
+    var(--color-bg-card)
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--stage-tint) 55%, var(--color-border-light));
   border-radius: var(--radius-md);
   transition:
     background-color var(--transition-base),
@@ -131,13 +136,14 @@
   outline: none;
   filter: drop-shadow(0 0 0 var(--region-side));
   transition:
-    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    transform 0.28s,
+    filter 0.28s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .region path {
   fill: var(--region-fill);
-  pointer-events: auto;
+  pointer-events: visiblePainted;
   cursor: pointer;
 }
 
@@ -146,8 +152,7 @@
 .region.is-active {
   transform: translateY(-14px);
   z-index: 10;
-  filter:
-    drop-shadow(0 2px 0 var(--region-side))
+  filter: drop-shadow(0 2px 0 var(--region-side))
     drop-shadow(0 2px 0 var(--region-side))
     drop-shadow(0 2px 0 var(--region-side))
     drop-shadow(0 2px 0 var(--region-side))
@@ -210,7 +215,8 @@
 }
 
 .region-panel.is-entering {
-  animation: panelSlideDown 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: panelSlideDown 0.55s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes panelSlideDown {
@@ -239,9 +245,7 @@
   margin: 0;
   font-size: 0.9rem;
   line-height: 1.45;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+  max-height: 2.9em;
   overflow: hidden;
 }
 
@@ -252,19 +256,28 @@
   align-items: center;
   flex: 1;
   min-height: 0;
-  margin: var(--space-sm) 0;
+  margin-top: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  margin-left: 0;
+  margin-right: 0;
   list-style: none;
 }
 
 .featured-card-list > li:not(.empty-state) {
-  --card-outline: color-mix(in srgb, var(--color-text-main) 24%, var(--color-border-solid));
+  --card-outline: color-mix(
+    in srgb,
+    var(--color-text-main) 24%,
+    var(--color-border-solid)
+  );
   width: 100%;
-  animation: cardReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1);
-  filter:
-    drop-shadow(0 0 1px var(--card-outline))
+  animation: cardReveal 0.32s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 0 1px var(--card-outline))
     drop-shadow(0 0 1px var(--card-outline))
     drop-shadow(0 4px 10px rgba(62, 39, 35, 0.09));
-  transition: filter var(--transition-base), transform var(--transition-base);
+  transition:
+    filter var(--transition-base),
+    transform var(--transition-base);
 }
 
 @keyframes cardReveal {
@@ -281,8 +294,7 @@
 .featured-card-list > li:not(.empty-state):hover,
 .featured-card-list > li:not(.empty-state):focus-within {
   transform: translateY(-4px);
-  filter:
-    drop-shadow(0 0 1.3px var(--color-primary))
+  filter: drop-shadow(0 0 1.3px var(--color-primary))
     drop-shadow(0 0 1.3px var(--color-primary))
     drop-shadow(0 10px 18px rgba(62, 39, 35, 0.14));
 }
@@ -299,17 +311,17 @@
 }
 
 .featured-card-list .card h3 {
-  padding: var(--space-sm) var(--space-md) 4px;
+  padding: var(--space-sm) var(--space-md);
+  padding-bottom: 4px;
   font-size: clamp(1.05rem, 1.5vw, 1.15rem);
 }
 
 .featured-card-list .card p {
-  padding: 0 var(--space-md) var(--space-xs);
+  padding: var(--space-xs) var(--space-md);
+  padding-top: 0;
   font-size: 0.9rem;
   line-height: 1.45;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+  max-height: 2.9em;
   overflow: hidden;
 }
 
@@ -383,11 +395,13 @@
   }
 
   .featured-card-list .card h3 {
-    padding: var(--space-sm) var(--space-sm) 4px;
+    padding: var(--space-sm);
+    padding-bottom: 4px;
   }
 
   .featured-card-list .card p {
-    padding: 0 var(--space-sm) var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    padding-top: 0;
   }
 
   .featured-card-list .card .badge {

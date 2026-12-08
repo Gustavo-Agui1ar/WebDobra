@@ -4,9 +4,9 @@
   width: 100%;
   margin: 0;
   padding: 0;
-  background-color: var(--color-bg-card, #ffffff);
-  border-radius: var(--radius-sm, 8px);
-  box-shadow: var(--shadow-sm, 0 4px 10px rgba(0, 0, 0, 0.05));
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
   overflow: hidden;
 }
 
@@ -22,10 +22,10 @@
   align-items: center;
   justify-content: center;
   height: 100%;
-  padding: var(--space-md, 20px);
+  padding: 20px;
   margin: 0;
   text-align: center;
-  color: var(--color-text-muted, #777777);
+  color: #777777;
 }
 
 .carousel-slide {
@@ -33,7 +33,7 @@
   width: 100%;
   min-width: 100%;
   height: 100%;
-  background-color: var(--color-bg-subtle, #f8f9fa);
+  background-color: #f8f9fa;
 }
 
 .carousel-media {
@@ -76,12 +76,14 @@
   width: 36px;
   height: 36px;
   padding: 0;
-  color: var(--color-text-main, #222222);
+  color: #222222;
   background-color: rgba(255, 255, 255, 0.85);
   border: 1px solid #ccc;
   border-radius: 50%;
   cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 .carousel .carousel-prev,
@@ -90,8 +92,12 @@
   transform: translateY(-50%);
 }
 
-.carousel .carousel-prev { left: 10px; }
-.carousel .carousel-next { right: 10px; }
+.carousel .carousel-prev {
+  left: 10px;
+}
+.carousel .carousel-next {
+  right: 10px;
+}
 
 .carousel .carousel-pause {
   top: 10px;
@@ -101,8 +107,8 @@
 
 .carousel .carousel-pause[aria-pressed="true"] {
   color: #ffffff;
-  background-color: var(--color-primary, #c95c27);
-  border-color: var(--color-primary, #c95c27);
+  background-color: #c95c27;
+  border-color: #a3471c;
 }
 
 .carousel .carousel-prev:hover:not(:disabled),
@@ -110,14 +116,14 @@
 .carousel .carousel-prev:focus-visible,
 .carousel .carousel-next:focus-visible {
   color: #ffffff;
-  background-color: var(--color-primary, #c95c27);
+  background-color: #c95c27;
   transform: translateY(-50%);
 }
 
 .carousel .carousel-pause:hover:not(:disabled),
 .carousel .carousel-pause:focus-visible {
   color: #ffffff;
-  background-color: var(--color-primary, #c95c27);
+  background-color: #c95c27;
 }
 
 .carousel .carousel-dots {
@@ -138,16 +144,18 @@
   border-radius: 50%;
   box-shadow: none;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .carousel .carousel-dot:hover:not(:disabled) {
-  background-color: var(--color-primary-hover, #a3471c);
+  background-color: #a3471c;
   transform: scale(1.2);
 }
 
 .carousel .carousel-dot.active {
-  background-color: var(--color-primary, #c95c27);
+  background-color: #c95c27;
   transform: scale(1.2);
 }
 
@@ -159,8 +167,13 @@
   z-index: 5;
   display: flex;
   flex-direction: column;
-  padding: 24px var(--space-lg, 24px);
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.45) 70%, transparent);
+  padding: 24px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.45) 70%,
+    transparent
+  );
 }
 
 .carousel-content h2 {

@@ -1,152 +1,105 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <link rel="stylesheet" href="../assets/css/style.css" />
-    <link rel="stylesheet" href="../assets/css/component/header.css" />
-    <link rel="stylesheet" href="../assets/css/component/card.css" />
-    <link rel="stylesheet" href="../assets/css/map.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <title>Fauna Brasileira em Origami - WebDobra</title>
-    <script type="module" src="../assets/scripts/map.js"></script>
-  </head>
 
-  <body>
-    <header></header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/component/header.css">
+  <link rel="stylesheet" href="../assets/css/component/card.css">
+  <link rel="stylesheet" href="../assets/css/map.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <title>Fauna Brasileira em Origami - WebDobra</title>
+  <script type="module" src="../assets/scripts/map.js"></script>
+</head>
 
-    <main>
-      <section class="map-page" aria-labelledby="map-page-title">
-        <header class="map-banner">
-          <h1 id="map-page-title">Fauna Brasileira em Origami</h1>
-          <p>
-            Clique em uma região do Brasil no mapa para fixá-la e descobrir o
-            animal símbolo representado na arte da dobradura.
-          </p>
-        </header>
+<body>
+  <header></header>
 
-        <div class="map-layout">
-          <div
-            class="map-stage"
-            id="map-stage"
-            role="group"
-            aria-label="Mapa interativo das 5 regiões do Brasil"
-          >
-            <span
-              class="map-region-badge"
-              id="map-region-badge"
-              aria-hidden="true"
-            ></span>
+  <main>
+    <section class="map-page" aria-labelledby="map-page-title">
+      <header class="map-banner">
+        <h1 id="map-page-title">Fauna Brasileira em Origami</h1>
+        <p>
+          Clique em uma região do Brasil no mapa para fixá-la e descobrir o
+          animal símbolo representado na arte da dobradura.
+        </p>
+      </header>
 
-            <div class="map-canvas">
-              <!-- Norte -->
-              <svg
-                class="region norte"
-                data-region="norte"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="35 45 670 455"
-              >
-                <path
-                  d="M 320 48 L 336 51 L 319 77 L 347 94 L 356 86 L 374 108 L 405 111 L 417 130 L 447 133 L 465 114 L 488 109 L 513 121 L 540 119 L 555 86 L 577 129 L 556 152 L 584 166 L 596 157 L 614 179 L 702 198 L 691 232 L 664 272 L 646 286 L 665 300 L 658 345 L 692 353 L 685 396 L 692 412 L 692 463 L 644 474 L 631 466 L 617 468 L 604 456 L 592 464 L 579 444 L 566 444 L 566 379 L 421 379 L 411 346 L 402 378 L 329 378 L 329 439 L 366 467 L 352 495 L 257 464 L 237 415 L 194 427 L 165 453 L 118 454 L 118 417 L 84 417 L 38 366 L 38 351 L 54 336 L 56 315 L 73 289 L 122 283 L 144 199 L 126 179 L 124 159 L 144 158 L 144 146 L 130 146 L 130 134 L 198 134 L 198 151 L 235 142 L 264 108 L 254 96 L 267 81 L 285 86 Z"
-                />
-              </svg>
+      <div class="map-layout">
+        <div class="map-stage" id="map-stage" role="group" aria-label="Mapa interativo das 5 regiões do Brasil">
+          <span class="map-region-badge" id="map-region-badge" aria-hidden="true"></span>
 
-              <!-- Nordeste -->
-              <svg
-                class="region nordeste"
-                data-region="nordeste"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="642 194 318 426"
-              >
-                <path
-                  d="M 702 198 L 736 217 L 732 244 L 765 230 L 804 247 L 849 244 L 889 273 L 939 297 L 956 319 L 953 355 L 945 381 L 917 412 L 897 425 L 875 456 L 861 474 L 852 540 L 845 597 L 828 616 L 815 592 L 778 577 L 762 560 L 746 524 L 729 513 L 692 526 L 692 463 L 692 412 L 685 396 L 692 353 L 658 345 L 665 300 L 646 286 L 664 272 L 691 232 Z"
-                />
-              </svg>
+          <div class="map-canvas">
+            <!-- Norte -->
+            <svg class="region norte" data-region="norte" xmlns="http://www.w3.org/2000/svg" viewBox="35 45 670 455">
+              <path
+                d="M 320 48 L 336 51 L 319 77 L 347 94 L 356 86 L 374 108 L 405 111 L 417 130 L 447 133 L 465 114 L 488 109 L 513 121 L 540 119 L 555 86 L 577 129 L 556 152 L 584 166 L 596 157 L 614 179 L 702 198 L 691 232 L 664 272 L 646 286 L 665 300 L 658 345 L 692 353 L 685 396 L 692 412 L 692 463 L 644 474 L 631 466 L 617 468 L 604 456 L 592 464 L 579 444 L 566 444 L 566 379 L 421 379 L 411 346 L 402 378 L 329 378 L 329 439 L 366 467 L 352 495 L 257 464 L 237 415 L 194 427 L 165 453 L 118 454 L 118 417 L 84 417 L 38 366 L 38 351 L 54 336 L 56 315 L 73 289 L 122 283 L 144 199 L 126 179 L 124 159 L 144 158 L 144 146 L 130 146 L 130 134 L 198 134 L 198 151 L 235 142 L 264 108 L 254 96 L 267 81 L 285 86 Z" />
+            </svg>
 
-              <!-- Centro-Oeste -->
-              <svg
-                class="region centro-oeste"
-                data-region="centro-oeste"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="325 342 372 408"
-              >
-                <path
-                  d="M 329 378 L 402 378 L 411 346 L 421 379 L 566 379 L 566 444 L 579 444 L 592 464 L 604 456 L 617 468 L 631 466 L 644 474 L 692 463 L 692 526 L 680 540 L 678 560 L 662 567 L 645 565 L 612 577 L 582 581 L 569 608 L 553 616 L 554 636 L 536 650 L 548 667 L 533 680 L 524 703 L 507 725 L 503 745 L 477 743 L 462 688 L 437 678 L 438 636 L 427 623 L 423 591 L 402 566 L 363 566 L 363 513 L 352 495 L 366 467 L 329 439 Z"
-                />
-              </svg>
+            <!-- Nordeste -->
+            <svg class="region nordeste" data-region="nordeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="642 194 318 426">
+              <path
+                d="M 702 198 L 736 217 L 732 244 L 765 230 L 804 247 L 849 244 L 889 273 L 939 297 L 956 319 L 953 355 L 945 381 L 917 412 L 897 425 L 875 456 L 861 474 L 852 540 L 845 597 L 828 616 L 815 592 L 778 577 L 762 560 L 746 524 L 729 513 L 692 526 L 692 463 L 692 412 L 685 396 L 692 353 L 658 345 L 665 300 L 646 286 L 664 272 L 691 232 Z" />
+            </svg>
 
-              <!-- Sudeste -->
-              <svg
-                class="region sudeste"
-                data-region="sudeste"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="520 509 312 272"
-              >
-                <path
-                  d="M 692 526 L 729 513 L 746 524 L 762 560 L 778 577 L 815 592 L 828 616 L 815 650 L 810 675 L 772 706 L 727 712 L 691 738 L 663 755 L 635 777 L 602 761 L 582 758 L 564 740 L 546 737 L 537 715 L 524 703 L 533 680 L 548 667 L 536 650 L 554 636 L 553 616 L 569 608 L 582 581 L 612 577 L 645 565 L 662 567 L 678 560 L 680 540 Z"
-                />
-              </svg>
+            <!-- Centro-Oeste -->
+            <svg class="region centro-oeste" data-region="centro-oeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="325 342 372 408">
+              <path
+                d="M 329 378 L 402 378 L 411 346 L 421 379 L 566 379 L 566 444 L 579 444 L 592 464 L 604 456 L 617 468 L 631 466 L 644 474 L 692 463 L 692 526 L 680 540 L 678 560 L 662 567 L 645 565 L 612 577 L 582 581 L 569 608 L 553 616 L 554 636 L 536 650 L 548 667 L 533 680 L 524 703 L 507 725 L 503 745 L 477 743 L 462 688 L 437 678 L 438 636 L 427 623 L 423 591 L 402 566 L 363 566 L 363 513 L 352 495 L 366 467 L 329 439 Z" />
+            </svg>
 
-              <!-- Sul -->
-              <svg
-                class="region sul"
-                data-region="sul"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="431 699 208 275"
-              >
-                <path
-                  d="M 524 703 L 537 715 L 546 737 L 564 740 L 582 758 L 602 761 L 635 777 L 624 795 L 622 836 L 596 868 L 577 899 L 553 922 L 537 954 L 518 970 L 520 951 L 525 945 L 503 929 L 463 897 L 447 886 L 435 889 L 456 863 L 478 845 L 495 839 L 503 819 L 512 791 L 494 789 L 497 767 L 503 745 L 507 725 Z"
-                />
-              </svg>
-            </div>
+            <!-- Sudeste -->
+            <svg class="region sudeste" data-region="sudeste" xmlns="http://www.w3.org/2000/svg"
+              viewBox="520 509 312 272">
+              <path
+                d="M 692 526 L 729 513 L 746 524 L 762 560 L 778 577 L 815 592 L 828 616 L 815 650 L 810 675 L 772 706 L 727 712 L 691 738 L 663 755 L 635 777 L 602 761 L 582 758 L 564 740 L 546 737 L 537 715 L 524 703 L 533 680 L 548 667 L 536 650 L 554 636 L 553 616 L 569 608 L 582 581 L 612 577 L 645 565 L 662 567 L 678 560 L 680 540 Z" />
+            </svg>
+
+            <!-- Sul -->
+            <svg class="region sul" data-region="sul" xmlns="http://www.w3.org/2000/svg" viewBox="431 699 208 275">
+              <path
+                d="M 524 703 L 537 715 L 546 737 L 564 740 L 582 758 L 602 761 L 635 777 L 624 795 L 622 836 L 596 868 L 577 899 L 553 922 L 537 954 L 518 970 L 520 951 L 525 945 L 503 929 L 463 897 L 447 886 L 435 889 L 456 863 L 478 845 L 495 839 L 503 819 L 512 791 L 494 789 L 497 767 L 503 745 L 507 725 Z" />
+            </svg>
           </div>
-
-          <article
-            class="region-panel panel"
-            id="region-panel"
-            aria-live="polite"
-          >
-            <header>
-              <h2 id="region-title">Explore as Regiões do Brasil</h2>
-              <p id="region-description">
-                Cada região brasileira guarda biomas e animais únicos. Clique
-                sobre uma região no mapa ao lado para fixá-la e conhecer seu
-                origami em destaque.
-              </p>
-            </header>
-
-            <ul class="featured-card-list" id="featured-card-slot">
-              <li class="empty-state">
-                <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
-                <span>Clique em uma região no mapa para revelar o origami</span>
-              </li>
-            </ul>
-
-            <footer>
-              <p>
-                <span id="region-cta-prompt"
-                  >Quer conhecer toda a coleção de dobraduras?</span
-                >
-                <a
-                  href="category.html?cat=animais"
-                  class="btn text"
-                  id="region-cta-link"
-                >
-                  Ver todos os origamis de animais
-                </a>
-              </p>
-            </footer>
-          </article>
         </div>
-      </section>
-    </main>
 
-    <footer>
-      <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
-    </footer>
-  </body>
+        <article class="region-panel panel" id="region-panel" aria-live="polite">
+          <header>
+            <h2 id="region-title">Explore as Regiões do Brasil</h2>
+            <p id="region-description">
+              Cada região brasileira guarda biomas e animais únicos. Clique
+              sobre uma região no mapa ao lado para fixá-la e conhecer seu
+              origami em destaque.
+            </p>
+          </header>
+
+          <ul class="featured-card-list" id="featured-card-slot">
+            <li class="empty-state">
+              <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
+              <span>Clique em uma região no mapa para revelar o origami</span>
+            </li>
+          </ul>
+
+          <footer>
+            <p>
+              <span id="region-cta-prompt">Quer conhecer toda a coleção de dobraduras?</span>
+              <a href="category.html?cat=animais" class="btn text" id="region-cta-link">
+                Ver todos os origamis de animais
+              </a>
+            </p>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WebDobra. Todos os direitos reservados.</p>
+  </footer>
+</body>
+
 </html>
